@@ -83,7 +83,7 @@ Calderbrook Systems installs industrial control systems. Around sixty installati
 >
 > **Operations Director:** About 420.
 
-Stop and do it out loud. Four days a week at GBP 420 is GBP 1,680 for every late week. Six weeks of lateness on sixty installations is 360 late weeks a year. That is GBP 604,800.
+Stop and do it out loud. Four days a week at USD 420 is USD 1,680 for every late week. Six weeks of lateness on sixty installations is 360 late weeks a year. That is USD 604,800.
 
 **This is where most practitioners stop asking.** They have a number over half a million, it is defensible, and the temptation to start solving is enormous. So they say "right, and what I would do here is" and the call becomes a pitch with eleven minutes to go.
 
@@ -97,7 +97,7 @@ The next question is the one that matters.
 >
 > **Operations Director:** Three or four they have walked away from. Average job is around 90,000.
 
-That is another GBP 270,000 to GBP 360,000, and it sits in the revenue line rather than the cost line. The first number belonged to the Operations Director. The second belongs to the Managing Director, who signs. You have just found both the size of the problem and the person who cares about it, with one question that cost eight seconds.
+That is another USD 270,000 to USD 360,000, and it sits in the revenue line rather than the cost line. The first number belonged to the Operations Director. The second belongs to the Managing Director, who signs. You have just found both the size of the problem and the person who cares about it, with one question that cost eight seconds.
 
 Then the last one:
 

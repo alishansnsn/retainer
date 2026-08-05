@@ -87,9 +87,9 @@ Eighty-five per cent of 54 is 46 hours. Forty-six hours buys three clients and c
 
 Now the case everyone thinks is impossible.
 
-Ashenden holds four: Norbury Foods at GBP 3,600 a month, Marchmont Clinics at 3,400, Thurlow Wealth at 3,000, Calderbrook Systems at 2,800. Twelve thousand eight hundred a month. Calderbrook's engagement completes on term at month twelve, as planned.
+Ashenden holds four: Norbury Foods at USD 3,600 a month, Marchmont Clinics at 3,400, Thurlow Wealth at 3,000, Calderbrook Systems at 2,800. Twelve thousand eight hundred a month. Calderbrook's engagement completes on term at month twelve, as planned.
 
-Westhaven Partners appear in month one and want the same work at GBP 2,100 a month. Below the usual fee, but it is 2,100 that was not there before.
+Westhaven Partners appear in month one and want the same work at USD 2,100 a month. Below the usual fee, but it is 2,100 that was not there before.
 
 **First, the honest part.** On pure fee arithmetic, the fifth client almost always pays. `capacity` gives the break-even: holding at `N` clients over two years earns the same as taking one more when
 
@@ -109,23 +109,23 @@ Those eleven hours come out of somewhere. They come out of the block with no cli
 
 *Path A. Hold at four.*
 
-- Months 1 to 12: 12,800 a month. **GBP 153,600.**
-- Calderbrook completes on term. Selling was intact all year, a proposal was already out, and the baseline and re-cut on Calderbrook both landed, so `value-audit` reads the same evidence rung and `proposal` can quote at it. The replacement signs at GBP 4,200.
-- Months 13 to 24: 12,800 - 2,800 + 4,200 = 14,200 a month. **GBP 170,400.**
-- **Two-year total: GBP 324,000.**
+- Months 1 to 12: 12,800 a month. **USD 153,600.**
+- Calderbrook completes on term. Selling was intact all year, a proposal was already out, and the baseline and re-cut on Calderbrook both landed, so `value-audit` reads the same evidence rung and `proposal` can quote at it. The replacement signs at USD 4,200.
+- Months 13 to 24: 12,800 - 2,800 + 4,200 = 14,200 a month. **USD 170,400.**
+- **Two-year total: USD 324,000.**
 
 *Path B. Take Westhaven at 2,100.*
 
-- Months 1 to 12: 14,900 a month. **GBP 178,800.** Year one is 25,200 ahead. This is the number people see, and it is the reason they never find out what happens next.
+- Months 1 to 12: 14,900 a month. **USD 178,800.** Year one is 25,200 ahead. This is the number people see, and it is the reason they never find out what happens next.
 - Calderbrook still completes at month twelve.
 - Norbury's mid-term re-cut never happened, because a re-cut has no external deadline and everything with a deadline came first. Two sessions were rescheduled. At month fourteen Norbury does not renew.
-- Months 13 to 14: 12,100 a month. **GBP 24,200.**
-- Months 15 to 17: 8,500 a month. **GBP 25,500.**
-- Selling ran at 14 hours a month all year, so the replacement does not arrive until month eighteen. And the missing baseline dropped the practice a rung in `value-audit`, so `proposal` capped the quote lower. It signs at GBP 2,900, not 4,200.
-- Months 18 to 24: 11,400 a month. **GBP 79,800.**
-- **Two-year total: GBP 308,300.**
+- Months 13 to 14: 12,100 a month. **USD 24,200.**
+- Months 15 to 17: 8,500 a month. **USD 25,500.**
+- Selling ran at 14 hours a month all year, so the replacement does not arrive until month eighteen. And the missing baseline dropped the practice a rung in `value-audit`, so `proposal` capped the quote lower. It signs at USD 2,900, not 4,200.
+- Months 18 to 24: 11,400 a month. **USD 79,800.**
+- **Two-year total: USD 308,300.**
 
-Path A wins by GBP 15,700, having looked GBP 25,200 worse at the end of year one.
+Path A wins by USD 15,700, having looked USD 25,200 worse at the end of year one.
 
 Three mechanisms did that, and only the first is obvious. The marginal client ate the selling hours that would have won a better one. It degraded delivery on the existing four until a renewal slipped. And it cost a baseline, which is not one client's problem: **a rung is the fee level of every proposal the practice writes for the next two years.**
 

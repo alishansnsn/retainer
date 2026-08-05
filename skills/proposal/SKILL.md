@@ -67,7 +67,7 @@ Say on the output which rung was used and whether it was the test.
 
 **At L4**, anchor on the cost of inaction from the debrief.
 
-Working band, not a law: **option 2 usually lands between a tenth and a fifth of what a year of the problem costs them.** On a cost of inaction of GBP 600k a quarter, that is GBP 2.4m a year, and option 2 sits somewhere between GBP 240k and GBP 480k of value at stake, which is not the fee. The fee is what you charge for closing a defensible share of that gap.
+Working band, not a law: **option 2 usually lands between a tenth and a fifth of what a year of the problem costs them.** On a cost of inaction of USD 600k a quarter, that is USD 2.4m a year, and option 2 sits somewhere between USD 240k and USD 480k of value at stake, which is not the fee. The fee is what you charge for closing a defensible share of that gap.
 
 Three things move the band, and they move it down more often than up:
 
@@ -146,7 +146,7 @@ The closer does not get the client roster, section 10, or the whole of `PRACTICE
 - `due`: today plus 7 days
 - `last_touch`: the day the user sends it
 - `value`: the **option 2** fee. Never the highest option. A pipeline weighted on option 3 is a fiction and `progress` will report it as one.
-- Notes: `proposal: proposals/<id>-proposal-<YYYY-MM-DD>.md (<date>) - 3 options - rung L3 - GBP 14000 to GBP 62000`
+- Notes: `proposal: proposals/<id>-proposal-<YYYY-MM-DD>.md (<date>) - 3 options - rung L3 - USD 14000 to USD 62000`
 
 Then run `objections` before the conversation, and `close-plan` the moment they show interest in any option.
 
@@ -178,7 +178,7 @@ Next: read it. Then run objections. Nothing has been sent.
 - Never a single option. If the situation genuinely admits only one, you have not understood it well enough to price it.
 - Never make the options differ by hours, sessions, calls, or length. They differ by result.
 - Never put a rate in. Not in a footnote, not in the terms, not "based on approximately".
-- Never quote a fee that is not a whole, confident number. GBP 29,000, not GBP 28,750.
+- Never quote a fee that is not a whole, confident number. USD 29,000, not USD 28,750.
 - Never discount. If the fee has to come down, remove scope and say which scope. A fee that falls without scope moving tells the client the first number was invented.
 - Never claim a result without a section 8 row behind it with a source and a date. `ETHOS.md` principle 1.
 - Never add scope to justify a fee. That is the trap in `playbooks/metered.md` wearing a different hat. `ETHOS.md` principle 2.

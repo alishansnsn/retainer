@@ -43,11 +43,11 @@ Speed and access are the two practitioners feel squeamish about, and both are le
 
 ## Worked, with real numbers
 
-Marchmont Clinics, a nine-site private clinic group, roughly GBP 31m of billed revenue. Claims get rejected and never resubmitted, and a chunk of work is under-coded at the point of entry.
+Marchmont Clinics, a nine-site private clinic group, roughly USD 31m of billed revenue. Claims get rejected and never resubmitted, and a chunk of work is under-coded at the point of entry.
 
-**The number first, and it is theirs.** Their finance function pulls write-offs at 4.1 per cent of billed value. The comparable figure for groups their size, from their own sector body, is 1.6 per cent. Two and a half points of GBP 31m is **GBP 775,000 a year**, about GBP 194,000 a quarter. The Finance Director agrees the arithmetic, which matters more than the arithmetic itself.
+**The number first, and it is theirs.** Their finance function pulls write-offs at 4.1 per cent of billed value. The comparable figure for groups their size, from their own sector body, is 1.6 per cent. Two and a half points of USD 31m is **USD 775,000 a year**, about USD 194,000 a quarter. The Finance Director agrees the arithmetic, which matters more than the arithmetic itself.
 
-**What the practice can honestly claim.** On its own evidence from three prior engagements it closes about half the gap inside a year. Not all of it: some write-off is genuinely unrecoverable and some needs a system change nobody has budgeted for. Half of GBP 775,000 is **GBP 387,500** of defensible annual value.
+**What the practice can honestly claim.** On its own evidence from three prior engagements it closes about half the gap inside a year. Not all of it: some write-off is genuinely unrecoverable and some needs a system change nobody has budgeted for. Half of USD 775,000 is **USD 387,500** of defensible annual value.
 
 The practice sits at L4 in `playbooks/metered.md`: baselines everywhere, sourced results on three, one signed off by a client's own finance function. So anchoring on their cost of inaction is legitimate here. At L3 or below it would not be, and quoting as if it were produces the question you cannot answer.
 
@@ -55,11 +55,11 @@ Three options.
 
 | | The result | Fee | The fence |
 | --- | --- | --- | --- |
-| **Option 1** | Recovery process fixed at the three highest-volume sites. Roughly a third of the leak addressed. | GBP 29,000 | Scope. Six sites are not in it. |
-| **Option 2** | All nine sites. Coding corrected at entry, resubmission process running, measured re-cut at month six. **Recommended.** | GBP 58,000 | Scope, upward. This is the whole estate. |
-| **Option 3** | All nine, plus the cause removed: entry-point coding rebuilt with the clinical teams, and quarterly re-cuts across a twelve-month term so it does not reopen. | GBP 128,000 | Commitment. Twelve months, and their clinical leads have to be in the room. |
+| **Option 1** | Recovery process fixed at the three highest-volume sites. Roughly a third of the leak addressed. | USD 29,000 | Scope. Six sites are not in it. |
+| **Option 2** | All nine sites. Coding corrected at entry, resubmission process running, measured re-cut at month six. **Recommended.** | USD 58,000 | Scope, upward. This is the whole estate. |
+| **Option 3** | All nine, plus the cause removed: entry-point coding rebuilt with the clinical teams, and quarterly re-cuts across a twelve-month term so it does not reopen. | USD 128,000 | Commitment. Twelve months, and their clinical leads have to be in the room. |
 
-Check the arithmetic the client will check. Option 2 at GBP 58,000 against GBP 387,500 of defensible annual value is about fifteen per cent of what the practice expects to recover in year one, and about seven and a half per cent of what the problem costs them a year. Both survive a Finance Director doing them on an envelope during the meeting, which is the only test that counts.
+Check the arithmetic the client will check. Option 2 at USD 58,000 against USD 387,500 of defensible annual value is about fifteen per cent of what the practice expects to recover in year one, and about seven and a half per cent of what the problem costs them a year. Both survive a Finance Director doing them on an envelope during the meeting, which is the only test that counts.
 
 Option 3 is 4.4 times option 1. **If your top option is less than twice your bottom option, you have written one option three times and the buyer will take the cheapest, correctly.** Widen the spread by changing what the top option produces, never by inflating its price.
 
@@ -93,7 +93,7 @@ The alternative is one rule with no exceptions.
 
 If the fee comes down, something comes out, and you name it in the same sentence. This is not a tactic. It is the only way a lower price stays consistent with the first price having been honest, which it was, because it was priced against a scope.
 
-> "I can get to GBP 44,000. At that fee it is the three highest-volume sites and the resubmission process, and the coding work at the other six comes out. It is a real option and it recovers less. Shall I write it up that way?"
+> "I can get to USD 44,000. At that fee it is the three highest-volume sites and the resubmission process, and the coding work at the other six comes out. It is a real option and it recovers less. Shall I write it up that way?"
 
 The fee moved, and the buyer knows exactly what they gave up for it. Nobody learned that your prices are opinions.
 
@@ -143,7 +143,7 @@ So price low deliberately, and know what you are buying: a baseline in week one,
 
 What keeps this from becoming a slow slide into being cheap is that you write it down for yourself, before you quote, with an exit condition and a date.
 
-> Marchmont-type engagement, quoted at GBP 12,000 against a defensible band of GBP 34,000. I am buying: three baseline measures, a month-six re-cut, and a signed number from their finance function. Review after two more engagements at this price, or 2027-03, whichever comes first. After that it goes to band or I stop taking this work.
+> Marchmont-type engagement, quoted at USD 12,000 against a defensible band of USD 34,000. I am buying: three baseline measures, a month-six re-cut, and a signed number from their finance function. Review after two more engagements at this price, or 2027-03, whichever comes first. After that it goes to band or I stop taking this work.
 
 Without that paragraph, the deliberate low price quietly becomes the price. With it, you have a decision with a date on it, and dates are the only thing that stops a temporary position becoming permanent.
 
@@ -156,7 +156,7 @@ Find a real fence, or collapse to two options. Two honest options beat three whe
 ## What not to do
 
 - **Do not discount.** Remove scope and name what you removed. Every time, with no exception for the client you really want.
-- **Do not quote a number that is not whole and confident.** GBP 58,000, not GBP 57,400. A precise-looking number invites a precise-looking argument about its components.
+- **Do not quote a number that is not whole and confident.** USD 58,000, not USD 57,400. A precise-looking number invites a precise-looking argument about its components.
 - **Do not build options that differ by hours, sessions or calls.** They differ by result and by fence, or they are one option with a discount schedule.
 - **Do not put an expiring price, a "normally", or a struck-through number in a proposal.** That is retail, and your buyer knows what it is for.
 - **Do not offer to work for a percentage of the upside.** It puts you in a two-year attribution argument with no leverage and no baseline.

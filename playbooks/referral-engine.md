@@ -73,7 +73,7 @@ There is no event in that, and no month-after-the-close because there was no clo
 
 ## The arithmetic of a systematic habit
 
-An invented practice. Four live clients, eleven past clients, fifteen relationships, engagements at GBP 26,000.
+An invented practice. Four live clients, eleven past clients, fifteen relationships, engagements at USD 26,000.
 
 Apply the evidence gate. Nine have no dated result in section 8, because the practice only started recording baselines two years ago. Six survive, and that is the most useful output of the exercise: **the size of the referral engine is set by the size of the evidence table, not the size of the network.**
 
@@ -86,7 +86,7 @@ Every conversion figure below is a working number to replace with your own measu
 - One in four becomes a real conversation: **three conversations.**
 - One in three conversations closes: **one engagement.**
 
-One engagement a year at GBP 26,000, from twelve emails and about eight hours of work. No other channel in the map returns that per selling hour.
+One engagement a year at USD 26,000, from twelve emails and about eight hours of work. No other channel in the map returns that per selling hour.
 
 Now the unsystematic version. Same practice, same network, same evidence. The ask happens when the quarter looks thin, so twice a year, in a batch, to whoever comes to mind. No evidence gate, so most recipients are people whose result the practitioner cannot state.
 
@@ -140,7 +140,7 @@ Some engagements are genuinely confidential. Regulated work, pre-transaction wor
 
 The evidence gate still applies, and it is satisfiable. Three moves.
 
-**Anonymised evidence.** `case` produces two versions of every evidence note with a consent gate between them: internal and named, external and anonymised. A claim shaped as "a GBP 60m private-label food manufacturer, 2025, three points of gross margin, signed off by their finance function" carries almost all the weight of the named version and breaches nothing. Section 8 has a publishability column so this is recorded at the time rather than reconstructed nervously later.
+**Anonymised evidence.** `case` produces two versions of every evidence note with a consent gate between them: internal and named, external and anonymised. A claim shaped as "a USD 60m private-label food manufacturer, 2025, three points of gross margin, signed off by their finance function" carries almost all the weight of the named version and breaches nothing. Section 8 has a publishability column so this is recorded at the time rather than reconstructed nervously later.
 
 **The internal referral.** The largest opportunity inside a confidential account is usually in the same building: a different division, site, function or country. Nobody has to acknowledge you externally for the Operations Director to tell their counterpart in another region. Same shape of ask, bounded to their own organisation: "Is anyone else in the group carrying this?" The lowest-risk ask in the playbook, because no third party is involved.
 

@@ -18,17 +18,17 @@ The fee is single, visible and immediate. The cost is diffuse, delayed and sprea
 
 ## What one wrong client costs
 
-An invented practice. Three concurrent slots, GBP 24,000 an engagement, four months a term, so full capacity is GBP 216,000 a year. Four selling hours a week. Delivery budgeted at 34 hours per client per month, valuing a delivery hour at about GBP 176.
+An invented practice. Three concurrent slots, USD 24,000 an engagement, four months a term, so full capacity is USD 216,000 a year. Four selling hours a week. Delivery budgeted at 34 hours per client per month, valuing a delivery hour at about USD 176.
 
-A poor-fit prospect arrives, negotiates, and signs at GBP 18,000.
+A poor-fit prospect arrives, negotiates, and signs at USD 18,000.
 
-**One. Displacement: GBP 6,000.** The slot is gone for four months, and a fitting client would have paid 24,000 for it. This is the line everybody stops at. Note the assumption underneath: the slot would otherwise have been filled. That is the boundary at the end.
+**One. Displacement: USD 6,000.** The slot is gone for four months, and a fitting client would have paid 24,000 for it. This is the line everybody stops at. Note the assumption underneath: the slot would otherwise have been filled. That is the boundary at the end.
 
-**Two. Drag: about GBP 12,700.** Bad-fit engagements consume the budget plus the friction: the extra meeting to re-explain scope, data arriving in the wrong shape three times, a sponsor re-sold every month, decisions made and unmade. Budgeted at 34 hours a month, this one runs at 52. That is 18 extra hours a month, 72 across the term, at GBP 176 a delivery hour. It comes out of the other two clients, whose results thin and whose renewals harden.
+**Two. Drag: about USD 12,700.** Bad-fit engagements consume the budget plus the friction: the extra meeting to re-explain scope, data arriving in the wrong shape three times, a sponsor re-sold every month, decisions made and unmade. Budgeted at 34 hours a month, this one runs at 52. That is 18 extra hours a month, 72 across the term, at USD 176 a delivery hour. It comes out of the other two clients, whose results thin and whose renewals harden.
 
-**Three. Selling hours consumed: about GBP 8,000 of pipeline.** Screening, a discovery call with prep and debrief, a proposal, two rounds of objections, a close plan. Eleven selling hours, which at four a week is nearly three weeks of capacity to win work. If it takes about 33 selling hours to land a fitting engagement - a working figure to replace with your own measurement - eleven is a third of a sale, and a third of 24,000 is 8,000 of pipeline never built.
+**Three. Selling hours consumed: about USD 8,000 of pipeline.** Screening, a discovery call with prep and debrief, a proposal, two rounds of objections, a close plan. Eleven selling hours, which at four a week is nearly three weeks of capacity to win work. If it takes about 33 selling hours to land a fitting engagement - a working figure to replace with your own measurement - eleven is a third of a sale, and a third of 24,000 is 8,000 of pipeline never built.
 
-**Four. Evidence cost: GBP 7,000, the least certain and the largest.** A bad-fit engagement rarely produces a case note. No data access, so no confirmed baseline. No baseline, so no re-cut on identical definitions. No re-cut, so no signed number and no row in section 8 of `PRACTICE.md`. Section 8 sets the rung `proposal` may quote at, and `proposal` enforces the cap. This practice needed one more sourced result to move from L2 to L3, which on their offer is the difference between 24,000 and about 31,000. As one subsequent engagement: 7,000. Across the next four: 28,000. Take the conservative figure and know you are being generous.
+**Four. Evidence cost: USD 7,000, the least certain and the largest.** A bad-fit engagement rarely produces a case note. No data access, so no confirmed baseline. No baseline, so no re-cut on identical definitions. No re-cut, so no signed number and no row in section 8 of `PRACTICE.md`. Section 8 sets the rung `proposal` may quote at, and `proposal` enforces the cap. This practice needed one more sourced result to move from L2 to L3, which on their offer is the difference between 24,000 and about 31,000. As one subsequent engagement: 7,000. Across the next four: 28,000. Take the conservative figure and know you are being generous.
 
 | Line | Amount |
 | --- | --- |
@@ -72,7 +72,7 @@ The easiest. You owe a stranger nothing except speed and honesty. Same day, four
 
 > Thanks for coming back to me so quickly.
 >
-> I am not the right person for this one. The work I do sits with owner-managed manufacturers above about GBP 40m, and the fit is not close enough for me to be useful.
+> I am not the right person for this one. The work I do sits with owner-managed manufacturers above about USD 40m, and the fit is not close enough for me to be useful.
 >
 > One thing that might help anyway: the changeover figure is where I would look first, and a decent industrial engineer can cut it without outside help.
 >

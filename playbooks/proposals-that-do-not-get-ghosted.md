@@ -32,23 +32,23 @@ Portway Logistics runs a regional pallet network. Two retail customers apply ser
 
 The cost of inaction, stated by their own Finance Director on the call and therefore worth several times a number you calculate for them:
 
-- Penalty charges last quarter: GBP 118,000
-- Failed deliveries requiring a second run: 1,400 at roughly GBP 34 each, so GBP 47,600
-- Total: GBP 165,600 a quarter, call it GBP 165,000. Around GBP 660,000 a year.
+- Penalty charges last quarter: USD 118,000
+- Failed deliveries requiring a second run: 1,400 at roughly USD 34 each, so USD 47,600
+- Total: USD 165,600 a quarter, call it USD 165,000. Around USD 660,000 a year.
 
 The stated problem was the penalties. The real problem, from the debrief, was that both accounts go out to retender in November and the penalty record is the reason they might lose them. Those two accounts are 31 per cent of network volume.
 
 | | Result | Fee |
 | --- | --- | --- |
-| **Option 1** | Penalty charges on the two named accounts fall below GBP 50,000 a quarter, measured on the customers' own portal reports | GBP 15,000 |
-| **Option 2** | On-time delivery on those two accounts moves from 86 per cent to above the 96 per cent contract threshold and holds there through the retender window | GBP 34,000 |
-| **Option 3** | Lane-level cost to serve for all forty accounts, so the six that lose money can be repriced or exited, and the failure cannot recur on a new account | GBP 76,000 |
+| **Option 1** | Penalty charges on the two named accounts fall below USD 50,000 a quarter, measured on the customers' own portal reports | USD 15,000 |
+| **Option 2** | On-time delivery on those two accounts moves from 86 per cent to above the 96 per cent contract threshold and holds there through the retender window | USD 34,000 |
+| **Option 3** | Lane-level cost to serve for all forty accounts, so the six that lose money can be repriced or exited, and the failure cannot recur on a new account | USD 76,000 |
 
 Option 2 is the recommendation. Option 3 is 5.1 times option 1, which passes the spread test comfortably. If option 3 were less than twice option 1, that would be one option written three times and the buyer would pick the cheapest, correctly.
 
 **Why these differ in outcome rather than in effort.** Option 1 stops the bleeding and leaves the accounts at risk. Option 2 saves the accounts, which is a different thing that a different person cares about. Option 3 changes what the business knows about itself, which is a third thing with a longer life than either contract. A buyer can want exactly one of those and not the other two. That is the test of a real option set: each one is genuinely preferable to the others for some reader.
 
-On the fee band. A tenth to a fifth of a year of the problem is GBP 66,000 to GBP 132,000 of value at stake for option 2. That is not the fee. The fee is what you charge for closing a defensible share of that gap, and it moves down when the client's own team carries the doing, which at Portway they do. GBP 34,000 sits where it sits for that reason, and it is a whole confident number rather than GBP 33,750.
+On the fee band. A tenth to a fifth of a year of the problem is USD 66,000 to USD 132,000 of value at stake for option 2. That is not the fee. The fee is what you charge for closing a defensible share of that gap, and it moves down when the client's own team carries the doing, which at Portway they do. USD 34,000 sits where it sits for that reason, and it is a whole confident number rather than USD 33,750.
 
 ### The version that gets ignored
 
@@ -56,11 +56,11 @@ Next to it, the same engagement written the way most proposals are written:
 
 | | What you get | Fee |
 | --- | --- | --- |
-| Bronze | Four-week operational review, findings report | GBP 16,000 |
-| Silver | Eight-week operational review, findings report and implementation plan | GBP 32,000 |
-| Gold | Twelve-week operational review, findings report, implementation plan, monthly reviews | GBP 48,000 |
+| Bronze | Four-week operational review, findings report | USD 16,000 |
+| Silver | Eight-week operational review, findings report and implementation plan | USD 32,000 |
+| Gold | Twelve-week operational review, findings report, implementation plan, monthly reviews | USD 48,000 |
 
-**Buyers can tell, immediately, and here is what they see.** The results column repeats itself with adjectives attached. The only variable that actually moves is duration, so the only question the document asks is how much review they would like, and the honest answer to that question is always the least. The price ladder is linear, which reads as a rate card wearing a costume: 4 weeks, 8 weeks, 12 weeks, at 16, 32 and 48 means somebody is charging GBP 4,000 a week and hoping nobody divides. And Gold adds monthly reviews, which is more of your time offered as proof of value, the exact move that keeps the hourly trap shut.
+**Buyers can tell, immediately, and here is what they see.** The results column repeats itself with adjectives attached. The only variable that actually moves is duration, so the only question the document asks is how much review they would like, and the honest answer to that question is always the least. The price ladder is linear, which reads as a rate card wearing a costume: 4 weeks, 8 weeks, 12 weeks, at 16, 32 and 48 means somebody is charging USD 4,000 a week and hoping nobody divides. And Gold adds monthly reviews, which is more of your time offered as proof of value, the exact move that keeps the hourly trap shut.
 
 Three options that are the same work in different sized chunks is a discount schedule. Buyers have seen a hundred of them and they know how to shop one.
 

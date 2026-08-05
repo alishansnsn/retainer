@@ -95,7 +95,7 @@ The `Blocking` line is what the Managing Partner acts on. A missing purchase ord
 - Never skip or reuse an invoice number, and never address an invoice to anything other than `legal_entity`.
 - Never skip a chase rung upward, repeat one downward, or chase on a date you did not set in advance.
 - Never continue delivering past the contract's suspension date. That is the one rule in this file that costs something to follow.
-- Never give legal, tax or accounting advice. Late payment recovery, statutory interest, VAT position and write-off treatment are all questions for a qualified person in the right jurisdiction. Name them as such and stop.
+- Never give legal, tax or accounting advice. Late payment recovery, late-payment interest, sales tax position and write-off treatment are all questions for a qualified person in the right jurisdiction. Name them as such and stop.
 - Never report one revenue number. Booked, delivered and collected, with both gaps, or nothing.
 - Never produce a point forecast. A range with its error bars, or nothing.
 - Never present a working figure as a measurement. Say which numbers were measured and which are placeholders waiting to be replaced.

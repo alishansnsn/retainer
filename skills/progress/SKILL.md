@@ -58,21 +58,21 @@ Fixed layout. Bar is 20 characters, `#` for filled, `.` for empty.
 ```
 PRACTICE - 2026-Q3 - 62 days left
 
-Revenue   [############........]  68%   GBP 61,400 of 90,000
-Floor     GBP 45,000 - cleared
-Pipeline  GBP 214,000 raw / GBP 31,700 weighted
+Revenue   [############........]  68%   USD 61,400 of 90,000
+Floor     USD 45,000 - cleared
+Pipeline  USD 214,000 raw / USD 31,700 weighted
 Slots     1 open of 3
 
 CLIENTS (3)
-  06  Halbrook Foods        GBP 29,000   touched 4d    Deliver
-  06  Merren Provisions     GBP 27,000   touched 11d   Deliver
-  08  Fenwick Bakery        GBP  9,000   touched 34d   Keep      <- quiet
+  06  Halbrook Foods        USD 29,000   touched 4d    Deliver
+  06  Merren Provisions     USD 27,000   touched 11d   Deliver
+  08  Fenwick Bakery        USD  9,000   touched 34d   Keep      <- quiet
 
 PROSPECTS (18)
-  04  Ashcote Dairy         GBP 26,000   proposal out, due 08-06
-  03  Loxley Foods          GBP 24,000   draft ready
-  03  Penhale Group         GBP 30,000   WAITING: reply, due 08-02
-  02  + 15 more at stage 02 (GBP 121,000 raw)
+  04  Ashcote Dairy         USD 26,000   proposal out, due 08-06
+  03  Loxley Foods          USD 24,000   draft ready
+  03  Penhale Group         USD 30,000   WAITING: reply, due 08-02
+  02  + 15 more at stage 02 (USD 121,000 raw)
 
 NEEDS YOU (3)
   Fenwick Bakery      34 days silent - send the monthly note

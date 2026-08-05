@@ -24,7 +24,7 @@ Section 5 of `PRACTICE.md` carries exactly two lines for this: hours actually wo
 
 ## Portway Logistics
 
-An operations advisory practice quotes Portway Logistics GBP 24,000 for a twelve-week engagement. The practitioner did the sum privately before sending it: roughly ten hours a week for twelve weeks, call it 120 hours, GBP 200 an hour. Nothing about that number reached the client. The proposal said twelve weeks and a result.
+An operations advisory practice quotes Portway Logistics USD 24,000 for a twelve-week engagement. The practitioner did the sum privately before sending it: roughly ten hours a week for twelve weeks, call it 120 hours, USD 200 an hour. Nothing about that number reached the client. The proposal said twelve weeks and a result.
 
 The engagement ran. The client's operations lead was slower than promised, so two workshops became four. The board wanted a second version of the model. There was a WhatsApp thread that ran for eleven weeks. The practitioner logged the hours out of habit and stopped looking at the total.
 
@@ -32,18 +32,18 @@ The total was 186.
 
 Now do both sums.
 
-- Quoted rate: 24,000 divided by 120 is **GBP 200 an hour**.
-- Achieved rate: 24,000 divided by 186 is **GBP 129 an hour**.
+- Quoted rate: 24,000 divided by 120 is **USD 200 an hour**.
+- Achieved rate: 24,000 divided by 186 is **USD 129 an hour**.
 
-Sixty-six hours over. At the rate the practitioner priced on, those hours were worth GBP 13,200. The fee that would have held the quoted rate was GBP 37,200. The client paid 24,000.
+Sixty-six hours over. At the rate the practitioner priced on, those hours were worth USD 13,200. The fee that would have held the quoted rate was USD 37,200. The client paid 24,000.
 
-So the practitioner handed back GBP 13,200 on a GBP 24,000 engagement. That is 55 per cent of the fee again, given away, with no negotiation, no discount conversation, and no note in the file.
+So the practitioner handed back USD 13,200 on a USD 24,000 engagement. That is 55 per cent of the fee again, given away, with no negotiation, no discount conversation, and no note in the file.
 
 Now check the other way round. `value-audit` computes the over-delivery gap as hours worked minus hours priced, over hours priced. That is 66 over 120, which is 55 per cent.
 
 Those are the same number, and they always will be. **The percentage by which you overran is the percentage of your fee you handed back.** Not a proportion of it. All of it, again, at that rate. If you overrun by a third, you worked a third of the engagement free. It is worth sitting with that for a second, because it is arithmetic rather than rhetoric, and once you have seen it you cannot un-see it in your own numbers.
 
-Three engagements a year like Portway and the practice gave away GBP 39,600. That is a hire, or a quarter off, or the difference between a practice and a job with worse holiday.
+Three engagements a year like Portway and the practice gave away USD 39,600. That is a hire, or a quarter off, or the difference between a practice and a job with worse holiday.
 
 ---
 
@@ -68,7 +68,7 @@ Take the Portway practitioner's open channel. Say fourteen interruptions a week:
 
 Each one costs the interruption plus the re-entry. Fifteen minutes is a conservative placeholder for re-entry into analytical work, and again, replace it with your own.
 
-Fourteen times fifteen minutes is 3.5 hours a week. Across 44 working weeks that is 154 hours a year, spent on nothing that appears in any deliverable. At the achieved rate of GBP 129, that is just under GBP 20,000 of capacity, annually.
+Fourteen times fifteen minutes is 3.5 hours a week. Across 44 working weeks that is 154 hours a year, spent on nothing that appears in any deliverable. At the achieved rate of USD 129, that is just under USD 20,000 of capacity, annually.
 
 But the hours are not the real cost. Here is the real cost.
 

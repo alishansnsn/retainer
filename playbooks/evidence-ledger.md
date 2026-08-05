@@ -1,4 +1,4 @@
-# The Transformation Ledger
+# The Evidence Ledger
 
 ## The product is the distance travelled, not your thinking
 
@@ -80,7 +80,7 @@ A specialist insurance broker, 90 staff, owner-managed. The advisor sold a twelv
 
 That is the measure their finance function already produces.
 
-**M2 - New business written per producer.** Value GBP 61,000, median across seven producers. Cut: commission on new commercial policies bound, per producer, excluding renewals. Source: same system, new business report, exported monthly. Period: trailing twelve months to 2026-06-30. Owner: Sales Director. Exclusions: two producers with under six months' service, because the median would be dragged by ramp-up.
+**M2 - New business written per producer.** Value USD 61,000, median across seven producers. Cut: commission on new commercial policies bound, per producer, excluding renewals. Source: same system, new business report, exported monthly. Period: trailing twelve months to 2026-06-30. Owner: Sales Director. Exclusions: two producers with under six months' service, because the median would be dragged by ramp-up.
 
 That is the measure closest to what was sold.
 
@@ -104,7 +104,7 @@ That is the measure the buyer complains about. The first sentence is also the on
 | Date | Measure | Value | Cut identical? | Source | Confirmed by |
 | --- | --- | --- | --- | --- | --- |
 | 2026-12-31 | M1 - Client retention rate | 84.1% | yes | broking system, monthly renewals report, page 2 | Finance Director (2027-01-09) |
-| 2026-12-31 | M2 - New business per producer | GBP 74,500 | yes | broking system, new business report | Finance Director (2027-01-09) |
+| 2026-12-31 | M2 - New business per producer | USD 74,500 | yes | broking system, new business report | Finance Director (2027-01-09) |
 | 2026-12-31 | M3 - What the MD finds out, and when | 4 verbatim sentences, see 2026-12-31 note | yes | recorded in person, 2026-12-31 | no |
 
 Look at M1. Retention went from 84.4 to 84.1. It fell. On the face of it the engagement did nothing.

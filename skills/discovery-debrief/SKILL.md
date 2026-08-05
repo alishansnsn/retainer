@@ -72,7 +72,7 @@ The anchor for everything `proposal` does. Four parts and all four are required.
 
 - **The number**, with a currency and a period. Per quarter if you can get it.
 - **Whose it is.** `stated` if they said it, `inferred` if you calculated it, `UNKNOWN` if neither.
-- **The basis.** The arithmetic, in one line. "Four points of gross margin on GBP 60m revenue."
+- **The basis.** The arithmetic, in one line. "Four points of gross margin on USD 60m revenue."
 - **How defensible it is.** Would their own finance function recognise this number.
 
 **The honesty rule.** If the cost of inaction is `UNKNOWN` after the call, you did not run a discovery call. You had a conversation. Say that plainly to the user and offer the two real options:
@@ -129,8 +129,8 @@ Notes block, in exactly this shape, because `proposal` parses these keys:
 - debrief: briefs/<id>-debrief-<YYYY-MM-DD>.md (<YYYY-MM-DD>)
 - stated_problem: <one line>
 - real_problem: <one line> - <stated|inferred|UNKNOWN>
-- cost_of_inaction: GBP 600000 per quarter - stated - four points of gross margin on GBP 60m revenue
-- budget: GBP 25000 to 40000 - inferred - <UNKNOWN if neither>
+- cost_of_inaction: USD 600000 per quarter - stated - four points of gross margin on USD 60m revenue
+- budget: USD 25000 to 40000 - inferred - <UNKNOWN if neither>
 - decision: signs: <name, title> / blocks: <name, title> / process: <one line> / date driver: <one line>
 ```
 

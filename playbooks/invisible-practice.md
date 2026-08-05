@@ -34,9 +34,9 @@ A task that takes twenty minutes, done four times a week:
 
 Fifty-eight hours. That is a working fortnight, spent on one small thing that never once felt like a problem.
 
-Now price it. Take the practice's own effective hourly value: annual delivery revenue divided by annual delivery hours. Say a coaching practice bills GBP 108,000 across 1,056 delivery hours a year, which is 24 hours a week across 44 weeks. That is GBP 102 an hour. Call it 100.
+Now price it. Take the practice's own effective hourly value: annual delivery revenue divided by annual delivery hours. Say a coaching practice bills USD 108,000 across 1,056 delivery hours a year, which is 24 hours a week across 44 weeks. That is USD 102 an hour. Call it 100.
 
-Fifty-eight hours at GBP 100 is **GBP 5,800 a year**, for one task.
+Fifty-eight hours at USD 100 is **USD 5,800 a year**, for one task.
 
 Then the payback, using `time-audit`'s arithmetic:
 
@@ -51,7 +51,7 @@ Fifty-eight hours a year is 4.8 a month. If the task automates to 70 per cent, t
 6 / 3.4 = 1.8 months
 ```
 
-Under two months to pay back, and GBP 4,000 a year afterwards. That is the whole method. The rest of this playbook is about which tasks you point it at, and the answer is not the one you expect.
+Under two months to pay back, and USD 4,000 a year afterwards. That is the whole method. The rest of this playbook is about which tasks you point it at, and the answer is not the one you expect.
 
 ---
 
@@ -59,13 +59,13 @@ Under two months to pay back, and GBP 4,000 a year afterwards. That is the whole
 
 This is the important section.
 
-Ask any practitioner what eats their week and you will get the same shape of answer: the quarterly VAT return, the annual insurance renewal, the horrible reconciliation in January. These are the tasks people complain about. They are also, almost always, small.
+Ask any practitioner what eats their week and you will get the same shape of answer: the quarterly sales tax return, the annual insurance renewal, the horrible reconciliation in January. These are the tasks people complain about. They are also, almost always, small.
 
 The tasks that actually consume the week are twelve minutes long, happen five times a week, and provoke no feeling at all. `time-audit` says this plainly: reconstruction from a calendar consistently under-counts the small repeated tasks, which are precisely the ones the audit is looking for. Your memory has the same bug as your calendar.
 
 Here is a worked list from an invented coaching practice with four clients. Every row uses the same formula.
 
-| Task | Minutes | Times a week | Hours a year | At GBP 100 |
+| Task | Minutes | Times a week | Hours a year | At USD 100 |
 | --- | --- | --- | --- | --- |
 | Retyping actions from your notebook into the client document | 12 | 5 | 44 | 4,400 |
 | Finding the current version of a document | 6 | 8 | 35 | 3,500 |
@@ -74,9 +74,9 @@ Here is a worked list from an invented coaching practice with four clients. Ever
 | Copying the same client detail between three places | 15 | 2 | 22 | 2,200 |
 | **Total** | | | **157** | **15,700** |
 
-Now the one they complain about. The quarterly VAT return: four hours, four times a year. **Sixteen hours. GBP 1,600.**
+Now the one they complain about. The quarterly sales tax return: four hours, four times a year. **Sixteen hours. USD 1,600.**
 
-One hundred and fifty-seven hours against sixteen. Ten to one. And the five rows in the table are individually easier to remove than the VAT return, because each one is a single repeated motion with no external body attached to it.
+One hundred and fifty-seven hours against sixteen. Ten to one. And the five rows in the table are individually easier to remove than the sales tax return, because each one is a single repeated motion with no external body attached to it.
 
 The practitioner in this example has spent two years intending to hire a bookkeeper for the sixteen-hour problem and has never once noticed the 157-hour one, because no single instance of it was ever bad enough to remember.
 

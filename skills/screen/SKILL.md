@@ -133,7 +133,7 @@ Do it the same day and do it in four lines. A decline that arrives late, or wrap
 Thanks for coming back to me.
 
 I don't think I'm the right person for this one - the work I do sits with
-owner-managed manufacturers above about GBP 40m, and the fit isn't close
+owner-managed manufacturers above about USD 40m, and the fit isn't close
 enough for me to be useful.
 
 One thing that might help anyway: the changeover figure is the one I'd look

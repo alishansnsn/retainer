@@ -62,7 +62,7 @@ Use OpenOutreach when the manual path is what is limiting you, and when you have
 Work these sources in this order. The order is by yield per hour, not by convenience.
 
 1. **Trade association member directories.** Highest yield source in most B2B sectors and almost nobody uses it. Members are pre-filtered by sector and often by size. Find the association, find `/members`, read the list.
-2. **Statutory registers.** Company registries let you filter by industry code, turnover band and region. In the UK, Companies House and its SIC codes. Most countries have an equivalent. Free, structured, and current.
+2. **Statutory registers.** Company registries let you filter by industry code, turnover band and region. In the UK, the public company register and its SIC codes. Most countries have an equivalent. Free, structured, and current.
 3. **Conference speaker and sponsor lists.** Last three years of the sector's main events. Speakers are senior and identifiable. Sponsors tell you who sells into this market, which is your best source of warm routes later.
 4. **Award shortlists.** Sector awards publish shortlists with company names and often the specific achievement, which doubles as a signal for `signal-watch`.
 5. **Trade press supplier and buyer listings.** Industry publications run directories and annual rankings.
@@ -94,7 +94,7 @@ Record rejections with the reason. Do not silently drop them. The rejection log 
 ```
 Rejected:
 - Merridale Group - PE-backed, acquired 2026-03 - filter 1
-- Santon Foods - GBP 8m revenue - below size band
+- Santon Foods - USD 8m revenue - below size band
 ```
 
 If more than 60 per cent of candidates fail, the search grammar and the ICP disagree. Say so and stop. Fix one of them before continuing.

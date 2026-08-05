@@ -17,7 +17,7 @@ A single pipe-delimited table. Nine columns, in this order, always present.
 | 5 | `next_action` | One imperative sentence. Starts with a verb. Optional prefixes below. |
 | 6 | `due` | `YYYY-MM-DD`, or `-` if there is no date. |
 | 7 | `last_touch` | `YYYY-MM-DD` of the last real contact, or `-` if never. |
-| 8 | `value` | Fee or expected fee, with currency: `GBP 29000`. Use `-` if unknown. |
+| 8 | `value` | Fee or expected fee, with currency: `USD 29000`. Use `-` if unknown. |
 | 9 | `signal` | Short trigger event plus its date: `new ops director 2026-07-14`. Use `-` if none. |
 
 ### The four `type` values
@@ -107,7 +107,7 @@ awk -F'\t' -v today="$(date +%F)" '
 
 | id | name | type | stage | next_action | due | last_touch | value | signal |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| example-co | Example Co | prospect | 02 | Find the operations lead and a route in | 2026-08-04 | - | GBP 25000 | new site opening 2026-07-22 |
+| example-co | Example Co | prospect | 02 | Find the operations lead and a route in | 2026-08-04 | - | USD 25000 | new site opening 2026-07-22 |
 
 Delete the example row when you add your first real one. Keep the header and separator rows.
 

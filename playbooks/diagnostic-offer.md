@@ -30,7 +30,7 @@ Vagueness kills this. If the buyer cannot picture the thing, they are buying a m
 
 **Duration.** Three weeks, fixed. Long enough to see real data, short enough that the decision is still live. Not "four to six weeks". A date.
 
-**Price.** Ten to twenty per cent of the full engagement. On a GBP 30,000 engagement, GBP 3,000 to GBP 6,000. Below ten per cent it reads as a token and gets treated as a deposit. Above twenty per cent you are selling against yourself.
+**Price.** Ten to twenty per cent of the full engagement. On a USD 30,000 engagement, USD 3,000 to USD 6,000. Below ten per cent it reads as a token and gets treated as a deposit. Above twenty per cent you are selling against yourself.
 
 **Outputs. Four, fixed, and named in the agreement.**
 
@@ -47,22 +47,22 @@ That fourth line is what makes the whole thing work, and it is covered further d
 
 ## The arithmetic
 
-Take a practice with four selling hours a week and a standard engagement at GBP 30,000.
+Take a practice with four selling hours a week and a standard engagement at USD 30,000.
 
-**The free model.** Thirteen weeks in a quarter, so 52 selling hours. At three hours a call, around sixteen calls, and every selling hour is gone. Conversion of one in eight - **a working figure to replace with your own measurement** - gives two engagements. GBP 60,000 for the quarter. The other fourteen conversations produced goodwill and calendar entries.
+**The free model.** Thirteen weeks in a quarter, so 52 selling hours. At three hours a call, around sixteen calls, and every selling hour is gone. Conversion of one in eight - **a working figure to replace with your own measurement** - gives two engagements. USD 60,000 for the quarter. The other fourteen conversations produced goodwill and calendar entries.
 
 **The paid model.** The front door is now a thirty-minute qualification call. Sixteen of those is eight hours, plus screening, call it twelve selling hours against fifty-two. Forty come back.
 
-Of the sixteen who would have taken a free call, six buy the diagnostic at GBP 4,500. Another working number, and the one to be most sceptical of.
+Of the sixteen who would have taken a free call, six buy the diagnostic at USD 4,500. Another working number, and the one to be most sceptical of.
 
-- Diagnostic revenue: six at GBP 4,500 is GBP 27,000.
+- Diagnostic revenue: six at USD 4,500 is USD 27,000.
 - Delivery cost: ten hours each, so 60 hours, out of delivery capacity rather than selling capacity.
-- Of the six, three go on to the engagement: GBP 90,000.
-- Quarter total: GBP 117,000 against GBP 60,000.
+- Of the six, three go on to the engagement: USD 90,000.
+- Quarter total: USD 117,000 against USD 60,000.
 
 Conversion on the front door went from two in sixteen to three in six. Twelve and a half per cent to fifty.
 
-Now the honest part, because that comparison only holds at those working numbers. Fix the six diagnostic sales and solve for the conversion rate at which the paid model stops winning. Total revenue is GBP 27,000 plus six times the conversion rate times GBP 30,000. Set that equal to GBP 60,000 and the rate is eighteen per cent. **Below about one in five diagnostic buyers going on, the paid door loses against the free one.** That is the number to measure after your first six. Not the ones above it.
+Now the honest part, because that comparison only holds at those working numbers. Fix the six diagnostic sales and solve for the conversion rate at which the paid model stops winning. Total revenue is USD 27,000 plus six times the conversion rate times USD 30,000. Set that equal to USD 60,000 and the rate is eighteen per cent. **Below about one in five diagnostic buyers going on, the paid door loses against the free one.** That is the number to measure after your first six. Not the ones above it.
 
 One more constraint, and it is the one people hit first. Three engagements at roughly 120 delivery hours each is 360, plus 60 hours of diagnostics, which is 420. A practice with thirty delivery hours a week has 390 in a quarter. The third engagement starts late, or the price goes up. `capacity` covers that ceiling, and this model reaches it faster than the free one.
 
@@ -72,7 +72,7 @@ One more constraint, and it is the one people hit first. Three engagements at ro
 
 The objection is intuitive: price the front door and fewer people walk through it, so fewer people buy the thing behind it. The first half is true. The second half does not follow, because the people filtered out were never going to buy the engagement.
 
-Consider what refusing to pay GBP 4,500 for a diagnosis tells you about someone contemplating a GBP 30,000 engagement. Either they do not believe the problem is worth GBP 30,000 to fix, or they do not believe you are the person to fix it, or they are collecting options for somebody who has not been named. Each of those is a no that has not been said yet. The free call resolves none of them. It moves the no six weeks later, after you have written a proposal.
+Consider what refusing to pay USD 4,500 for a diagnosis tells you about someone contemplating a USD 30,000 engagement. Either they do not believe the problem is worth USD 30,000 to fix, or they do not believe you are the person to fix it, or they are collecting options for somebody who has not been named. Each of those is a no that has not been said yet. The free call resolves none of them. It moves the no six weeks later, after you have written a proposal.
 
 The ones who pay have crossed the only threshold that matters: the problem is real, it is worth money, and you are a plausible person to spend it with. Everything after that is scope.
 
@@ -118,7 +118,7 @@ Does the diagnostic fee come off the engagement fee?
 
 **No. Take the position and hold it.**
 
-The moment the fee is creditable, it is a deposit. A deposit is a reservation rather than a purchase, and the buyer's story becomes "I put GBP 4,500 down against a thing I might do" rather than "I bought a diagnosis". That undoes the threshold-crossing above, which was the main reason for charging. It also teaches them, correctly, that the diagnosis was free all along and they are paying for the writing up. That is the position `screen` scores a 3 against when a prospect asks for a free sample.
+The moment the fee is creditable, it is a deposit. A deposit is a reservation rather than a purchase, and the buyer's story becomes "I put USD 4,500 down against a thing I might do" rather than "I bought a diagnosis". That undoes the threshold-crossing above, which was the main reason for charging. It also teaches them, correctly, that the diagnosis was free all along and they are paying for the writing up. That is the position `screen` scores a 3 against when a prospect asks for a free sample.
 
 And it wrecks the honest ending. If the fee is creditable and there turns out to be no engagement to credit it against, you have taken money for nothing in their reading, whatever the document says. Non-creditable is the only structure in which "you do not need me" is a clean sentence.
 

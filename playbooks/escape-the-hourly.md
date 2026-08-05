@@ -30,7 +30,7 @@ That is the whole method. It takes an evening and it is the closest thing to a s
 
 ## Worked, at a real practice
 
-An advisory practice serving owner-managed distribution and wholesale businesses, roughly GBP 20m to GBP 80m revenue. The pitch is "we get the cash out of your stock". Nine completed engagements over four years. Recent clients include Portway Logistics, Norbury Foods and Ledgate Group.
+An advisory practice serving owner-managed distribution and wholesale businesses, roughly USD 20m to USD 80m revenue. The pitch is "we get the cash out of your stock". Nine completed engagements over four years. Recent clients include Portway Logistics, Norbury Foods and Ledgate Group.
 
 Here is the collapsed list, with the count.
 

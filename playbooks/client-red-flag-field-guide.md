@@ -16,7 +16,7 @@ The information was there. It arrived early, in writing, and it was ignored beca
 
 One rule governs it, from `icp-define`: **a filter you can only apply in hindsight is a regret, not a filter.** Every tell below is observable before signature. "They were not committed" is not a tell. It is a description of the wreckage.
 
-The costs are priced against one invented practice: three concurrent slots, GBP 24,000 an engagement, four months a term, four selling hours a week, 34 delivery hours per client per month, which values a delivery hour at about GBP 176. Put your own numbers in.
+The costs are priced against one invented practice: three concurrent slots, USD 24,000 an engagement, four months a term, four selling hours a week, 34 delivery hours per client per month, which values a delivery hour at about USD 176. Put your own numbers in.
 
 ---
 
@@ -25,7 +25,7 @@ The costs are priced against one invented practice: three concurrent slots, GBP 
 | What you observe | What it usually predicts | What it costs if you take it anyway |
 | --- | --- | --- |
 | Nobody can name who signs | A sponsor building an internal case, and a decision that stalls at month two | Eleven selling hours to a no, a third of a month's capacity. Or a signer who inherits a fee they did not choose |
-| The fee comes out of someone else's budget | Two buyers, one absent. Scope gets renegotiated by the one not in the room | A term spent selling the work twice. Two extra unpaid meetings a month, about GBP 1,400 of delivery capacity |
+| The fee comes out of someone else's budget | Two buyers, one absent. Scope gets renegotiated by the one not in the room | A term spent selling the work twice. Two extra unpaid meetings a month, about USD 1,400 of delivery capacity |
 | They want your rate before describing the problem | They are buying an input. You carry the hour for the whole engagement | The unit, which `playbooks/metered.md` prices. On one term, a fee 20 to 30 per cent below what the result would have carried |
 | They fired the last two suppliers and both were incompetent | Sometimes a hard market. More often a buyer nobody can satisfy | The whole fee plus the reference. `screen` weights this a 3 |
 | Urgent timeline, slow decision process | The conditions that produced the delay are still in the building | Two to three weeks waiting on decisions you were told were made. On four months, 15 per cent of the delivery you sold |

@@ -44,7 +44,7 @@ Metadata. Keep it to these fields, in this order.
 - skill: icp-find
 - stage: 02
 - ran: 2026-07-18
-- input: "UK chilled food manufacturers, GBP 40m to 120m revenue, private label"
+- input: "UK chilled food manufacturers, USD 40m to 120m revenue, private label"
 - output: 34 named organisations, 22 passed the anti-ICP filter
 - worked: yes
 - cost: about 25 minutes, no paid tools

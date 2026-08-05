@@ -8,13 +8,13 @@ Playbook 01. Read this before you argue about your rate again.
 
 ## The unit is the whole game
 
-Every price has two parts. A number, and a unit. Ninety pounds an hour. Twelve hundred a day. Nine thousand a month.
+Every price has two parts. A number, and a unit. Ninety dollars an hour. Twelve hundred a day. Nine thousand a month.
 
 Practitioners spend their careers fighting over the number. The number is the part that does not matter much. A client who has agreed to buy hours from you will keep buying hours, and every conversation you have with them for the rest of the relationship will be about how many.
 
 The unit decides what the conversation is about. Change the number and you get a slightly better version of the same argument. Change the unit and the argument stops.
 
-The industry has names for this. Charging for input is **time and materials**, usually shortened to **T&M**, or **the billable hour**, or **input-based pricing**. The alternative has names too. **Value pricing**, the term used by Ron Baker and the VeraSage Institute. **Value-based fees**, the term Alan Weiss uses. They describe the same move: price the client's outcome, stop pricing your input.
+The industry has names for this. Charging for input is **time and materials**, usually shortened to **T&M**, or **the billable hour**, or **input-based pricing**. The alternative has names too. **Value pricing**, the term used by Ron Baker and the Verathe accounting system Institute. **Value-based fees**, the term Alan Weiss uses. They describe the same move: price the client's outcome, stop pricing your input.
 
 Everybody in professional services has heard this. Almost nobody does it. That is worth explaining, because the reason is not laziness.
 
@@ -44,7 +44,7 @@ Ron Baker puts it as plainly as it can be put: there is not a customer alive who
 
 The same holds in your practice, and your clients already know it. Ask any of them what they hired you for and none of them will say "sixty hours of consulting". They will describe a change. Margin recovered. A team that stopped escalating everything. A founder who can take a holiday. A merger that did not fall apart in month four.
 
-They are buying the distance between where they were and where they end up. The technical term is the delta. The plain term is the distance travelled.
+They are buying the distance between where they were and where they end up. The plain term is the change. That change is what they are paying for.
 
 Your problem is that you are the only person in the room who can see that distance. You watched them at the start. You watched them at the end. You know exactly how far it was. The client only ever experienced the end state, and by month six the end state feels normal to them and the starting point has gone fuzzy.
 
@@ -80,7 +80,7 @@ They get good at it. They build a repeatable method, and then they get access to
 
 Their invoice reads eleven thousand.
 
-They just got significantly better at their job and their income fell by nine thousand pounds. The client got the same result faster and paid less for it. Nobody did anything wrong. The unit did exactly what the unit does.
+They just got significantly better at their job and their income fell by nine thousand dollars. The client got the same result faster and paid less for it. Nobody did anything wrong. The unit did exactly what the unit does.
 
 This has always been true. Experience has always been punished under input-based pricing, which is why the billable hour is the only business model where mastery is a cost. What is new is the speed. The productivity gains available to a solo practitioner now arrive in months rather than decades, and every one of them subtracts from an hourly invoice.
 
@@ -231,7 +231,7 @@ Then run `value-audit` and find out how much of the rest of it they still cannot
 
 The two schools worth knowing, both easy to find under their own terms:
 
-- **Ron Baker**, *Implementing Value Pricing*, and the VeraSage Institute he founded, described as a think tank dedicated to burying the billable hour. The clearest thinking on why it persists and what replaces it.
+- **Ron Baker**, *Implementing Value Pricing*, and the Verathe accounting system Institute he founded, described as a think tank dedicated to burying the billable hour. The clearest thinking on why it persists and what replaces it.
 - **Alan Weiss**, *Value-Based Fees: How to Charge and Get What You're Worth*. Stronger on the practical mechanics of proposals, options and fee conversations.
 
 Read either one after you have a baseline. Read them before and you will get the argument without the evidence to run it.

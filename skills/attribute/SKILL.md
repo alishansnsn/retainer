@@ -133,7 +133,7 @@ The grade travels with the claim into `case` and into section 8 of `PRACTICE.md`
 
 One sentence, or at most three, in this shape. It is written to be repeated by somebody else.
 
-> "Gross margin on the two chilled families moved from 22.4 per cent to 25.5 per cent between August and January. On the six-quarter trend it would have been about 20.6, so the distance is nearer five points than three. We claim about two of it, from yield and changeover. Roughly half a point is the March price increase, which was agreed before we started. About a point is their operations team running the changeover discipline every day, which we designed and did not do. The rest we cannot explain. The figure is from their Sage 200 management pack, page 4, on the same cut as the baseline, signed by their Financial Controller on 6 February."
+> "Gross margin on the two chilled families moved from 22.4 per cent to 25.5 per cent between August and January. On the six-quarter trend it would have been about 20.6, so the distance is nearer five points than three. We claim about two of it, from yield and changeover. Roughly half a point is the March price increase, which was agreed before we started. About a point is their operations team running the changeover discipline every day, which we designed and did not do. The rest we cannot explain. The figure is from their the accounting system management pack, page 4, on the same cut as the baseline, signed by their Financial Controller on 6 February."
 
 What makes that sentence work, in order of importance:
 

@@ -58,7 +58,7 @@ Definition first, again, in that order, for the same reason as week one.
 
 Take each `## M<n>` block and rebuild the request from its six parts. You are not asking for the current figure. You are asking for this figure:
 
-> "Same cut as the baseline: chilled ready meals only, grouped by product family, excluding the private-label line for the discounter. From the Sage 200 monthly management pack, page 4. Trailing twelve months, this time to 2027-01-31. Nothing excluded except the two shutdown months we excluded last time."
+> "Same cut as the baseline: chilled ready meals only, grouped by product family, excluding the private-label line for the discounter. From the the accounting system monthly management pack, page 4. Trailing twelve months, this time to 2027-01-31. Nothing excluded except the two shutdown months we excluded last time."
 
 Read the `exclusions` field out loud when you ask. It is the part nobody remembers and the part that breaks the comparison. Five months on, the person running the report does not know two months were left out, so they include them, and you end up comparing two different things and calling it a result.
 
@@ -204,7 +204,7 @@ Written out:
 
 | Date | Measure | Value | Cut identical? | Source | Confirmed by |
 | --- | --- | --- | --- | --- | --- |
-| 2027-01-31 | M1 - Gross margin by product family | 25.5% | yes | Sage 200, monthly management pack, page 4 | Financial Controller (2027-02-06) |
+| 2027-01-31 | M1 - Gross margin by product family | 25.5% | yes | the accounting system, monthly management pack, page 4 | Financial Controller (2027-02-06) |
 | 2027-01-31 | M2 - Average changeover time | 44 minutes (median of 3 timed instances: 39, 44, 52) | yes | line time study run 2027-01-27 to 2027-01-29 | Group Operations Manager (2027-02-03) |
 | 2027-01-31 | M3 - What the team says happens today | 4 verbatim sentences, see 2027-01-31 note | yes | recorded in person, 2027-01-31 | no |
 ```

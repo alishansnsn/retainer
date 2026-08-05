@@ -14,7 +14,7 @@ The second is a report. Three measures recorded in week one, re-cut on identical
 
 **The renewal is won in week one, at the baseline, and lost by opening with "shall we continue".**
 
-This assumes the ledger exists. If it does not, read `playbooks/transformation-ledger.md` and record a baseline mid-flight before opening anything.
+This assumes the ledger exists. If it does not, read `playbooks/evidence-ledger.md` and record a baseline mid-flight before opening anything.
 
 ---
 
@@ -52,7 +52,7 @@ Their next thirty seconds go somewhere else. There is no question to answer, so 
 
 ## Worked: Brackwell Components
 
-A precision engineering subcontractor, 140 staff. Twelve months at GBP 7,500 a month on delivery performance. Term ends 2027-04-30, conversation opened 2027-02-16. The re-cut, signed by their Operations Director:
+A precision engineering subcontractor, 140 staff. Twelve months at USD 7,500 a month on delivery performance. Term ends 2027-04-30, conversation opened 2027-02-16. The re-cut, signed by their Operations Director:
 
 | Measure | Baseline (2026-04-30) | Re-cut (2027-01-31) | Cut identical? |
 | --- | --- | --- | --- |
@@ -132,4 +132,4 @@ When you can see that coming, and you usually can, the ordering changes. The evi
 - `proposal` writes the fee up as options, after they have responded to the report.
 - `end` closes cleanly when the answer is no, and hands the relationship on as an advocate rather than a loss.
 
-The record all of this reads from is built in `playbooks/transformation-ledger.md`. The twelve monthly pages that make this conversation unsurprising are in `playbooks/evidence-over-effort.md`.
+The record all of this reads from is built in `playbooks/evidence-ledger.md`. The twelve monthly pages that make this conversation unsurprising are in `playbooks/evidence-over-effort.md`.

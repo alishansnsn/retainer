@@ -32,7 +32,7 @@ Worse, volume buries the signal. Twelve hours of your attention this month is ha
 
 ---
 
-## 3. Senior clients are saturated, so near-zero load wins
+## 3. Senior clients are saturated, so the lowest possible demand on their attention wins
 
 The people worth serving already have more inputs than they can process. Another newsletter, another framework, another 40-page report is a cost to them, not a gift. Their scarce resource is attention, and every piece of work you hand over spends some of it.
 

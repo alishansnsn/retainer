@@ -74,7 +74,7 @@ Get the next number like this rather than keeping a counter file:
 grep -ho 'INV-[0-9]\{4\}' .state/engagements.md | sort -u | tail -1
 ```
 
-VAT or sales tax position comes from `vat_position` and is copied as a fact. **What you are required to charge, register for or state is a question for your accountant and this repo is not one.** The same goes for statutory late payment interest, which exists in many jurisdictions and is not the same thing as the interest clause in your contract.
+sales tax or sales tax position comes from `vat_position` and is copied as a fact. **What you are required to charge, register for or state is a question for your accountant and this repo is not one.** The same goes for statutory late payment interest, which exists in many jurisdictions and is not the same thing as the interest clause in your contract.
 
 ## Step 3 - The evidence page
 
@@ -123,7 +123,7 @@ A practice raising fewer than forty invoices a year does not need the integratio
 Write one `invoice:` line per invoice into the notes block for that `id`. The key repeats, in the same way `touch:` and `change:` repeat. Append, never rewrite.
 
 ```
-invoice: INV-0114 - GBP 11600 - raised 2026-08-01, due 2026-08-31 - draft (2026-08-01) - portal
+invoice: INV-0114 - USD 11600 - raised 2026-08-01, due 2026-08-31 - draft (2026-08-01) - portal
 ```
 
 States are `draft`, `sent`, `part-paid`, `paid`, `written-off`. The date in brackets is the date that state was reached. When the state changes, append a new line rather than editing the old one, so the file carries the history and `chase` can see how long each stage took.
@@ -171,7 +171,7 @@ Next: read it, then send it. Nothing has been sent.
 - Never address an invoice to the trading name when `legal_entity` says otherwise.
 - Never raise the next scheduled invoice while an earlier one is at rung 3 or beyond in `chase`. Two unpaid invoices is a different conversation from one, and it should be a deliberate one.
 - Never read, echo, copy or write down an API token. Reference the variable name.
-- Never give tax, VAT or statutory interest advice. Name it as a question for their accountant and stop.
+- Never give tax, sales tax or late-payment interest advice. Name it as a question for their accountant and stop.
 
 ## Judgement the user has to make, not you
 

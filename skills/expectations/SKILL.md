@@ -74,7 +74,7 @@ The failure it prevents is specific and expensive: you present a recommendation 
 
 Three lines:
 
-> You decide anything inside the agreed scope and under GBP 20,000 of committed spend.
+> You decide anything inside the agreed scope and under USD 20,000 of committed spend.
 > Anything above that goes to the Board, which meets on the second Tuesday.
 > Anything touching headcount goes to the Group HR Director first, and that takes about two weeks.
 

@@ -57,7 +57,7 @@ These are the definitions this skill uses. State them on every output, because a
 
 The sum of the `value` column across `type: client` rows whose engagement overlaps the period, **allocated to the period** rather than counted whole.
 
-Allocation matters. A GBP 29,000 engagement running from 1 August to 7 November is not GBP 29,000 of Q3 revenue. Split it by the share of the engagement term that falls inside the period, straight-line, using `starts` and `ends` from `clients/<id>/brief.md`.
+Allocation matters. A USD 29,000 engagement running from 1 August to 7 November is not USD 29,000 of Q3 revenue. Split it by the share of the engagement term that falls inside the period, straight-line, using `starts` and `ends` from `clients/<id>/brief.md`.
 
 Exclude `prospect`, `declined` and `past` rows. A proposal out for signature is not booked, however confident anyone is. `close-plan` is explicit about why and `forecast` is where that number belongs.
 
@@ -136,23 +136,23 @@ This skill writes no notes keys. It reads the ones `invoice` and `chase` wrote a
 ```
 Revenue - <period> - <YYYY-MM-DD>
 
-Booked      GBP <n>   signed and allocated to this period
-Delivered   GBP <n>   term elapsed against booked
-Collected   GBP <n>   cleared into the account
+Booked      USD <n>   signed and allocated to this period
+Delivered   USD <n>   term elapsed against booked
+Collected   USD <n>   cleared into the account
 
-Work you owe        GBP <n>   booked not yet delivered
-Funding them        GBP <n>   delivered not yet collected  = <n> days
-Deposits held       GBP <n>   collected ahead of delivery
+Work you owe        USD <n>   booked not yet delivered
+Funding them        USD <n>   delivered not yet collected  = <n> days
+Deposits held       USD <n>   collected ahead of delivery
 
-Against target      collected <n>% / delivered <n>% / booked <n>% of GBP <n>
-Against floor       <which of the three have cleared GBP <n>>
-quarter.md says     committed GBP <n>  <- agrees | DISAGREES by GBP <n> (<ids>)
+Against target      collected <n>% / delivered <n>% / booked <n>% of USD <n>
+Against floor       <which of the three have cleared USD <n>>
+quarter.md says     committed USD <n>  <- agrees | DISAGREES by USD <n> (<ids>)
 
 OUTSTANDING
-  0-30    GBP <n>   <refs>
-  31-60   GBP <n>   <refs>
-  61-90   GBP <n>   <refs>
-  90+     GBP <n>   <refs>   <- chase rung <n>
+  0-30    USD <n>   <refs>
+  31-60   USD <n>   <refs>
+  61-90   USD <n>   <refs>
+  90+     USD <n>   <refs>   <- chase rung <n>
 
 Largest client: <name> at <n>% of collected  <- concentration risk, if over 40%
 

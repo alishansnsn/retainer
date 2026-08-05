@@ -31,7 +31,7 @@ For each prospect, find the person currently holding a title from the buyer list
 Source order. Stop at the first source that gives you a dated answer.
 
 1. **The organisation's own leadership or about page.** Primary, and usually current.
-2. **Statutory filings.** Director appointments and resignations are dated and legally filed. In the UK, Companies House. This is the only source that tells you when someone arrived.
+2. **Statutory filings.** Director appointments and resignations are dated and legally filed. In the UK, the public company register. This is the only source that tells you when someone arrived.
 3. **Press releases and trade press appointment notices.** Dated, and often say what the person was brought in to do, which is worth more than the title.
 4. **Professional network profile.** Check the start date on the current role, not just the title.
 5. **Conference speaker bios and podcast appearances.** Slower, and richer. This is where you find out what they actually care about, which is what `outreach` needs.

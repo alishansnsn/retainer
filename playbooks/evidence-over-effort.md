@@ -18,7 +18,7 @@ Most late payment in professional services is not refusal. It is an invoice nobo
 
 So the core move in this playbook is cheap and slightly undignified in its simplicity. **Attach one page of evidence to the invoice.** Four lines, six at the outside. What moved, where the number came from, what happened this period, what is next. It gives the approver something to point at when their director asks what this is, and it puts the distance travelled in front of the buyer on the exact day they are pricing you.
 
-`playbooks/transformation-ledger.md` is about recording the distance. This playbook is about what you say about it, month to month, while the engagement is still running.
+`playbooks/evidence-ledger.md` is about recording the distance. This playbook is about what you say about it, month to month, while the engagement is still running.
 
 ---
 
@@ -32,7 +32,7 @@ Three things it does to you.
 
 **It teaches them that effort is the unit.** You cannot spend eleven months describing meetings held and documents produced, and then in month twelve ask to be priced on a result. You trained them. They learned. `playbooks/metered.md` says the unit is the whole game, and the monthly report is where the unit gets reinforced twelve times a year.
 
-**It hands them a document whose only reasonable response is comparison.** Put a list of activity in front of somebody who is paying GBP 6,500 a month and there is exactly one thing they can do with it, whether they mean to or not. They weigh the list against the fee. You wrote the document that invites the comparison, you chose which items appeared on it, and you still lose, because a list of eleven activities never looks like GBP 6,500 to anyone.
+**It hands them a document whose only reasonable response is comparison.** Put a list of activity in front of somebody who is paying USD 6,500 a month and there is exactly one thing they can do with it, whether they mean to or not. They weigh the list against the fee. You wrote the document that invites the comparison, you chose which items appeared on it, and you still lose, because a list of eleven activities never looks like USD 6,500 to anyone.
 
 A short report of what changed cannot be weighed the same way. There is nothing to count.
 
@@ -40,7 +40,7 @@ A short report of what changed cannot be weighed the same way. There is nothing 
 
 ## Rewriting a real one
 
-Here is the kind of update practitioners actually send. This one is from a leadership advisor working with Alderbeck Media, a 70-person agency, on a twelve-month engagement at GBP 6,500 a month.
+Here is the kind of update practitioners actually send. This one is from a leadership advisor working with Alderbeck Media, a 70-person agency, on a twelve-month engagement at USD 6,500 a month.
 
 > **Monthly update - November**
 >
@@ -58,7 +58,7 @@ Here is the kind of update practitioners actually send. This one is from a leade
 >
 > Happy to discuss any of the above.
 
-Two hundred words describing sixteen activities. Every line is true. It reports a busy, competent month. And the only question it can produce is whether sixteen activities is worth GBP 6,500.
+Two hundred words describing sixteen activities. Every line is true. It reports a busy, competent month. And the only question it can produce is whether sixteen activities is worth USD 6,500.
 
 Now the same month as an evidence note.
 
@@ -68,7 +68,7 @@ Now the same month as an evidence note.
 >
 > **Where the number came from.** Their own workflow tracker, escalation view, exported by the Operations Manager. Same export as 2026-06-30.
 >
-> **What happened this period.** The leadership team agreed decision rights on spend under GBP 5,000 and on client scope changes, and the Client Services Director now settles both without him. He has stopped being copied on production escalations.
+> **What happened this period.** The leadership team agreed decision rights on spend under USD 5,000 and on client scope changes, and the Client Services Director now settles both without him. He has stopped being copied on production escalations.
 >
 > **What we claim.** Most of the fall is the decision rights work. Some of it is the new Operations Manager, who started in September and was hired before this engagement began, and we are not claiming that part.
 >
@@ -145,4 +145,4 @@ The same applies, more mildly, to a client whose procurement function genuinely 
 - `invoice` raises the payment on the timing the contract already fixed, gets the seven administrative fields right, and attaches the evidence page to it.
 - `chase` runs the ladder when the invoice goes unpaid anyway, which happens far less often once the evidence page is standard.
 
-For how the underlying record is built, read `playbooks/transformation-ledger.md`. For what happens to twelve of these pages at the end of a term, read `playbooks/renewal-conversation.md`.
+For how the underlying record is built, read `playbooks/evidence-ledger.md`. For what happens to twelve of these pages at the end of a term, read `playbooks/renewal-conversation.md`.

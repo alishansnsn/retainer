@@ -7,7 +7,7 @@ description: Project next quarter from contracted carry-in, renewals due and the
 
 A forecast is a decision aid, not a prediction. It exists to answer one question: is there a gap between what is likely and what is needed, and is it big enough to change what happens this week.
 
-A single number cannot answer that, because a single number carries no information about how wrong it might be. A practice that forecasts GBP 70,000 and needs GBP 60,000 is either fine or in serious trouble depending entirely on the width of the range, and the width is the part everyone drops.
+A single number cannot answer that, because a single number carries no information about how wrong it might be. A practice that forecasts USD 70,000 and needs USD 60,000 is either fine or in serious trouble depending entirely on the width of the range, and the width is the part everyone drops.
 
 So this skill produces a range, states how it was built, and states how much confidence the underlying data can support. **On a solo practice's sample sizes, that is usually much less than the arithmetic suggests, and saying so is the most useful thing this file does.**
 
@@ -148,28 +148,28 @@ Forecast - <horizon> - <YYYY-MM-DD>
 <SCENARIO, NOT A FORECAST - built on <n> closed engagements> if n < 10
 
 BOOKED
-  Low     GBP <n>   carry-in only
-  Mid     GBP <n>   + renewals x <n>% + pipeline weighted
-  High    GBP <n>   + all renewals + stage 04 at full value
+  Low     USD <n>   carry-in only
+  Mid     USD <n>   + renewals x <n>% + pipeline weighted
+  High    USD <n>   + all renewals + stage 04 at full value
 
 COLLECTED
-  Low     GBP <n>   Mid  GBP <n>   High  GBP <n>
+  Low     USD <n>   Mid  USD <n>   High  USD <n>
 
-Target GBP <n>   Floor GBP <n>   Mid clears: <floor yes|no> / <target yes|no>
+Target USD <n>   Floor USD <n>   Mid clears: <floor yes|no> / <target yes|no>
 
 COMPONENTS
-  Carry-in    GBP <n>   <n> engagements   <n> suspended and excluded
-  Renewals    GBP <n>   <n> due, rate <n>% from <n> ended engagements | UNKNOWN
-  Pipeline    GBP <n> raw / GBP <n> weighted / GBP <n> can land in the horizon
+  Carry-in    USD <n>   <n> engagements   <n> suspended and excluded
+  Renewals    USD <n>   <n> due, rate <n>% from <n> ended engagements | UNKNOWN
+  Pipeline    USD <n> raw / USD <n> weighted / USD <n> can land in the horizon
 
 ERROR BARS
   Sample      <n> closed engagements behind the weights
-  Timing      GBP <n> moves out of the horizon on a four-week slip
+  Timing      USD <n> moves out of the horizon on a four-week slip
   Concentration  <name> is <n>% of the mid case
   Past error  <n> quarters scored, mean error <n>% | not enough history
   Not modelled  inbound, referrals, early endings, expansions
 
-Gap to floor: GBP <n>
+Gap to floor: USD <n>
 Two actions that close it soonest: <one>, <two>
 
 File: forecast-<YYYY-MM-DD>.md

@@ -262,7 +262,7 @@ This section is an illustration of a filled file. It describes a practice that d
 ### 11.2 Who you serve (ICP)
 
 - Organisation type: owner-managed food and drink manufacturers
-- Size band: GBP 40m to 120m revenue, 80 to 400 staff
+- Size band: USD 40m to 120m revenue, 80 to 400 staff
 - Sector or niche: chilled and ambient food manufacturing, private label heavy
 - Geography: UK and Ireland
 - Buyer role titles: Owner, Managing Director, Group Operations Director
@@ -270,14 +270,14 @@ This section is an illustration of a filled file. It describes a practice that d
 - The situation they are in when they need you: gross margin has fallen three to six points over two years, volume is flat or up, and nobody can say exactly where it went
 - What they have already tried: a Big Four cost review that produced a deck, and a new ERP module nobody uses
 - What they say out loud when they call you: "We are busier than ever and making less money."
-- What it costs them to do nothing, per quarter: on GBP 60m revenue, four points of gross margin is roughly GBP 600k a quarter
+- What it costs them to do nothing, per quarter: on USD 60m revenue, four points of gross margin is roughly USD 600k a quarter
 
 ### 11.3 Who you refuse (anti-ICP)
 
 - Private equity portfolio companies inside their first year of ownership. The sponsor rewrites the mandate every six weeks and the baseline never holds.
-- Businesses under GBP 15m revenue. There is not enough margin to recover to pay for the work, so the engagement cannot succeed on its own terms.
+- Businesses under USD 15m revenue. There is not enough margin to recover to pay for the work, so the engagement cannot succeed on its own terms.
 - Anyone who wants the work framed as headcount reduction. It poisons the shop-floor cooperation the method depends on.
-- Below this fee, decline: GBP 18,000
+- Below this fee, decline: USD 18,000
 - Work you will not do at any price: expert witness, redundancy programmes, interim operational management
 
 ### 11.4 Offer
@@ -286,7 +286,7 @@ This section is an illustration of a filled file. It describes a practice that d
 
 - Name: Margin Recovery
 - Result the client gets: two to four points of gross margin identified and at least half of it recovered inside two quarters
-- Who it is for: chilled manufacturers, GBP 40m plus, with private label exposure
+- Who it is for: chilled manufacturers, USD 40m plus, with private label exposure
 - In scope: line-level yield and waste analysis, changeover time study, specification versus actual cost reconciliation, supplier price-variance review, a recovery plan the client's own team runs
 - Out of scope: implementing the plan, hiring, ERP configuration, negotiating with retailers
 - Length: 14 weeks, then an optional quarterly review
@@ -309,10 +309,10 @@ This section is an illustration of a filled file. It describes a practice that d
 ### 11.5 Pricing and unit
 
 - Current unit priced on: month, for Offer A. Day, for one legacy client.
-- Rate as quoted: Offer A, GBP 9,000 a month for 14 weeks. Offer B, GBP 2,200 a quarter.
-- Typical engagement total: GBP 29,000
+- Rate as quoted: Offer A, USD 9,000 a month for 14 weeks. Offer B, USD 2,200 a quarter.
+- Typical engagement total: USD 29,000
 - Payment terms: 40 per cent on signature, balance monthly
-- Highest fee ever accepted: GBP 46,000. The client had already lost a retailer listing over cost and had a board date to hit.
+- Highest fee ever accepted: USD 46,000. The client had already lost a retailer listing over cost and had a board date to hit.
 - Last time you raised your rate: 2025-09
 - Discount you gave most recently, and why: 15 per cent to a referred client because the referrer asked. No reason connected to the value of the work.
 - Hours actually worked on your last engagement: 210
@@ -344,7 +344,7 @@ This section is an illustration of a filled file. It describes a practice that d
 | Gross margin recovered on two product families | Halbrook Foods | 3.1 points | 2024-11 | client management accounts, FD sign-off | anonymised |
 | Waste reduced on the ready-meal line | Halbrook Foods | 6.4% to 3.9% | 2024-10 | line waste log | yes |
 | Changeover time cut across four lines | Merren Provisions | 71 min to 44 min | 2025-06 | time study, repeated | anonymised |
-| Annualised margin benefit | Merren Provisions | GBP 780k | 2025-07 | joint model with client Finance | no |
+| Annualised margin benefit | Merren Provisions | USD 780k | 2025-07 | joint model with client Finance | no |
 
 **Gaps:** the Ashcote Dairy engagement produced a bigger result than Halbrook and there is no baseline, so there is no defensible claim from three years of work. Fenwick's baseline is missing the changeover measure because the first two weeks were cut short.
 
@@ -362,8 +362,8 @@ This section is an illustration of a filled file. It describes a practice that d
 - Selling hours available per week: 4
 - Delivery hours available per week: 30
 - Open client slots right now: 1 on Offer A
-- Revenue target for the quarter: GBP 90,000
-- Committed revenue already booked this quarter: GBP 61,400
-- Minimum revenue needed to be fine: GBP 45,000
+- Revenue target for the quarter: USD 90,000
+- Committed revenue already booked this quarter: USD 61,400
+- Minimum revenue needed to be fine: USD 45,000
 - Personal constraints: no travel in school holidays, Fridays are not available
 - What you will not sacrifice: the two weeks on site at the start of every Offer A engagement. Without it there is no baseline, and without a baseline there is no proof.
