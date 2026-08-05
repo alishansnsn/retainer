@@ -1,0 +1,13 @@
+{
+  "name": "pylondev",
+  "owner": {
+    "name": "Ali Shan"
+  },
+  "plugins": [
+    {
+      "name": "retainer",
+      "source": "./",
+      "description": "An operating system for a solo consulting or coaching practice. Stop selling hours, start selling what changed."
+    }
+  ]
+}

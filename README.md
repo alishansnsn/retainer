@@ -144,10 +144,27 @@ The stages are the eleven in `LIFECYCLE.md`. Every one of them is built.
 
 ### How to install it
 
-1. Copy the `skills/` folder into your agent's skills directory. For Claude Code that is `~/.claude/skills/`. Codex, Cursor and Gemini CLI read the same `SKILL.md` format - check their docs for the path.
-2. Copy the `agents/` folder into `~/.claude/agents/`, or your agent's equivalent.
-3. Copy `PRACTICE.md`, `ETHOS.md`, `.state/`, `clients/`, `brand/` and `playbooks/` into the folder where you want your practice to live. This is your working directory from now on.
-4. Open your agent in that folder and run the `init` skill.
+Add the marketplace, then install:
+
+```
+/plugin marketplace add alishansnsn/retainer
+/plugin install retainer@pylondev
+```
+
+That installs all 47 skills and 10 agents, namespaced so they do not collide
+with anything else you have. Run `/plugin marketplace update` to pull changes.
+
+Then scaffold your practice into whatever directory you want to work from:
+
+```
+git clone https://github.com/alishansnsn/retainer /tmp/retainer-src
+cp -R /tmp/retainer-src/{PRACTICE.md,ETHOS.md,playbooks,brand,.state,clients,ledger} .
+```
+
+Run `init` from that directory. It interviews you and fills in PRACTICE.md.
+
+Prefer to install by hand? Copy `skills/` into `~/.claude/skills/` and `agents/`
+into `~/.claude/agents/`, then do the scaffold step above.
 
 `init` will ask you about twenty questions and write your `PRACTICE.md`. Budget thirty minutes. Answer honestly, including the numbers. The rest of the system is only as good as that file.
 
