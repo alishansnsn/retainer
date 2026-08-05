@@ -14,7 +14,7 @@ The second is a report. Three measures recorded in week one, re-cut on identical
 
 **The renewal is won in week one, at the baseline, and lost by opening with "shall we continue".**
 
-All of this assumes the ledger exists. If it does not, read `playbooks/transformation-ledger.md` and record a baseline mid-flight today, before opening anything.
+This assumes the ledger exists. If it does not, read `playbooks/transformation-ledger.md` and record a baseline mid-flight before opening anything.
 
 ---
 
@@ -24,7 +24,7 @@ Here is the first one, in the wording people actually use.
 
 > "Hi - I know the term ends in March, so I wanted to start thinking about next year. Shall we get a call in the diary to talk about whether we continue?"
 
-The buyer's next thirty seconds go like this. There is a decision, and it is a yes or a no. Nothing in the message tells them anything new, so the only material available is their impression of the last few months, dominated by the most recent thing that went wrong and by the fee, which they recall exactly. They forward it to Finance to ask about budget, which routes the whole thing into a cost conversation before you have said a word about a result. And the answer can now be "not yet", and "not yet" in March becomes "no" in May.
+The buyer's next thirty seconds go like this. There is a decision, and it is a yes or a no. Nothing in the message is new, so the only material is their impression of the last few months, dominated by the most recent thing that went wrong and by the fee, which they recall exactly. They forward it to Finance to ask about budget, which routes the whole thing into a cost conversation before you have said a word about a result. And the answer can now be "not yet", and "not yet" in March becomes "no" in May.
 
 You have handed them a yes or no question with no evidence attached.
 
@@ -38,11 +38,11 @@ Their next thirty seconds go somewhere else. There is no question to answer, so 
 
 ## The sequence
 
-**When to start.** Work backwards from the term end, never forwards from today, and state the window out loud so it stops being something you have to remember. Three things must fit before the end date: a re-cut covering a full measurement period on the ledger's definitions; their decision process; and two weeks of slack, because one of the first two will move. As working figures to replace with your own measurement, ten weeks out on a twelve-month term and six on a six-month term.
+**When to start.** Work backwards from the term end, never forwards from today, and state the window out loud so it stops being something you remember. Three things must fit before the end date: a re-cut covering a full measurement period on the ledger's definitions; their decision process; and two weeks of slack, because one of the first two will move. As working figures to replace with your own measurement, ten weeks out on a twelve-month term and six on a six-month term.
 
 **Ask about the decision process early.** "Between agreeing this and starting the next term, what has to happen at your end?" Purchase orders expire. Budget lines get set in a meeting on a date. The person who signed last time may not be the person who signs this time.
 
-**What has to exist before the conversation.** The re-cut, on identical definitions, with the "cut identical?" column answered honestly for every measure. A measure whose cut was not identical is reported as not comparable, which costs far less than being caught doing the other thing. Signed by their own finance or operations function rather than the sponsor, because the sponsor wants this to have worked. Then the attribution split, with the claim ceiling quoted as written in week one.
+**What has to exist before the conversation.** The re-cut, on identical definitions, with the "cut identical?" column answered honestly for every measure. A measure whose cut was not identical is reported as not comparable, which costs far less than being caught. Signed by their own finance or operations function rather than the sponsor, because the sponsor wants this to have worked. Then the attribution split, with the claim ceiling quoted as written in week one.
 
 **Who else has to have read it.** The person who will be asked to challenge the number, before the meeting rather than in it. Take the claim sentence to the most sceptical colleague and ask: "Which part of this would you push back on?" What comes back is either a correction you needed, or the objection you would have faced, delivered early and free.
 
@@ -60,17 +60,17 @@ A precision engineering subcontractor, 140 staff. Twelve months at GBP 7,500 a m
 | M2 Median quote-to-order days | 14 | 9 | yes |
 | M3 What the shop floor says when a job slips | 4 verbatim sentences | 4 sentences, same question | yes |
 
-Seventeen points on M1. Genuinely good, and partially somebody else's, because a scheduler was hired in September, recruited before the engagement started and named as a confounder in the week-one attribution block. The weak version of this sentence claims all seventeen and hopes nobody mentions her. Here is the strong version.
+Seventeen points on M1. Genuinely good, and partially somebody else's. A scheduler was hired in September, recruited before the engagement started and named as a confounder in the week-one attribution block. The weak version of this sentence claims all seventeen and hopes nobody mentions her. Here is the strong version.
 
 > "On-time delivery on your top twenty went from 71 to 88 per cent between April and January, on the same cut, signed by your Operations Director. I would not claim all of that. Your scheduler started in September and was hired before I was, and on the monthly series about four points sit in her first two months. Another chunk is your production supervisors running the daily slippage review, which I designed and they do. What I claim is the planning rules and the review itself, near half of it. About two points I cannot explain and will not pretend to."
 
-A smaller claim and a stronger position, for one reason: every part of it can be checked. The scheduler's start date is in their HR system. The series came from their own report. The supervisors would confirm their own role. There is nothing in the sentence for the Finance Director to attack, so the meeting moves on to what happens next, which is where you wanted it.
+A smaller claim and a stronger position, for one reason: every part of it can be checked. The scheduler's start date is in their HR system. The series came from their own report. The supervisors would confirm their own role. There is nothing for the Finance Director to attack, so the meeting moves to what happens next, which is where you wanted it.
 
 ---
 
 ## Never ask whether they want to continue
 
-Asking feels respectful, and pushy is what most consultants fear being. But asking creates the decision. Before you asked, continuing was the default and inertia was working for you. After you asked, continuing is a choice somebody has to make and justify to a colleague, and every choice can go the other way. Report and propose instead, and let continuing be what follows rather than what is decided. If they want to stop they will tell you, and you have lost nothing, because a client who wanted to stop was always going to.
+Asking feels respectful, and most consultants fear being pushy. But asking creates the decision. Before you asked, continuing was the default and inertia was working for you. After you asked, continuing is a choice somebody has to make and justify to a colleague, and every choice can go the other way. Report and propose instead, and let continuing be what follows rather than what is decided. If they want to stop they will tell you, and you have lost nothing: a client who wanted to stop was always going to.
 
 The second point is less comfortable. **A renewal at the same fee after a proven result is a fee cut in real terms, and worse, it is a signal.** You have just spent a page arguing that the work produced a movement their own finance function signed off, then priced the next year as though nothing happened. The buyer draws the inference: either the result was not worth what you said, or you did not believe your own evidence.
 

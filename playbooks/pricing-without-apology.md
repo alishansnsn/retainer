@@ -37,7 +37,7 @@ That is the test. **A fence must be real, and you must be able to say it out lou
 | **Volume** | How much of it they take | "That price is all four divisions. One on its own is priced differently, because the analysis does not get cheaper per division." |
 | **Commitment** | Length or timing of the promise | "The lower monthly figure is the twelve-month term. Rolling quarterly is higher, because I hold the capacity either way." |
 
-Speed and access are the two practitioners feel squeamish about, and both are legitimate if true. Sequencing is a real constraint on a solo practice and availability is a real cost. Inventing a delay in order to sell the absence of it is not. More on that below.
+Speed and access are the two practitioners feel squeamish about, and both are legitimate if true. Sequencing is a real constraint on a solo practice and availability is a real cost. Inventing a delay to sell the absence of it is not.
 
 ---
 
