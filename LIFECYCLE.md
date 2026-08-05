@@ -4,7 +4,7 @@ Eleven stages. A practice moves through them in order the first time and then lo
 
 Each stage has an exit test. A stage is done when the test passes, not when you feel finished.
 
-Forty-seven skills across eleven stages are built. Every stage in the map has skills behind it. Individual skills still on the roadmap are named inside their own stage and honestly marked as such, and nothing pretends to exist that does not. There are 47,000-odd public agent skills in the wild and they average about half marks on quality. Forty-seven that work beat a hundred that describe themselves.
+Forty-eight skills across eleven stages are built. Every stage in the map has skills behind it. Individual skills still on the roadmap are named inside their own stage and honestly marked as such, and nothing pretends to exist that does not. There are 47,000-odd public agent skills in the wild and they average about half marks on quality. Forty-eight that work beat a hundred that describe themselves.
 
 ## Map
 
@@ -36,7 +36,7 @@ You answer questions about your practice and `PRACTICE.md` gets written. Then `.
 
 **Skill:** `init`
 
-**Exit test:** `grep -c '\[\[FILL:' PRACTICE.md` returns 0 or every remaining marker is deliberately `UNKNOWN`.
+**Exit test:** `awk '/^## 1\. Identity/{f=1} /^## 11\./{f=0} f' PRACTICE.md | grep -c '\[\[FILL:'` returns 0 or every remaining marker is deliberately `UNKNOWN`. The slice matters: the placeholder convention near the top of the file quotes the marker to explain it, and section 11 is a worked example, so an unscoped `grep` over the whole file never returns 0 even on a finished file.
 
 ## 01 Position - built, partial
 

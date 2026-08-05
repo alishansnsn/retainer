@@ -15,8 +15,14 @@ Budget 30 minutes. Roughly 40 questions in 7 blocks.
 
 1. Check whether `PRACTICE.md` exists in the working directory.
    - Missing: copy the template from this repo and continue.
-   - Exists with `[[FILL:` markers: run `grep -n '\[\[FILL:' PRACTICE.md`, tell the user how many are left and which sections they sit in, and offer to fill only those sections. Do not restart the whole interview.
+   - Exists with `[[FILL:` markers: run the scoped count below, tell the user how many are left and which sections they sit in, and offer to fill only those sections. Do not restart the whole interview.
    - Exists with no markers: stop. Say it is already filled and ask which section they want to revise. Then run only that block.
+
+   Count markers in the data sections only, never over the whole file. The placeholder convention near the top quotes `[[FILL:` to explain it and section 11 is a worked example, so an unscoped `grep` reports a finished file as unfinished and this branch never terminates:
+
+   ```bash
+   awk '/^## 1\. Identity/{f=1} /^## 11\./{f=0} f' PRACTICE.md | grep -n '\[\[FILL:'
+   ```
 2. Check `.state/engagements.md` and `.state/quarter.md` exist. If not, copy them from this repo.
 3. Create `drafts/` if it does not exist.
 

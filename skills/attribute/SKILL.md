@@ -24,9 +24,12 @@ The output of this skill is not a percentage. It is a sentence you can put in fr
 - every row in `## Re-cuts` for this run
 
 ```bash
-awk '/^## Attribution/{f=1} /^## Re-cuts/{f=0} f' clients/<id>/ledger.md
+# week-one block only. The $ anchor is load-bearing.
+awk '/^## Attribution$/{f=1} /^## Re-cuts/{f=0} f' clients/<id>/ledger.md
 awk '/^## Re-cuts/,0' clients/<id>/ledger.md
 ```
+
+**Anchor the first pattern to end of line.** Step 7 appends `## Attribution - <date>` blocks *below* the `## Re-cuts` table, so from the second run onward an unanchored `/^## Attribution/` matches those too, and because no `## Re-cuts` heading follows them the flag never clears. You would read your own previous conclusion back as if it were the ceiling written before the result existed, which is the one thing this skill is built to keep separate. The same anchor applies anywhere else the week-one block is read on its own.
 
 From `.state/engagements.md`, this client's notes keys: `recut`, `window_overlap`, `confounders_observed`, `attribution`, `participation`.
 
