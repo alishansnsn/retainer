@@ -28,3 +28,6 @@ drafts/
 # Your client list, your rates and what you have billed do not belong in a
 # public repo. antenna/ and quarters/ hold no client data and are usually safe
 # to commit, which is the point of keeping them separate.
+
+# Evaluations. Local-only harness, not part of the shipped system.
+evals/
