@@ -1,0 +1,30 @@
+# OS and editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Secrets and local config
+.env
+.env.*
+*.local
+
+# Outreach drafts waiting for your approval. Never commit these.
+drafts/
+
+# Local-only variants of any tracked file. Use these when you want your real
+# practice data on disk but out of version control:
+#   PRACTICE.local.md
+#   .state/engagements.local.md
+*.local.md
+
+# If you fork this to run your own practice and your repo is public, also add:
+#   PRACTICE.md
+#   .state/
+#   clients/
+#   invoices/
+# Your client list, your rates and what you have billed do not belong in a
+# public repo. antenna/ and quarters/ hold no client data and are usually safe
+# to commit, which is the point of keeping them separate.
