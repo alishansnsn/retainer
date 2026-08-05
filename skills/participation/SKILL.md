@@ -1,6 +1,8 @@
 ---
 name: participation
 description: Score whether a client is actually showing up, on attendance, action completion, responsiveness and data provided, band the score and read the band - use monthly through delivery and before any renewal conversation.
+license: MIT
+compatibility: Requires a working directory and filesystem access. Built for Claude Code and similar agent CLIs.
 ---
 
 # participation

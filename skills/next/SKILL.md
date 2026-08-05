@@ -1,6 +1,8 @@
 ---
 name: next
 description: Return the single highest-priority next action across the whole practice by reading state files - use when the user asks what should I do now, what is next, where should I start today, or opens a cold session and needs to resume.
+license: MIT
+compatibility: Requires a working directory and filesystem access. Built for Claude Code and similar agent CLIs.
 ---
 
 # next
@@ -98,7 +100,7 @@ Return: `Run icp-find.` Ten is roughly the floor at which a solo practice can ex
 Any `type: client` where section 7 of `PRACTICE.md` shows `Baseline recorded? no` or `partial`, or where the row has no `baseline:` notes key.
 Return: `Run baseline on <id>.` Newest client first, because a baseline decays: what is recoverable in week two is partly gone by month three.
 
-This is the highest-leverage unglamorous action in the whole system. Without it the next fee conversation has no evidence behind it, and `proposal` caps the rung the whole practice can quote at. `skills/baseline/SKILL.md` has a mid-flight section written for the case where the engagement is already running.
+This is the highest-leverage unglamorous action in the whole system. Without it the next fee conversation has no evidence behind it, and `proposal` caps the rung the whole practice can quote at. the `baseline` skill has a mid-flight section written for the case where the engagement is already running.
 
 Two related checks belong to this rule and fire ahead of it, because both are cheap and both are what makes a baseline slip:
 

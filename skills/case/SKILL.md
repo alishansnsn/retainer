@@ -1,6 +1,8 @@
 ---
 name: case
 description: Turn a signed re-cut and an attribution split into a one-page evidence note, in an internal named version and an external anonymised one, with an explicit consent gate between them - use once attribute has run.
+license: MIT
+compatibility: Requires a working directory and filesystem access. Built for Claude Code and similar agent CLIs.
 ---
 
 # case

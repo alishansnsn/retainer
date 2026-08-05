@@ -1,6 +1,8 @@
 ---
 name: intake
 description: Capture everything the rest of the engagement needs in one structured pass so nothing gets asked twice - use once a client has chosen an option and before the contract goes out.
+license: MIT
+compatibility: Requires a working directory and filesystem access. Built for Claude Code and similar agent CLIs.
 ---
 
 # intake

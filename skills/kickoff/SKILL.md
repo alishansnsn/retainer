@@ -1,6 +1,8 @@
 ---
 name: kickoff
 description: Run session one to a fixed agenda that agrees the expectations out loud and captures the baseline in the room rather than chasing it afterwards - use for the first session of a new engagement.
+license: MIT
+compatibility: Requires a working directory and filesystem access. Built for Claude Code and similar agent CLIs.
 ---
 
 # kickoff
@@ -82,7 +84,7 @@ If somebody pushes back on the homework figure, that is a good outcome and it is
 
 Forty minutes, and it is the reason the session exists.
 
-Run the method in `skills/baseline/SKILL.md` live, in the room, with the data owner and their screen. Definitions first, numbers second, in that order and for the reason that skill gives.
+Run the method in the `baseline` skill live, in the room, with the data owner and their screen. Definitions first, numbers second, in that order and for the reason that skill gives.
 
 Do not accept "we will send it over". Say the sentence plainly and warmly:
 

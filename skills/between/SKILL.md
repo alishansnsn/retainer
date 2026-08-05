@@ -1,6 +1,8 @@
 ---
 name: between
 description: Run the gap between client sessions on one conditional nudge and one unconditional month note and refuse everything else - use between sessions, when momentum is slipping, or when a client asks for a shared channel.
+license: MIT
+compatibility: Requires a working directory and filesystem access. Built for Claude Code and similar agent CLIs.
 ---
 
 # between

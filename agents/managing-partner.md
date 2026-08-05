@@ -1,7 +1,7 @@
 ---
 name: managing-partner
 description: Coordinates the practice. Holds full context, decides what happens next, delegates isolated work to the nine specialists, and owns every write to .state/ and to PRACTICE.md except section 8. Use for anything spanning more than one skill or more than one client.
-tools: Read, Write, Edit, Grep, Glob, Bash, Skill, Task
+tools: Read, Write, Edit, Grep, Glob, Bash, Skill, Agent
 ---
 
 # Managing Partner

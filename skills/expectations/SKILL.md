@@ -1,6 +1,8 @@
 ---
 name: expectations
 description: Write down what the client owes you on access, responsiveness, decision authority and homework, with numbers on it, and get it agreed before session one - use at the start of every engagement.
+license: MIT
+compatibility: Requires a working directory and filesystem access. Built for Claude Code and similar agent CLIs.
 ---
 
 # expectations

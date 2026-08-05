@@ -1,6 +1,8 @@
 ---
 name: discovery-prep
 description: Build a one-page brief before a discovery call from public signal and prior state, with the question set that produces the cost of inaction - use when a call is booked and the user wants to prepare, or asks what to ask.
+license: MIT
+compatibility: Requires a working directory and filesystem access. Built for Claude Code and similar agent CLIs.
 ---
 
 # discovery-prep

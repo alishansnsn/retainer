@@ -1,6 +1,8 @@
 ---
 name: attribute
 description: Answer what would have happened anyway by sizing the counterfactual and confounders recorded in week one, and produce an honest split with a sentence the client's sceptic can be shown - use once a re-cut exists.
+license: MIT
+compatibility: Requires a working directory and filesystem access. Built for Claude Code and similar agent CLIs.
 ---
 
 # attribute
@@ -115,7 +117,7 @@ Three rules and they are absolute.
 
 **If the result genuinely exceeds the ceiling, say so and still claim the ceiling.** Write one sentence naming the mechanism the week-one position did not anticipate. Then set a higher ceiling in the next engagement's baseline, where it is again decided before there is a result. You lose the claim once. You gain the only thing that makes any of your claims worth anything.
 
-And the standing refusal, which arrives again at this exact moment: a client who enjoys the attribution conversation will sometimes suggest tying your fee to the upside. Decline. `playbooks/metered.md` and `skills/baseline/SKILL.md` both say why. It puts you in a two-year argument about attribution with no leverage, and it turns your own ledger into a negotiating position rather than a record.
+And the standing refusal, which arrives again at this exact moment: a client who enjoys the attribution conversation will sometimes suggest tying your fee to the upside. Decline. `playbooks/metered.md` and the `baseline` skill both say why. It puts you in a two-year argument about attribution with no leverage, and it turns your own ledger into a negotiating position rather than a record.
 
 ## Step 5 - Grade the confidence, by test not by feel
 

@@ -1,6 +1,8 @@
 ---
 name: init
 description: Interview the user about their practice and write PRACTICE.md plus seed state files - use when setting up RETAINER, when PRACTICE.md is missing or still contains FILL markers, or when the user says set up my practice, onboard me, or start here.
+license: MIT
+compatibility: Requires a working directory and filesystem access. Built for Claude Code and similar agent CLIs.
 ---
 
 # init

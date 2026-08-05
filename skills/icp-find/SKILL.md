@@ -1,6 +1,8 @@
 ---
 name: icp-find
 description: Turn a described market into a list of named prospect organisations written into state - use when the user wants to find prospects, build a lead list, work out who to approach, or asks where their next clients are.
+license: MIT
+compatibility: Requires a working directory and filesystem access. Built for Claude Code and similar agent CLIs.
 ---
 
 # icp-find

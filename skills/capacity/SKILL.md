@@ -1,6 +1,8 @@
 ---
 name: capacity
 description: Work out how many clients this practice can actually hold, from delivery hours, non-billable load and current utilisation, and show what taking one more would cost - use before accepting a new engagement, when setting open slots, or when the week stopped fitting.
+license: MIT
+compatibility: Requires a working directory and filesystem access. Built for Claude Code and similar agent CLIs.
 ---
 
 # capacity

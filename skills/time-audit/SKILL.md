@@ -1,6 +1,8 @@
 ---
 name: time-audit
 description: Rank the practice's manual tasks by hours consumed and by what automating each one would return, with a payback period on every line and the relationship work explicitly excluded - use when the week is full of things that are not the work, or before deciding to build or buy anything.
+license: MIT
+compatibility: Requires a working directory and filesystem access. Built for Claude Code and similar agent CLIs.
 ---
 
 # time-audit

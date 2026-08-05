@@ -1,6 +1,8 @@
 ---
 name: icp-define
 description: Define who the practice serves and who it refuses, derived from scoring past clients rather than guessing - use when the user asks about their ideal client, target market, niche, positioning, who to say no to, or wants to write or revise their ICP.
+license: MIT
+compatibility: Requires a working directory and filesystem access. Built for Claude Code and similar agent CLIs.
 ---
 
 # icp-define

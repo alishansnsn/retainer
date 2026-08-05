@@ -1,6 +1,8 @@
 ---
 name: forecast
 description: Project next quarter from contracted carry-in, renewals due and the weighted pipeline, as a range with its own error bars stated rather than a single confident number - use at a quarter boundary, before committing to a target, or when deciding whether the pipeline is thin enough to act on.
+license: MIT
+compatibility: Requires a working directory and filesystem access. Built for Claude Code and similar agent CLIs.
 ---
 
 # forecast

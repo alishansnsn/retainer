@@ -1,6 +1,8 @@
 ---
 name: contract
 description: Turn the chosen option into scope, terms and a priced change-request process, then put it out for signature through Documenso or a manual route - use when a client has said yes and the paperwork has to exist.
+license: MIT
+compatibility: Requires a working directory and filesystem access. Built for Claude Code and similar agent CLIs.
 ---
 
 # contract

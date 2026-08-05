@@ -1,6 +1,8 @@
 ---
 name: welcome
 description: Run the first 72 hours after signature on two emails and one page, scheduled in advance so none of it needs the practitioner - use straight after a contract is countersigned.
+license: MIT
+compatibility: Requires a working directory and filesystem access. Built for Claude Code and similar agent CLIs.
 ---
 
 # welcome

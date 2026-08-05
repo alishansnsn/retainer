@@ -1,6 +1,8 @@
 ---
 name: ledger-replay
 description: Find a saved ledger entry that matches a new case, run its steps against the new subject, repair any step whose assumptions no longer hold, and verify the result rather than assuming the replay worked - use before rediscovering a method you have already solved.
+license: MIT
+compatibility: Requires a working directory and filesystem access. Built for Claude Code and similar agent CLIs.
 ---
 
 # ledger-replay

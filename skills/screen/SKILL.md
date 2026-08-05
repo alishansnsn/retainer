@@ -1,6 +1,8 @@
 ---
 name: screen
 description: Score a live prospect for fit and for nightmare-client tells before booking a discovery call, and decline the ones that fail - use when someone has replied, an enquiry has come in, or the user asks whether a lead is worth a call.
+license: MIT
+compatibility: Requires a working directory and filesystem access. Built for Claude Code and similar agent CLIs.
 ---
 
 # screen

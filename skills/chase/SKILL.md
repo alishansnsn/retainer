@@ -1,6 +1,8 @@
 ---
 name: chase
 description: Work an unpaid invoice up a five-rung ladder from a soft nudge to the contract's suspension clause, with the wording, the timing and the last rung all fixed in advance - use the day an invoice goes past due and every time it moves up a rung.
+license: MIT
+compatibility: Requires a working directory and filesystem access. Built for Claude Code and similar agent CLIs.
 ---
 
 # chase

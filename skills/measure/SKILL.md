@@ -1,6 +1,8 @@
 ---
 name: measure
 description: Re-cut an engagement's baseline measures on identical definitions and get the client's own finance or operations function to sign the number - use at the mid-point and at the end of any engagement with a recorded baseline.
+license: MIT
+compatibility: Requires a working directory and filesystem access. Built for Claude Code and similar agent CLIs.
 ---
 
 # measure
@@ -39,7 +41,7 @@ Stop at the first failure and say which.
 
 1. `clients/<id>/ledger.md` exists and has at least one `## M<n>` block with all six definition parts. No baseline, no re-cut. There is nothing to compare against and the answer is not to invent a starting point now.
 2. Enough time has passed for the measure's `period` to be re-cuttable. A measure defined over a trailing twelve months cannot be re-cut four weeks later and mean anything.
-3. The `## Re-cuts` table exists with its header row. If it has been deleted, restore the two header lines from `skills/baseline/SKILL.md` before writing anything.
+3. The `## Re-cuts` table exists with its header row. If it has been deleted, restore the two header lines from the `baseline` skill before writing anything.
 4. Somebody at the client can produce numbers. If `participation` last scored 0 on data provided, run `participation` first and fix that, because a re-cut that dies half way through burns the sign-off route you will need at the end.
 
 ## When to run it

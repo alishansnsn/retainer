@@ -1,6 +1,8 @@
 ---
 name: objections
 description: Derive the five objections this specific prospect will raise from their own debrief, and write the answer and the evidence each one needs - use before a proposal conversation, a fee discussion, or when the user asks how to handle pushback.
+license: MIT
+compatibility: Requires a working directory and filesystem access. Built for Claude Code and similar agent CLIs.
 ---
 
 # objections

@@ -1,6 +1,8 @@
 ---
 name: enrich
 description: Find the right person at each prospect and a route to reach them, with sources and confidence - use when the user asks who to contact, how to reach a prospect, for decision maker research, or wants to enrich their prospect list.
+license: MIT
+compatibility: Requires a working directory and filesystem access. Built for Claude Code and similar agent CLIs.
 ---
 
 # enrich

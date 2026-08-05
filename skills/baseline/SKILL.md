@@ -1,6 +1,8 @@
 ---
 name: baseline
 description: Record where an engagement starts before anything changes, with the definitions written down, the attribution position decided and the client's confirmation on it - use in week one, and mid-flight for any client that never had one.
+license: MIT
+compatibility: Requires a working directory and filesystem access. Built for Claude Code and similar agent CLIs.
 ---
 
 # baseline

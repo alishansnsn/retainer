@@ -1,6 +1,8 @@
 ---
 name: linkedin-engine
 description: Run a comment, connect and convert rhythm on a named list of buyers so first contact is never cold - use when the user asks about LinkedIn, social selling, warming up prospects, engaging before outreach, or building presence with buyers.
+license: MIT
+compatibility: Requires a working directory and filesystem access. Built for Claude Code and similar agent CLIs.
 ---
 
 # linkedin-engine

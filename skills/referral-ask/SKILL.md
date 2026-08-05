@@ -1,6 +1,8 @@
 ---
 name: referral-ask
 description: Decide who to ask for a referral, when in the engagement to ask, and whether to ask for a name or an introduction, then draft it - use when the user wants referrals, introductions, or to work their existing clients for new business.
+license: MIT
+compatibility: Requires a working directory and filesystem access. Built for Claude Code and similar agent CLIs.
 ---
 
 # referral-ask

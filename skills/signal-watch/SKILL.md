@@ -1,6 +1,8 @@
 ---
 name: signal-watch
 description: Find dated trigger events at prospects - funding, appointments, exits, hiring, results, public posts - and record them as signals in state; use for the weekly prospect sweep or when the user asks what is happening at their prospects or who to contact now.
+license: MIT
+compatibility: Requires a working directory and filesystem access. Built for Claude Code and similar agent CLIs.
 ---
 
 # signal-watch

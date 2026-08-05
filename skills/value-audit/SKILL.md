@@ -1,6 +1,8 @@
 ---
 name: value-audit
 description: Diagnose how much of the user's value is invisible to clients and what unit they are priced on - use when the user asks why clients push back on price, wants to raise rates, mentions the billable hour or day rate, feels underpaid, or asks for a value audit.
+license: MIT
+compatibility: Requires a working directory and filesystem access. Built for Claude Code and similar agent CLIs.
 ---
 
 # value-audit

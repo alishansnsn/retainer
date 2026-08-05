@@ -1,6 +1,8 @@
 ---
 name: progress
 description: Show every client and prospect with their stage, revenue against target, and what needs attention, on one screen - use when the user asks for a pipeline review, status, the board, where everything stands, or a Monday check.
+license: MIT
+compatibility: Requires a working directory and filesystem access. Built for Claude Code and similar agent CLIs.
 ---
 
 # progress

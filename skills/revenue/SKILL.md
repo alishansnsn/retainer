@@ -1,6 +1,8 @@
 ---
 name: revenue
 description: Report booked, delivered and collected as three separate numbers with the gaps between them made explicit, so the practice stops confusing a signature with cash - use for a month end, a quarter review, or any time the question is how much the practice actually made.
+license: MIT
+compatibility: Requires a working directory and filesystem access. Built for Claude Code and similar agent CLIs.
 ---
 
 # revenue

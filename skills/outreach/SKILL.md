@@ -1,6 +1,8 @@
 ---
 name: outreach
 description: Draft a first-contact message built from the prospect's own signal rather than the user's offer, saved to drafts for approval - use when the user wants to write a cold email, first message, intro request, or reach out to a prospect.
+license: MIT
+compatibility: Requires a working directory and filesystem access. Built for Claude Code and similar agent CLIs.
 ---
 
 # outreach

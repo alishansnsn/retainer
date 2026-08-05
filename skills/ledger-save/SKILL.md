@@ -1,6 +1,8 @@
 ---
 name: ledger-save
 description: Save a run that worked as replayable steps rather than a prose summary, and refuse to save anything that is not deterministic, parameterised and re-runnable - use straight after a skill run the user would plausibly repeat.
+license: MIT
+compatibility: Requires a working directory and filesystem access. Built for Claude Code and similar agent CLIs.
 ---
 
 # ledger-save

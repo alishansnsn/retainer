@@ -1,6 +1,8 @@
 ---
 name: expand
 description: Tell a second engagement apart from scope creep wearing a growth costume, gate it on the first result being proven, and route it to a new row, a change note or a no - use when a client asks for more or an adjacent problem appears worth solving.
+license: MIT
+compatibility: Requires a working directory and filesystem access. Built for Claude Code and similar agent CLIs.
 ---
 
 # expand
@@ -73,7 +75,7 @@ Six cases, and this file takes a position on all of them.
 
 **When it moves you down the ladder.** A second offer priced as days or sessions inside an account you sold as a result resets the unit for everything in that account, including the renewal you have not had yet. A change note may go one rung down at most. A real expansion never goes down at all.
 
-**When it makes you staff.** Filling a vacancy, running their people, sitting in their management meeting because it is useful, covering a maternity leave. It pays, it looks like growth, it is easy to say yes to, and it ends with something that behaves like a notice period. `skills/contract/SKILL.md` puts hiring, firing and managing their people out of scope on day one for exactly this reason, and an expansion is not the moment to quietly reverse that.
+**When it makes you staff.** Filling a vacancy, running their people, sitting in their management meeting because it is useful, covering a maternity leave. It pays, it looks like growth, it is easy to say yes to, and it ends with something that behaves like a notice period. the `contract` skill puts hiring, firing and managing their people out of scope on day one for exactly this reason, and an expansion is not the moment to quietly reverse that.
 
 **When the client is buying access rather than a result.** "Could we just have more of you" is rung L3 at its very best and usually L0 wearing a retainer. If you cannot name what changes, there is nothing to price and nothing to prove.
 

@@ -1,6 +1,8 @@
 ---
 name: renew
 description: Open the next term from the re-cut measures and the attributed result rather than from the calendar, decide what the evidence supports as a fee, and handle the case where the evidence is thin - use when a term end is inside the renewal window.
+license: MIT
+compatibility: Requires a working directory and filesystem access. Built for Claude Code and similar agent CLIs.
 ---
 
 # renew
@@ -35,7 +37,7 @@ Do not read section 5. The fee for the next term is priced by `proposal` at the 
 ## Preconditions
 
 1. The row is `type: client` and the term end in `clients/<id>/brief.md` is inside the window in step 1.
-2. A `baseline:` key exists. If it does not, the renewal conversation you are about to have is a conversation about your rate, and it will go the way those go. Run `baseline` mid-flight first, today, even at this stage. `skills/baseline/SKILL.md` has the section for exactly this.
+2. A `baseline:` key exists. If it does not, the renewal conversation you are about to have is a conversation about your rate, and it will go the way those go. Run `baseline` mid-flight first, today, even at this stage. the `baseline` skill has the section for exactly this.
 3. `risk` has been scored in the last month. If the band is amber or worse, the drift conversation happens first and separately. A renewal offered into a drifting account gets read as a sale, and the drift never gets discussed.
 
 ## Step 1 - When to open it
@@ -82,7 +84,7 @@ Send the page. Then one sentence, and it opens on the measure that did not move.
 
 Opening on the miss is what buys attention for the rest of the page. A renewal that opens on your win reads as a sales document and gets skimmed. One that opens on the number that did not move reads as a report from someone honest, and the client reads the whole thing.
 
-Never open with "shall we continue", "where are we with next year", or "I wanted to start thinking about the renewal". All three hand the client a yes or no question, and `skills/proposal/SKILL.md` says what happens to yes or no questions.
+Never open with "shall we continue", "where are we with next year", or "I wanted to start thinking about the renewal". All three hand the client a yes or no question, and the `proposal` skill says what happens to yes or no questions.
 
 Say nothing about the fee in this message. The fee arrives after they have responded to the evidence, and it arrives through `proposal` with options, because a renewal at a single number is the same yes or no question with more steps.
 
@@ -122,7 +124,7 @@ Three honest routes. Take one, out loud, first, before they find the gap themsel
 
 **What is not available:** buying the renewal with extra scope, more sessions, faster response times, a free workshop, or a standing open door. Every one of them raises the denominator, holds the fee flat, and confirms that the hour is the unit. `ETHOS.md` principle 2 exists for this moment more than any other.
 
-And if the baseline was recorded `confirmed: no`, say so here, as `skills/baseline/SKILL.md` requires, every single time it is used. An unconfirmed baseline is worth far more than none and materially less than one they signed.
+And if the baseline was recorded `confirmed: no`, say so here, as the `baseline` skill requires, every single time it is used. An unconfirmed baseline is worth far more than none and materially less than one they signed.
 
 ## Step 6 - The four outcomes
 
@@ -159,7 +161,7 @@ Never fold an expansion into a renewal. A renewal with two variables in it becom
 - `last_touch`: the signature date
 - Notes: `renewal: signed - <fee> (<YYYY-MM-DD>) - term to <YYYY-MM-DD>`
 
-Then update `ends:` in the header block of `clients/<id>/brief.md`, and file the renewal document in `clients/<id>/contract/`. **Never edit the original contract**, which is a rule `skills/contract/SKILL.md` sets and this skill inherits. Where the stage went back to `05`, set `Baseline recorded?` to `no` for that row in section 7 of `PRACTICE.md`, which is what makes `next` chase the new baseline.
+Then update `ends:` in the header block of `clients/<id>/brief.md`, and file the renewal document in `clients/<id>/contract/`. **Never edit the original contract**, which is a rule the `contract` skill sets and this skill inherits. Where the stage went back to `05`, set `Baseline recorded?` to `no` for that row in section 7 of `PRACTICE.md`, which is what makes `next` chase the new baseline.
 
 **On a no:**
 
@@ -203,7 +205,7 @@ Next: <the one action>. Nothing has been sent.
 - Never open a renewal on "shall we continue". Open on the re-cut.
 - Never open before the re-cut exists.
 - Never renew without reading the `renewal_risk` line from `kickoff` first.
-- Never re-cut on a definition that has drifted and call it comparable. A new definition is a new measure, and `skills/baseline/SKILL.md` says why.
+- Never re-cut on a definition that has drifted and call it comparable. A new definition is a new measure, and the `baseline` skill says why.
 - Never edit a confirmed `## M<n>` block to make the comparison look better. Add a measure and say why.
 - Never raise a fee that the evidence does not support, and never raise one by more than you can defend out loud.
 - Never add scope to justify a renewal fee, and never buy a renewal with availability.

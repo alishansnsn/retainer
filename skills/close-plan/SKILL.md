@@ -1,6 +1,8 @@
 ---
 name: close-plan
 description: Build a dated mutual action plan naming who signs, what unblocks them and by when, then send it to them to correct - use when a proposal is out, a deal is stalling, or the user asks how to move something to signature.
+license: MIT
+compatibility: Requires a working directory and filesystem access. Built for Claude Code and similar agent CLIs.
 ---
 
 # close-plan
@@ -123,7 +125,7 @@ Then add the row to section 7 of `PRACTICE.md` with `Baseline recorded? no`, and
 
 **Step 7 of the plan is the handover.** Stage 05 is built and it runs in this order: `intake`, `contract`, then the signature this plan is about, then `welcome`, `expectations`, `kickoff`, and `baseline`. In practice `intake` and `contract` will already have run before step 6, because a contract has to exist before there is a signature.
 
-`skills/baseline/SKILL.md` is the skill that captures the three measures written into the proposal, with their definitions and the attribution position, and writes them to `clients/<id>/ledger.md`. It derives its method from `playbooks/metered.md`, the section headed "Make the distance visible". The row does not leave stage `05` until that file exists and the measures are confirmed.
+the `baseline` skill is what captures the three measures written into the proposal, with their definitions and the attribution position, and writes them to `clients/<id>/ledger.md`. It derives its method from `playbooks/metered.md`, the section headed "Make the distance visible". The row does not leave stage `05` until that file exists and the measures are confirmed.
 
 One skill writes the `prospect` to `client` flip and while a close plan is live that is this one. If a client signs with no close plan open, `contract` writes the same fields. The transition is documented in `.state/engagements.md`.
 

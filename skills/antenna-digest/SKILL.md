@@ -1,6 +1,8 @@
 ---
 name: antenna-digest
 description: Turn a period of antenna records into a one-page digest ranked by what would change a decision, discard the rest, and say plainly when the period produced nothing worth acting on - use monthly or quarterly to feed stages 01 and 02.
+license: MIT
+compatibility: Requires a working directory and filesystem access. Built for Claude Code and similar agent CLIs.
 ---
 
 # antenna-digest

@@ -1,6 +1,8 @@
 ---
 name: follow-up
 description: Sequence the second, third and closing touch after a first message, each with a new angle, and stop at four - use when a prospect has not replied, the user asks about chasing, bumping, or following up, or a WAITING row has come due.
+license: MIT
+compatibility: Requires a working directory and filesystem access. Built for Claude Code and similar agent CLIs.
 ---
 
 # follow-up

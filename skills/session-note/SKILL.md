@@ -1,6 +1,8 @@
 ---
 name: session-note
 description: Turn a session into a one-page note that separates what was decided from what was discussed and puts a named owner and a date on every action - use after any client session, working from a transcript, your own notes, or just talking it through.
+license: MIT
+compatibility: Requires a working directory and filesystem access. Built for Claude Code and similar agent CLIs.
 ---
 
 # session-note

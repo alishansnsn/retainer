@@ -1,6 +1,8 @@
 ---
 name: session-prep
 description: Build a one-page brief readable in three minutes before a client session, from the last session note, the open actions and the client's measures - use in the hour before any session with an existing client.
+license: MIT
+compatibility: Requires a working directory and filesystem access. Built for Claude Code and similar agent CLIs.
 ---
 
 # session-prep

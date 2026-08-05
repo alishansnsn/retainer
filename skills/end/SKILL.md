@@ -1,6 +1,8 @@
 ---
 name: end
 description: Close an engagement so the client keeps the method, you keep the provable result and the relationship becomes an advocate - covers a planned close, a client you are firing and a client who fired you.
+license: MIT
+compatibility: Requires a working directory and filesystem access. Built for Claude Code and similar agent CLIs.
 ---
 
 # end
@@ -9,7 +11,7 @@ Most engagements do not end. They fade. The last session happens without anyone 
 
 A faded ending costs three things, all of them expensive. The final re-cut never happens, so the result stays unprovable and the rung stays where it was. The handover never happens, so the method leaves with you and the client's improvement decays. And the referral never happens, because there was no moment to attach it to.
 
-A clean ending is worth more than the last month of the engagement. It is also the cheapest new business in the map: a past client with a provable result is the highest-yield row in `.state/engagements.md`, and `skills/referral-ask/SKILL.md` is the skill that spends it.
+A clean ending is worth more than the last month of the engagement. It is also the cheapest new business in the map: a past client with a provable result is the highest-yield row in `.state/engagements.md`, and the `referral-ask` skill is what spends it.
 
 **The order in this file is the whole method. Evidence, then handover, then the conversation, then the referral, and access comes off last.**
 
@@ -65,7 +67,7 @@ One page, built from `clients/<id>/ledger.md`. Six parts.
 
 Then the pack produces one more thing, and it is the reason the pack exists:
 
-**A row for section 8 of `PRACTICE.md`.** Claim, client or "anonymised", number, dated, source, publishable yes or no. Section 8 is read by `proposal` to set the rung the whole practice can quote at, by `objections`, and by `skills/referral-ask/SKILL.md` at its first gate. **Without that row, the referral ask is blocked and this ending produced nothing durable.** Propose the row, with the source and the date, and let the user put it in - nothing in this stage writes a number into section 8 without a source and a date, ever.
+**A row for section 8 of `PRACTICE.md`.** Claim, client or "anonymised", number, dated, source, publishable yes or no. Section 8 is read by `proposal` to set the rung the whole practice can quote at, by `objections`, and by the `referral-ask` skill at its first gate. **Without that row, the referral ask is blocked and this ending produced nothing durable.** Propose the row, with the source and the date, and let the user put it in - nothing in this stage writes a number into section 8 without a source and a date, ever.
 
 File the pack at `clients/<id>/close-<YYYY-MM-DD>.md`. Never delete a client directory when an engagement ends, which is a rule in `clients/README.md` and the reason stage 07 still works years later.
 
@@ -109,7 +111,7 @@ Two things not to do in the room. Never present the final invoice and these ques
 
 **A client who ends becomes an advocate. `referral-ask` is the downstream skill and this is the handover.**
 
-`skills/referral-ask/SKILL.md` owns the ask and its timing rules win over anything in this file. Two of them apply directly here:
+the `referral-ask` skill owns the ask and its timing rules win over anything in this file. Two of them apply directly here:
 
 - **Its gate 2** blocks an ask inside a live commercial conversation. A final invoice is a live commercial conversation.
 - **Its "wrong moment two"** is the final invoice, in as many words, and the fix it names is the month after the close, attached to the evidence note, when there is no invoice in the room.
@@ -166,7 +168,7 @@ Then, in this order, and the first one has a deadline measured in hours.
 
 **2. One question, asked once, plainly.** *"So I get it right next time: what should I have done differently?"* Not an appeal, not a request to reconsider, no offer attached. Some will answer honestly, and that answer is worth more than the fee you lost. Ask once. Never twice.
 
-**3. Read the contract, not the mood.** Notice period, fees due, the quiet clause if it applies, and the baseline and evidence clause, which says the measures recorded to date remain valid and remain yours on the confidentiality terms already agreed. `skills/contract/SKILL.md` puts that clause in on day one for exactly this day.
+**3. Read the contract, not the mood.** Notice period, fees due, the quiet clause if it applies, and the baseline and evidence clause, which says the measures recorded to date remain valid and remain yours on the confidentiality terms already agreed. the `contract` skill puts that clause in on day one for exactly this day.
 
 **4. Never discount the final invoice to end it warmly.** A discount here is read as an admission, it will be repeated to their next supplier, and it will find its way back to somebody you are pitching. The work was done. Invoice it.
 

@@ -1,6 +1,8 @@
 ---
 name: proposal
 description: Write a proposal as three options that differ in result rather than hours, priced against the client's cost of inaction and capped at the evidence rung the practice can defend - use when the user needs to quote, price, or send a proposal after a discovery call.
+license: MIT
+compatibility: Requires a working directory and filesystem access. Built for Claude Code and similar agent CLIs.
 ---
 
 # proposal

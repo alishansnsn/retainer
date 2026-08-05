@@ -1,6 +1,8 @@
 ---
 name: quarter-close
-description: Close a quarter against .state/quarter.md by reading what actually happened on disk - outcomes shipped, what was learned, which skills fired and which never did, and what to stop next quarter - and propose changes without applying any of them.
+description: Close a quarter against .state/quarter.md by reading what actually happened on disk - outcomes shipped, what was learned, which skills fired and which never did, and what to stop next quarter - and propose changes without applying any of them - use in the last week of a quarter, or when the user asks to close, review or plan the quarter.
+license: MIT
+compatibility: Requires a working directory and filesystem access. Built for Claude Code and similar agent CLIs.
 ---
 
 # quarter-close

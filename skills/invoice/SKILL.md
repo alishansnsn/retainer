@@ -1,6 +1,8 @@
 ---
 name: invoice
 description: Raise an invoice on the timing the contract already fixed, log it against the engagement, and attach the one page of evidence that stops it being queried - use when a payment trigger falls due or a deposit has to go out with a contract.
+license: MIT
+compatibility: Requires a working directory and filesystem access. Built for Claude Code and similar agent CLIs.
 ---
 
 # invoice

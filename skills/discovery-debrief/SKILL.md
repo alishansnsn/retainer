@@ -1,6 +1,8 @@
 ---
 name: discovery-debrief
 description: Turn call notes into scope, budget, decision process and the real problem underneath the stated one, written to state so the proposal can read it - use straight after a discovery or exploratory call.
+license: MIT
+compatibility: Requires a working directory and filesystem access. Built for Claude Code and similar agent CLIs.
 ---
 
 # discovery-debrief

@@ -1,6 +1,8 @@
 ---
 name: antenna-watch
-description: Watch the market for the practitioner - sector news, buyer moves, rate movement, competitor positioning and what the ICP complains about in public - and record only what clears a stated relevance bar, reporting nothing when nothing clears it.
+description: Watch the market for the practitioner - sector news, buyer moves, rate movement, competitor positioning and what the ICP complains about in public - and record only what clears a stated relevance bar, reporting nothing when nothing clears it - use for the weekly market sweep, or when the user asks what is moving in their sector.
+license: MIT
+compatibility: Requires a working directory and filesystem access. Built for Claude Code and similar agent CLIs.
 ---
 
 # antenna-watch

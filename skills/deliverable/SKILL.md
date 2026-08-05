@@ -1,6 +1,8 @@
 ---
 name: deliverable
 description: Produce a branded client document from typst source using the template in brand/, with Stirling-PDF for merge, stamp and split, both optional and with a documented manual fallback - use when a client genuinely needs a document rather than an email.
+license: MIT
+compatibility: Requires a working directory and filesystem access. Built for Claude Code and similar agent CLIs.
 ---
 
 # deliverable

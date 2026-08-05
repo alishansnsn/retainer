@@ -1,6 +1,8 @@
 ---
 name: risk
 description: Score the six drift signals a client shows long before they say anything, band the score, and run the intervention that band calls for - use monthly on every live client and before any renewal, expansion or fee conversation.
+license: MIT
+compatibility: Requires a working directory and filesystem access. Built for Claude Code and similar agent CLIs.
 ---
 
 # risk
