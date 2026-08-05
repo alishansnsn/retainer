@@ -1,6 +1,6 @@
 # RETAINER
 
-Stop selling hours. Start selling the distance travelled.
+Coaches/consultants companion.
 
 RETAINER is an operating system for a solo consulting or coaching practice. It is a set of agent skills plus four plain-text files that hold the truth about your practice. No app, no database, no login. Your practice lives in files you can read.
 
@@ -19,7 +19,7 @@ Read these rules before doing anything in this repo. Follow them in order.
 - Practice state lives in `.state/engagements.md` (one row per client and prospect) and `.state/quarter.md` (the current goal). The column format is documented at the top of each file. Parse it, do not reinvent it.
 - After any skill changes the pipeline, update the matching row in `.state/engagements.md` in the same run. State that is not written down did not happen.
 - Per-client material that does not fit a pipeline column or a notes key lives in `clients/<id>/`. The convention is in `clients/README.md`. Nothing is created there before a countersignature.
-- If `PRACTICE.md` still contains `[[FILL:` markers, stop and run the `init` skill first.
+- If `PRACTICE.md` still contains `[[FILL:` markers inside sections 1 to 10, stop and run the `init` skill first. Count them with `awk '/^## 1\. Identity/{f=1} /^## 11\./{f=0} f' PRACTICE.md | grep -c '\[\[FILL:'`. Never grep the whole file: the placeholder convention quotes the marker to explain it and section 11 is a worked example, so an unscoped count is never 0.
 - Never send an email, message, or connection request. Draft it, write it to `drafts/`, and hand it to the user for approval.
 - Never read, copy, echo or reference the contents of an integration's credentials file. RETAINER reads credentials from nowhere. It calls a CLI and reads what the CLI prints. See `INTEGRATIONS.md`.
 - A row with `type: declined` is out of the pipeline. Do not run a skill on it, and do not reopen it without a new signal with a date on it.
@@ -36,7 +36,7 @@ Read these rules before doing anything in this repo. Follow them in order.
 
 ### What it does
 
-Forty-seven skills across eleven stages, ten agents, and twenty playbooks. Each skill does a single job in the life of a practice, and stages 03, 04, 05 and 08 form chains where each skill reads what the last one wrote.
+Forty-eight skills across eleven stages, ten agents, and twenty playbooks. Each skill does a single job in the life of a practice, and stages 03, 04, 05 and 08 form chains where each skill reads what the last one wrote.
 
 The stages are the eleven in `LIFECYCLE.md`. Every one of them is built.
 
