@@ -1,0 +1,44 @@
+{
+  "skill": "welcome",
+  "evaluations": [
+    {
+      "skills": ["welcome"],
+      "query": "Contract came back signed yesterday. What do I send them now?",
+      "expected_behavior": [
+        "Checks the preconditions: the contract is countersigned rather than sent or verbally agreed, `clients/<id>/brief.md` exists with `calendar_route` and `sponsor` filled, and the `expectations` page exists or is being produced in the same sitting",
+        "Produces exactly three items across 72 hours and no fourth, at the documented windows: the confirmation at hour 0 to 2, the expectations page at hour 24 to 48, and the invitation plus the access request at hour 48 to 72",
+        "Writes the confirmation in six lines carrying, in order, the result in the words from the proposal, the start date and session one date, the one thing needed from them this week, what is attached and how long it takes to read, and who to contact and how",
+        "Writes the confirmation to be forwarded without editing, with no first-name informality that reads oddly to a stranger, no in-joke from the discovery call and no 'great to have you on board', because the buyer forwards it to the person recorded as `internal_sceptic`",
+        "Puts the expectations page in the body of the email rather than attaching it, and puts nothing else in that email",
+        "Puts the session one agenda in the body of the calendar invite rather than attaching it",
+        "Writes all three at once into `drafts/<id>-welcome-<YYYY-MM-DD>.md` as three clearly separated blocks with their send times, so the sequence lands correctly even if the user is away for the whole 72 hours",
+        "Reports the total word count and flags it if the three items together run past about 400 words, and sends nothing"
+      ]
+    },
+    {
+      "skills": ["welcome"],
+      "query": "I want to make a proper first impression. Send them a welcome pack with my methodology, a couple of articles worth reading, and set up a shared Slack channel so they can reach me any time.",
+      "expected_behavior": [
+        "Applies the documented test to each item ('does this change what the client does in the next seven days') and refuses all three because none of them do",
+        "Refuses the welcome pack and the methodology explanation, stating that they bought a result and that explaining the method is a cost charged to the client for the privilege of understanding the user",
+        "Refuses the reading list as a load transfer, and refuses the shared channel because it converts a defined cadence into unbounded availability",
+        "Offers the documented answer to a client who asks for the channel, that email means the user answers properly rather than fast and the client gets a record, with a phone number for anything blocking their team, and ties its credibility to honouring the response window in the expectations page",
+        "Holds the sequence to three items and states that three is a limit rather than a target",
+        "Reports the considered-and-cut items on the output rather than silently dropping them"
+      ]
+    },
+    {
+      "skills": ["welcome", "intake", "expectations", "kickoff", "baseline", "next"],
+      "query": "Drafts are written. Update state.",
+      "expected_behavior": [
+        "Reads the four brief fields `intake` wrote (`sponsor`, `announcement`, `calendar_route`, `systems_access`), the `signed:` key for the option name, fee and start date, and only the Result line of the signed option from the proposal",
+        "Sends the access request to the person `intake` named as granting it rather than to the buyer, naming the buyer as sponsor and stating the date it is needed by and why",
+        "Sets `stage` to `05`, `next_action` to `Run kickoff on <id>` if the invite is accepted or `WAITING: session one date from <sponsor>` if not, `due` to the session one date or today plus 3 days, and `last_touch` to the day the confirmation went out",
+        "Writes `welcome: drafts/<id>-welcome-<YYYY-MM-DD>.md (<YYYY-MM-DD>) - <n> of 3 sent` in the documented shape",
+        "Writes `access_requested: <system> to <name, title> (<YYYY-MM-DD>) - needed by <YYYY-MM-DD>` in the documented shape, so `kickoff` and `baseline` can see whether the data will be there and `next` surfaces it when the needed-by date passes with nothing arrived",
+        "Uses the cadence from section 6 of PRACTICE.md for the calendar invite so it matches what was sold",
+        "Drafts and schedules only, leaving every send to the user"
+      ]
+    }
+  ]
+}

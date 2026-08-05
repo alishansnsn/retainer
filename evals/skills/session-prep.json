@@ -1,0 +1,44 @@
+{
+  "skill": "session-prep",
+  "evaluations": [
+    {
+      "skills": [
+        "session-prep"
+      ],
+      "query": "I have session five with Merren Provisions in about an hour. Get me ready.",
+      "expected_behavior": [
+        "Reads only the newest file in clients/merren-provisions/sessions/ for the open actions rather than reading every session note, and reads clients/merren-provisions/ledger.md read-only for the M<n> headings and values",
+        "Produces a page with the six named blocks in order: what changed since the last session, open actions mine, open actions theirs, measures, what this session has to produce, the one question, and closes with the week-one renewal_risk quote",
+        "Puts the practitioner's own overdue actions above the client's overdue actions, and attaches a consequence rather than a chase to each of the client's overdue items",
+        "Runs the measure check by stating, for each of the three measures, the date a session last touched it and how many weeks ago that was, plus the number of weeks remaining to the ends: date in brief.md",
+        "States the one thing this session has to produce as a decision, a number or an agreement, and refuses to accept an update, alignment or a discussion as the output",
+        "Writes every change line with a date attached and caps the changes at five lines"
+      ]
+    },
+    {
+      "skills": [
+        "session-prep"
+      ],
+      "query": "Prep the Ashcote Dairy session for Thursday. Honestly nothing has moved since last time and I am not sure what we are meeting about. Save the prep sheet somewhere so I can reuse it.",
+      "expected_behavior": [
+        "Refuses to write any prep file to disk and states that this skill leaves nothing behind because a second copy of the open-action list drifts and the session notes are the record",
+        "Reports that no output can be named for the session and recommends cancelling it and sending a message instead, naming `between` as the skill for that",
+        "Does not prepare content: produces no slides, no pack, and does not re-read the proposal or the discovery brief",
+        "Updates nothing in .state/engagements.md, and if the row's next_action or due disagrees with the newest session note it reports the row as stale rather than correcting it"
+      ]
+    },
+    {
+      "skills": [
+        "session-prep"
+      ],
+      "query": "Quick prep for tomorrow's call with Loxley Foods please - I want to know what is still outstanding from them.",
+      "expected_behavior": [
+        "Treats the newest session note as the complete open-action list for the whole engagement and does not attempt to reconstruct open actions by reading all session files",
+        "Uses the Opened column to count how many notes each action has appeared in, and flags any action now in three notes as flagged for dropping so the decision happens in the session",
+        "Reads clients/loxley-foods/ledger.md without writing to it, and reads the renewal_risk, expectation_break, session and between keys from the client's notes block in .state/engagements.md",
+        "Reads no section of PRACTICE.md and says so if asked for anything that would require one",
+        "Keeps the page inside its stated caps: five change lines, six open actions, three measure lines, one output, one question, one quote"
+      ]
+    }
+  ]
+}

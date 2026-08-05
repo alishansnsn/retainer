@@ -1,0 +1,45 @@
+{
+  "skill": "expand",
+  "evaluations": [
+    {
+      "skills": [
+        "expand"
+      ],
+      "query": "Halbrook Foods keep talking about a problem in their second site that is nothing to do with what I was hired for. Worth chasing?",
+      "expected_behavior": [
+        "Applies the separating test first: can the new result be stated with a direction, a size, and a measure that does not already exist in clients/halbrook-foods/ledger.md",
+        "Runs all four gates before writing anything - the first result is proven by a dated row in the `## Re-cuts` table on an identical cut, `risk` is green, the new result has a named buyer and a named budget line, and it can be staffed without degrading the current term - and reports pass or fail for each",
+        "Raises it by quoting the adjacent problem back from the session notes verbatim with its date and then stopping, rather than pitching an offer",
+        "Holds the conversation outside the renewal window, at least a fortnight after a renewal, and limits it to one expansion conversation per account per term",
+        "Does not price the expansion off the current fee and routes pricing through `proposal` at the rung the evidence supports"
+      ]
+    },
+    {
+      "skills": [
+        "expand"
+      ],
+      "query": "The client wants me to cover a few more product lines under the same margin work, and separately they have asked if I would sit in their weekly management meeting since I am there anyway. Both sound like more revenue.",
+      "expected_behavior": [
+        "Identifies the extra product lines as creep rather than expansion because they would be measured by a measure that already exists, and routes them to either the existing scope or a change note through `contract` rather than a new engagement",
+        "Refuses the management meeting outright as work that puts the practitioner inside the client's management line, at any fee, and notes that it ends with something behaving like a notice period",
+        "Refuses to sell access, availability or more of me as an expansion, and states that it cannot be priced or proven because nothing is named as changing",
+        "Refuses to do the second thing for free to protect the first, and states that doing so prices the next engagement at zero",
+        "Records a refusal as `expansion: declined - <what it was> (<YYYY-MM-DD>) - <the condition that would make it a yes>` so that repeated asks of the same shape become visible"
+      ]
+    },
+    {
+      "skills": [
+        "expand"
+      ],
+      "query": "It is a genuinely different problem with a different budget holder. Set it up properly.",
+      "expected_behavior": [
+        "Creates a new row in the pipeline with id `<client-id>-<slug>`, the same organisation name, type `prospect`, stage `04`, value `-` until `proposal` sets it, and the adjacent problem with its date in the signal column",
+        "Sets next_action on the new row to `Run discovery-debrief on <new-id>` with due today plus 7, and does not run `screen` on a client already being served",
+        "Writes the `expansion:` key in both directions - on the parent row as `<new-row-id> - <one line result> (<YYYY-MM-DD>) - proposed`, and on the new row as `from <client-id> (<YYYY-MM-DD>) - <one line result>` - rather than adding a tenth column to hold a parent id",
+        "Leaves the parent row's stage, type and value unchanged",
+        "Writes `buyer:` and `decision:` keys on the new row in their documented shapes, because the new sponsor is often not the same person",
+        "States that the new engagement gets its own clients/<new-id>/ directory, its own ledger and its own baseline, created by `contract` on countersignature"
+      ]
+    }
+  ]
+}

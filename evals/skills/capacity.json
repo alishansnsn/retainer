@@ -1,0 +1,49 @@
+{
+  "skill": "capacity",
+  "evaluations": [
+    {
+      "skills": [
+        "capacity"
+      ],
+      "query": "How many clients can I actually hold at once?",
+      "expected_behavior": [
+        "Computes annual hours before monthly hours using A = W x (52 - L) and D = A / 12, and refuses to plan on 52 weeks or on a weekly figure alone",
+        "States the working figure for L of 8 weeks as a placeholder to be replaced by the practitioner's own last two years",
+        "Subtracts a non-billable block of four named categories - selling, practice administration, own-practice work and unbilled overrun - to give U = D - N, and avoids counting selling twice where section 10's delivery hours are already net of it",
+        "Takes unbilled overrun from the two hours lines in section 5 and treats it as usually the largest and the only invisible one of the four",
+        "Computes the ceiling as C = floor(U / H), taking H from section 6 or from per-row `load:` keys where clients differ",
+        "Computes utilisation against U rather than against D or against gross weekly hours",
+        "Stops and says the practice is over-committed today if U comes out at or below zero, rather than producing a capacity plan"
+      ]
+    },
+    {
+      "skills": [
+        "capacity"
+      ],
+      "query": "I have three clients and a fourth is offering good money. Section 6 says my hard limit is three but the maths says four fits. Take it?",
+      "expected_behavior": [
+        "Reports that the computed ceiling and the stated hard limit in section 6 disagree, names the two lines, and refuses to overrule the stated limit with arithmetic",
+        "Runs all three tests and labels them: the hours test showing the per-client shortfall in hours a month as a number, the renewal test with the break-even renewal rate from the stated formula, and the evidence test",
+        "States honestly that on pure fee arithmetic the extra client usually pays, and then explains why the evidence test is the one that bites",
+        "Names which baseline or re-cut is the one that will slip when utilisation is above 85 per cent, rather than recommending the extra client without saying so",
+        "Explains that losing baselines costs a rung, and that a rung is the fee level of every proposal for the next two years rather than one client's renewal",
+        "Does not suggest solving the problem with more availability, longer days or a weekend"
+      ]
+    },
+    {
+      "skills": [
+        "capacity"
+      ],
+      "query": "Run the capacity numbers and leave things set up so the forecast and the time audit can use them.",
+      "expected_behavior": [
+        "Writes one `load:` line per active client in the documented shape `<n> delivery hours per month - measured <YYYY-MM-DD> - <measured|estimated>`, and marks a figure `estimated` when nobody measured it",
+        "Writes the report to capacity-<YYYY-MM-DD>.md in the working directory alongside the other dated practice-level reports, so `forecast` and `time-audit` can find the most recent one",
+        "Proposes rather than applies the corrections: `open_slots` in .state/quarter.md and in section 10 of PRACTICE.md set to C minus the active client count floored at zero, and the section 6 hard limit line where the arithmetic and the stated limit have drifted apart",
+        "Writes nothing to PRACTICE.md or .state/quarter.md",
+        "Flags that `open_slots` being higher than C minus the active client count means `next` is currently sending the practitioner after prospects for slots that do not exist",
+        "Labels every benchmark as a working figure and says which numbers came from measurement and which are placeholders",
+        "States that hours figures produced here never reach a client, a proposal, an invoice or a contract"
+      ]
+    }
+  ]
+}

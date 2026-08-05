@@ -135,6 +135,14 @@ Order, and the order is deliberate:
 - The words "value-based", "partnership", "journey", "leverage", "bespoke solution", or "synergies".
 - Any claim not in section 8 with a source and a date.
 
+## Step 5 - Render it
+
+A proposal that arrives as markdown reads as a draft. Render it as a set page and read it in that form before deciding anything about it.
+
+`brand/page.md` is the contract: copy `brand/page.html`, fill the slots from `brand/kit.json`, `kind` is `Proposal`. Run `brand-kit` first if `brand/kit.json` does not exist. Keep the markdown alongside it, because that is what the notes key points at.
+
+Every sentence in the document is written to `brand/language.md`. Run its two greps before this goes anywhere.
+
 ## Delegation
 
 Hand it to the closer agent (`agents/closer.md`). Brief it with: the debrief file, the six notes keys, the rung from step 1, the fee band from step 2, the section 4 offer block, the section 5 pricing block, and the specific section 8 rows you are willing to cite with their sources. Nothing else.
@@ -171,6 +179,7 @@ Claims cited: <n> from section 8, all sourced and dated
 Pre-empted in the document: <the two objections>
 
 File: proposals/<file> - <n> pages
+Rendered: proposals/<id>-proposal-<YYYY-MM-DD>.html
 Next: read it. Then run objections. Nothing has been sent.
 ```
 

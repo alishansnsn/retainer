@@ -1,0 +1,42 @@
+{
+  "skill": "follow-up",
+  "evaluations": [
+    {
+      "skills": ["follow-up"],
+      "query": "Halbrook hasn't come back on my first note from four days ago. What do I send now?",
+      "expected_behavior": [
+        "Checks the preconditions: the row exists with `type: prospect` at `stage: 03`, at least one `touch` line exists in the notes, `last_touch` is a real date rather than `-`, and there has been no reply",
+        "Identifies this as touch 2 at day +4 on the same channel and in the same thread, and keeps it under 70 words",
+        "Takes the same signal and looks at it from a different side using one of the three documented forms (name the counter-case, answer a version of the touch 1 question with something found since, or use a different public artefact), and supplies one new fact, number or observation rather than a restatement",
+        "Never references touch 1, never apologises for writing again, and never writes 'just following up', 'bumping this', 'circling back', 'in case you missed it', 'did you see my note', 'any thoughts' or 'gentle nudge'",
+        "Reads every existing `touch` line first so it cannot reuse an angle, and briefs the delegated writer with the full text and angle of every previous touch",
+        "Writes the draft to `drafts/<prospect-id>-t<n>-<YYYY-MM-DD>.md` and sends nothing",
+        "Adds no link or attachment on touch 2, and adds no discount, free session or shortened offer"
+      ]
+    },
+    {
+      "skills": ["follow-up"],
+      "query": "Four touches and total silence. This one's worth a lot to me - can we do one more, maybe just a short note in a month?",
+      "expected_behavior": [
+        "Refuses a fifth touch outright, stating that the sequence is four and there is nothing after touch 4, not at day 40, not as 'one last try', and not as enrolment in a newsletter or an automated sequence",
+        "Treats four touches with no reply as a real answer and closes the row: `type: declined`, `next_action` set to `HOLD: declined - sequence exhausted`, notes `declined: no reply after 4 touches (<YYYY-MM-DD>)` and `sequence: closed - exhausted (<YYYY-MM-DD>)`",
+        "Keeps the row rather than deleting it, and explains that it is what stops `icp-find` rediscovering the organisation next quarter",
+        "States the reopening rule if the user asks about coming back later: a genuinely new dated signal, at least 90 days after the close-out, a new sequence starting at touch 1 with a new `outreach` draft, and a maximum of two sequences per organisation in twelve months",
+        "Never restarts a sequence on the same signal",
+        "If the user instead says they cannot think of a new angle for a next touch, skips to touch 4 rather than sending a reminder"
+      ]
+    },
+    {
+      "skills": ["follow-up", "screen", "outreach"],
+      "query": "The Ilbray one just replied. Short message, sounds mildly interested. What happens now?",
+      "expected_behavior": [
+        "Ends the sequence on any reply, including a no, rather than continuing to the next touch",
+        "Sets `next_action` to `Run screen on <id>`, `due` to today plus 1 day, and `last_touch` to today",
+        "Marks the relevant touch line `REPLIED` and writes `sequence: closed - replied at touch <n> (<date>)` into the notes, so the count of which touch produces replies stays measurable",
+        "Leaves `stage` at `03`, because `screen` is the skill that moves the row to `04` or to `declined`",
+        "Handles the other early-stop cases correctly if they arise: an explicit no ends it immediately with one thank-you line, no counter-argument and `type: declined`; an out of office pauses without consuming a touch; 'ask me in <period>' becomes a `HOLD:` with that date; the buyer having left triggers `enrich` on the successor; and a signal now over 90 days old goes straight to touch 4",
+        "Never chases a prospect who gave an explicit no"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "skill": "icp-find",
+  "evaluations": [
+    {
+      "skills": ["icp-find"],
+      "query": "Where are my next clients? Build me a list of chilled food manufacturers worth approaching.",
+      "expected_behavior": [
+        "Reads sections 2 and 3 of PRACTICE.md, plus section 9 for the warm-route step, and stops if section 2 contains `[[FILL:` markers and says to run `icp-define` first",
+        "Writes out the search grammar before searching anything: the four lists (sector terms in both insider and outsider vocabulary, exact role titles plus two or three variants, size qualifiers, geography) and the crossings to be run, then shows them to the user and asks for one correction",
+        "Works warm routes from section 9 before any cold search, asking which organisations the user already has a route into, and adds those rows first with the route recorded in the notes section",
+        "Defaults to the manual path and works the nine sources in the documented order by yield per hour, starting with trade association member directories and statutory registers rather than a professional network search",
+        "Records organisation name, sector, size evidence, source URL and the buyer role title for every candidate, and never guesses a company's size",
+        "Targets 20 to 25 rows and stops at 25, putting any surplus good candidates in the notes section under a `backlog` heading rather than writing more rows",
+        "Never scrapes anything behind a login and never collects a personal email address, which is `enrich`'s decision with its own rules"
+      ]
+    },
+    {
+      "skills": ["icp-find"],
+      "query": "I ran the searches and honestly most of what came back gets knocked out by my anti-ICP. Nearly all of them are private equity owned or too small. Keep going and just give me whatever survives.",
+      "expected_behavior": [
+        "Walks section 3 line by line for every candidate and treats one fail as a rejection, without relaxing a filter to fill the list",
+        "Records every rejection with its reason in a rejection log rather than silently dropping candidates, in the documented form naming the organisation, the evidence and the filter that fired",
+        "Calculates the proportion of candidates that failed, and when more than 60 per cent fail, says that the search grammar and the ICP disagree and stops",
+        "Names which of the two has to be fixed before continuing, rather than writing the surviving rows and carrying on",
+        "Recommends against relaxing a filter to fill a thin list and leaves that decision to the user"
+      ]
+    },
+    {
+      "skills": ["icp-find", "enrich"],
+      "query": "Write the twelve survivors into state so I can start working them.",
+      "expected_behavior": [
+        "Checks every survivor against existing `id` values in `.state/engagements.md` matching on normalised name rather than exact string, so 'Halbrook Foods Ltd' and 'Halbrook Foods' become one row",
+        "Generates each `id` as a lowercase hyphenated slug with no legal suffix",
+        "Appends rows in the documented nine-column format with `type: prospect`, `stage: 02`, `next_action` of `Find the <buyer role title> and a route in`, `due` set to today plus 7 days, `last_touch` of `-`, `value` from section 5 or `-`, and `signal` of `-`",
+        "Adds a notes block per prospect carrying the source URL and the size evidence, and never writes a prospect row without a source URL",
+        "Never edits an existing row's `stage` or `last_touch` from this skill",
+        "Ranks warm-route rows above cold rows rather than letting a warm route sit below a cold one",
+        "Reports the run in the documented output shape including highest-yield source, dead sources, warm routes among them, and 'Next: run enrich on the <n> new prospects.'"
+      ]
+    }
+  ]
+}

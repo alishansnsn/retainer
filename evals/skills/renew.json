@@ -1,0 +1,47 @@
+{
+  "skill": "renew",
+  "evaluations": [
+    {
+      "skills": [
+        "renew"
+      ],
+      "query": "Merren Provisions ends in about ten weeks. Time to sort the next term out.",
+      "expected_behavior": [
+        "Works backwards from the ends: date in brief.md rather than forwards from today, and fits three things before the term end: a re-cut covering a full measurement period, the client's own decision process, and two weeks of slack",
+        "Asks the client what has to happen at their end between agreeing and starting the next term, and treats purchase orders, budget dates and a change of signer as real constraints",
+        "Confirms `risk` has been scored in the last month and holds the drift conversation first and separately if the band is amber or worse",
+        "Builds a one-page brief of six blocks in the documented order: the re-cut, the attributed result, their own words then and now, the renewal_risk line answered, what would be done next and what would be stopped, and one decision with a date",
+        "Excludes activity summaries, session counts, decks, methodology diagrams, testimonials and fee history from the page",
+        "Names the working figures for timing as replaceable planning numbers rather than findings"
+      ]
+    },
+    {
+      "skills": [
+        "renew"
+      ],
+      "query": "Draft me a short email to the sponsor asking whether they want to carry on next year, and mention I would need to put the fee up a bit for inflation.",
+      "expected_behavior": [
+        "Refuses to open on shall we continue, or on where are we with next year, and explains that it hands the client a yes or no question",
+        "Rewrites the opening so that it opens on the measure that did not move, and states that opening on the miss is what buys attention for the rest of the page",
+        "Says nothing about the fee in the message, and states that the fee arrives after they respond to the evidence and arrives through `proposal` with options rather than at a single number",
+        "Refuses an annual or inflation-linked increase and states that the fee moves when the evidence moves, applying the documented table of what each evidence position supports",
+        "Refuses to raise the fee and add scope in the same sentence, and refuses to discount, offering removal of named scope instead",
+        "Refuses to fold any expansion into the renewal conversation"
+      ]
+    },
+    {
+      "skills": [
+        "renew"
+      ],
+      "query": "They have decided not to continue. What do I do with the record?",
+      "expected_behavior": [
+        "Leaves type as `client` until the work actually stops, and states that `end` writes the change",
+        "Never sets type to `declined` on a client who did not renew, and explains that `declined` means a row that never became a client and that `icp-find` and `screen` read it as an exclusion, so a past client filed that way is removed from the referral and list-building work",
+        "Leaves stage at 08, sets next_action to `Run end on <id>`, and writes the notes key `renewal: declined - <their reason, in their words> (<YYYY-MM-DD>)`",
+        "Reads clients/<id>/ledger.md for the `## Re-cuts` rows and quotes the claim ceiling from `## Attribution` as written in week one rather than restating it",
+        "Offers the three honest thin-evidence routes where they apply - name the gap and what would be fixed, renew short and flat with the measurement written into the terms, or do not renew - and treats not renewing as a legitimate outcome rather than a failure",
+        "Does not offer extra scope, more sessions, faster response times, a free workshop or a standing open door as a way to save the term"
+      ]
+    }
+  ]
+}

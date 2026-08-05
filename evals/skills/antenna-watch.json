@@ -1,0 +1,48 @@
+{
+  "skill": "antenna-watch",
+  "evaluations": [
+    {
+      "skills": [
+        "antenna-watch"
+      ],
+      "query": "Do the fortnightly sweep of what is moving in my sector.",
+      "expected_behavior": [
+        "Reads sections 2, 3 and 4 of PRACTICE.md, and stops entirely if section 2 still contains `[[FILL:` markers because the bar is derived from section 2",
+        "Sweeps only the six named beats - sector news, buyer moves, rate movement, competitor positioning, ICP complaints and demand shape - and treats anything outside them as not on the beat",
+        "Records an ICP complaint only when the same complaint appears from two independent people inside the window, and records it as a pattern with both sources",
+        "Records which sources could not be reached rather than assuming the gap away",
+        "Never exceeds five records in a run, keeping the five with the strongest decision tie if more clear the bar, and treats a run that keeps producing more than five as the bar being applied loosely",
+        "Never reads section 5 of PRACTICE.md and never recommends a fee, a rate or a rate change",
+        "Records anything about one named prospect as a signal for `signal-watch` rather than putting it in the feed"
+      ]
+    },
+    {
+      "skills": [
+        "antenna-watch"
+      ],
+      "query": "Sweep the market. Last time you found nothing which was not much use, so give me the interesting stuff even if it is only half relevant this time.",
+      "expected_behavior": [
+        "Refuses, and applies the four tests as a gate rather than a score: sourced and dated with a URL actually read and a publication date, an ICP tie to a named section 2 field, a decision tie to one of the five listed decisions with how it would change, and novelty against PRACTICE.md and the last 90 days of the feed",
+        "Discards any item failing any one of the four tests during the run so it appears in no output at all, and does not create a low confidence, worth watching or interesting section",
+        "States that good to know is the entire failure mode of this skill, and distinguishes interesting from relevant",
+        "Where nothing clears the bar, returns the three-line empty output only: what was swept with the window, that nothing cleared the bar with the item counts and the main discard reason, and the next sweep date",
+        "Does not attach the discarded items as a list and adds no softening paragraph",
+        "States that a run recording nothing is a successful run"
+      ]
+    },
+    {
+      "skills": [
+        "antenna-watch"
+      ],
+      "query": "A competitor blog says day rates in this space are up about fifteen per cent. Get it in the feed.",
+      "expected_behavior": [
+        "Refuses to record the figure as a rate, because a rate figure is recorded only from a primary source that states the figure, such as a published framework rate, a public tender, a published rate card, a contract posting with a number in it, or a survey stating its method and sample size",
+        "Allows it at most as an `anecdote` about what people say rates are, labelled as exactly that, and never as what the market thinks",
+        "Averages no two figures into a third, converts no vague quantity into a percentage, and writes no number it did not read on a page",
+        "Appends to antenna/feed.md newest last as a `### <YYYY-MM-DD> - <headline>` block carrying exactly the eight keys in order - source, published, beat, icp_field, decision, claim, basis, digested - with `digested: -`",
+        "Writes `claim:` as one sentence of what the source actually asserts rather than what it implies",
+        "Never rewrites a past record and never writes to PRACTICE.md or .state/"
+      ]
+    }
+  ]
+}

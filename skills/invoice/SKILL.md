@@ -120,6 +120,16 @@ The token lives in the user's shell environment. Reference the variable name. Ne
 
 A practice raising fewer than forty invoices a year does not need the integration. The seven fields and the evidence page are the whole method and a markdown file holds them perfectly well.
 
+## Step 5 - Render the evidence page
+
+The invoice itself goes through whatever the client's route expects. The evidence page is the part a person reads, and the person reading it approves payments for a living.
+
+`brand/page.md` is the contract: copy `brand/page.html`, fill the slots from `brand/kit.json`, `kind` is `Evidence`. It renders one measure, its source and the two sentences of what happened, in the same identity as everything else they have had from you. Its PDF path is in the same file, which matters here because a portal that takes an attachment usually takes a PDF and nothing else.
+
+Run `brand-kit` first if `brand/kit.json` does not exist. Skip the render entirely on the manual path if the client is paid by email and reads the body.
+
+Four to six lines, written to `brand/language.md`. Its two greps run before the invoice moves.
+
 ## Update state
 
 Write one `invoice:` line per invoice into the notes block for that `id`. The key repeats, in the same way `touch:` and `change:` repeat. Append, never rewrite.
@@ -158,6 +168,7 @@ Evidence attached: <the measure named, or "baseline only", or NONE>
 Source: <the source line from the ledger, or none>
 
 File: invoices/<file>
+Evidence page rendered: <invoices/<id>-INV-<NNNN>-evidence.html | .pdf | not rendered - email body>
 Next: read it, then send it. Nothing has been sent.
 ```
 

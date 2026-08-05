@@ -1,0 +1,48 @@
+{
+  "skill": "ledger-save",
+  "evaluations": [
+    {
+      "skills": [
+        "ledger-save"
+      ],
+      "query": "That prospect search worked really well and I will want to do it again for another sector. Save it.",
+      "expected_behavior": [
+        "Asks the entry-condition question once - whether the user acted on the output of the run or would have - and stops if the answer is no",
+        "Applies the three-part savable test before writing anything: deterministic, parameterised and re-runnable, plus the question of whether it will plausibly be done again inside a year",
+        "Names the directory `ledger/<stage>-<skill>-<slug>/` with the lifecycle code, the skill name spelled as its directory is, and a short lowercase hyphenated slug, and stops and points at `ledger-replay` if that name already exists",
+        "Writes RUN.md with the nine documented fields in the documented order and adds no extra field and reorders none",
+        "Writes steps.md numbered and in order, with every step a command, an exact search string or an unambiguous instruction, every step naming its output, and the last step a verification step",
+        "Uses the `JUDGEMENT:` prefix on any step that needed the user's judgement and records the rule in a form somebody else could apply, rather than writing that judgement was used",
+        "Writes parameters inline in angle brackets in the step that uses them, leaving the actual value used to the `input:` field of RUN.md"
+      ]
+    },
+    {
+      "skills": [
+        "ledger-save"
+      ],
+      "query": "Save the run where I found that buyer. Most of it was me knowing the right person to ask, and I had a browser tab open with a filtered view I cannot get back, but it worked so it is worth keeping.",
+      "expected_behavior": [
+        "Refuses to save the entry and does not write a thinner or partial entry instead",
+        "Names which part of the savable test failed - it is not deterministic because it depends on a conversation that cannot be reconstructed, and it is not re-runnable because it depends on state that has disappeared",
+        "Uses the documented refusal shape: a line stating it is not being saved, the failed test, a one-line why specific to this run, and what would make it savable or that nothing would",
+        "States that a refusal is a correct outcome, and that an entry which does not replay costs more than no entry because somebody will follow it",
+        "Refuses to record the named individual, and states that entries are methods while data stays elsewhere"
+      ]
+    },
+    {
+      "skills": [
+        "ledger-save"
+      ],
+      "query": "Write the entry so that when this comes up again next year it actually replays.",
+      "expected_behavior": [
+        "Writes `reusable_for` as the class of case rather than the instance, because that is the field `ledger-replay` matches on and the slug names only the instance",
+        "Writes `do_not_reuse_for` naming the case where the method runs to completion and returns nothing useful, and states that a method returning a confident empty answer is the expensive failure",
+        "Puts a count in the `output:` field wherever a count exists, because the replay verification compares against it, and refuses a vague description in its place",
+        "Ends steps.md with a verification step carrying a count, a spot check or both, and refuses a verification step that says the list looks right",
+        "Records the filter that removed the noise as well as the search that found the candidates, and records any dead end that cost more than ten minutes",
+        "Strips personal data before writing rather than after, and includes no named individual, email address, phone number, client figure, credential or token",
+        "Takes any expected range from what this run actually returned rather than inventing one, and does not edit ledger/README.md"
+      ]
+    }
+  ]
+}

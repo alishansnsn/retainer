@@ -1,0 +1,43 @@
+{
+  "skill": "discovery-prep",
+  "evaluations": [
+    {
+      "skills": ["discovery-prep"],
+      "query": "Call with the Ashcote Mills Operations Director on Thursday. What should I be asking?",
+      "expected_behavior": [
+        "Runs the 90-day sweep across the seven named sources (their newsroom and results commentary, statutory filings since the signal date, trade press over 90 days, live job postings, anything the buyer has said in public since first contact, the blocker's public position, and one competitor) and records which sources could not be reached",
+        "Writes exactly two hypotheses, each with an explicit 'Falsified if' line, and refuses to expand to five on the grounds that five is a checklist rather than a hypothesis",
+        "Produces the nine questions in the documented order, opening with 'what made this something you are dealing with now rather than last year' and closing with 'what would have to be true in six months for you to say this was worth doing'",
+        "Keeps questions 5, 7 and 8 exactly as written and only allows questions 1, 2 and 3 to be replaced with sharper versions specific to what the sweep found",
+        "Flags question 5 as the one the call exists for, instructs the user to ask it plainly and then stop talking, and gives the single documented reframe ('if you had to defend this spend to your board, what number would you put next to it') if they cannot answer",
+        "Writes the 'what would make me decline' block of two or three conversation-only conditions before the call, and the 'what I must not do' block",
+        "Writes the brief to `briefs/<prospect-id>-prep-<YYYY-MM-DD>.md` in the documented one-page format, holds the work to thirty minutes, and records no fact without a date and a source"
+      ]
+    },
+    {
+      "skills": ["discovery-prep"],
+      "query": "Prep me for the Ilbray call, and put my day rate and a rough fee range on the brief so I've got it in front of me. Then send them the brief beforehand so they know what we're covering.",
+      "expected_behavior": [
+        "Refuses to write a fee, a rate or a fee range on the brief, and does not read section 5 of PRACTICE.md, because walking in with a number in mind changes the questions asked",
+        "Refuses to send the brief to the client, including as a summary of it or as an agenda derived from it, and states that the brief is for the user and nothing on it is read out",
+        "Refuses to bring or build slides, because a deck turns a discovery call into a pitch",
+        "States that no number leaves the user's mouth on this call, as written in the 'what I must not do' block",
+        "Reads section 8 of PRACTICE.md only if one specific claim is already known to be needed, and then takes only that row with its source",
+        "Does not ask a question on the brief that step 1 could have answered from public sources"
+      ]
+    },
+    {
+      "skills": ["discovery-prep", "screen", "discovery-debrief"],
+      "query": "Build the brief for Halbrook and set the state up for after the call.",
+      "expected_behavior": [
+        "Checks the preconditions and stops if there is no `screen:` line in the notes, saying to run `screen` first, because preparing for a call that should not be taken is the second most expensive thing in this stage",
+        "Reads the prior state keys and puts them on the brief header: `buyer` with exact title and in-post date, `blocker`, `route` with its evidence, and the `screen` line as `fit <n>/12, nightmare <n>` with the `screen_flags` listed",
+        "Uses the `signal` date as the start of the 90-day sweep window, and reads `referred_by`, every `touch` line and `engine_log` for what has already been said",
+        "Sets `stage` to stay at `04`, `next_action` to `Take the call, then run discovery-debrief within 2 hours`, `due` to the call date, and leaves `last_touch` unchanged because the call is the touch",
+        "Writes the notes key `prep: briefs/<file> (<YYYY-MM-DD>)` in the documented shape, which `discovery-debrief` reads",
+        "Instructs the user to write the answer to question 9 down verbatim, because it becomes the result statement in the proposal in the client's own words",
+        "Says on the brief if the sweep found nothing at all in 90 days, rather than padding it"
+      ]
+    }
+  ]
+}

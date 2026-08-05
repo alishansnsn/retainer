@@ -1,0 +1,43 @@
+{
+  "skill": "signal-watch",
+  "evaluations": [
+    {
+      "skills": ["signal-watch"],
+      "query": "Weekly sweep. What's actually happening at my prospects this week?",
+      "expected_behavior": [
+        "Reads sections 2 and 9 of PRACTICE.md and treats the trigger field in section 2 as the target against which relevance is scored",
+        "Uses the `watchlist` heading in the notes section of `.state/engagements.md` if one exists, and builds it once (ten to fifteen sector URLs covering trade publications, the association news page, the conference pages, the statutory register alert facility, job boards, closed communities and each prospect's own news page) if it does not",
+        "Sweeps the documented manual sources, and records which sources it could not reach rather than assuming the gap away",
+        "Classifies every signal into exactly one of the seven types: money, people, hiring, performance, statement, operational, peer",
+        "Scores freshness from the date on the source using the documented bands (0 to 14 days scores 3, 15 to 30 scores 2, 31 to 90 scores 1, over 90 scores 0) and relevance against the section 2 trigger on the documented 3, 2, 1 scale",
+        "Computes priority as freshness multiplied by relevance, sorts descending, and applies the action table (9 draft today, 6 draft this week, 4 queue, 3 or less record and leave)",
+        "Never uses a signal that scores 1 on relevance whatever its freshness, and never treats a company's own marketing copy as a performance signal",
+        "Reports the run in the documented output shape with counts by priority band and by type"
+      ]
+    },
+    {
+      "skills": ["signal-watch"],
+      "query": "Nothing much came back this week apart from a funding round one of them announced back in March. Can we use that one? I need something to write about.",
+      "expected_behavior": [
+        "Scores the March event on freshness and finds it over 90 days old, which scores 0, and says the signal is dead and must not be used because referencing a five-month-old event reads as surveillance",
+        "Refuses to lower a freshness score, extend a band, or re-date the event to justify using it",
+        "Tests relevance against the section 2 trigger and notes that a bare funding announcement scores 1 unless the money is connected to why anyone hires this practice, and that a relevance of 1 is never used whatever the freshness",
+        "When nothing scores 6 or above, says so in one line and stops, rather than manufacturing a reason to write",
+        "Leaves rows with no signal alone, does not write anything into the `signal` column for them, and does not infer an event from the absence of one"
+      ]
+    },
+    {
+      "skills": ["signal-watch", "outreach"],
+      "query": "Record the ones worth acting on.",
+      "expected_behavior": [
+        "Writes back only for prospects whose signal scored 6 or above",
+        "Sets the `signal` column to a short description plus the date, under 40 characters, in the documented form such as `new ops director 2026-07-14`, and records only one signal per prospect in the column with the rest going to the notes",
+        "Sets `next_action` to `Draft first contact from <signal type> signal` and `due` to today plus 3 days for priority 9 or today plus 7 for priority 6",
+        "Leaves `stage` at `02`, because it moves to `03` only when `outreach` has produced a draft",
+        "Adds the notes key in exactly the documented shape `signal: <full description> (<YYYY-MM-DD>, <type>, freshness <n> x relevance <n> = <n>)` with the source URL beneath it, plus the specific quotable line where the type is `statement`, because `outreach` builds move 1 and move 3 from these",
+        "Records every signal with a date and a source URL, and treats a signal with no date as not a signal",
+        "Ends with a pointer to running `outreach` on the priority 9 list"
+      ]
+    }
+  ]
+}

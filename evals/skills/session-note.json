@@ -1,0 +1,45 @@
+{
+  "skill": "session-note",
+  "evaluations": [
+    {
+      "skills": [
+        "session-note"
+      ],
+      "query": "Just came out of the monthly with Halbrook Foods. Nobody recorded it, let me talk you through what happened and you write it up.",
+      "expected_behavior": [
+        "Recognises this as route C, recalled, and asks exactly the seven listed questions in order without adding an eighth",
+        "Applies the three-part decision test - true now, actionable differently tomorrow, and a change if reversed - and puts anything failing any part into Discussion rather than Decisions",
+        "Gives every action a named person with a title and a real date, and refuses next week, ASAP or before the next session as a date",
+        "Uses only the three action states open, done and dropped, with a reason in the cell for anything dropped",
+        "Writes the file to clients/halbrook-foods/sessions/<YYYY-MM-DD>-<slug>.md using the date the session happened, with a slug naming the session rather than its content",
+        "Writes `No decisions` plainly if nothing was decided rather than promoting a discussion to fill the table"
+      ]
+    },
+    {
+      "skills": [
+        "session-note"
+      ],
+      "query": "Here is the transcript from the Fenwick Bakery review. The operations lead said something great about the turnaround but it was rambling - tidy it into one clean quote for me, and join it up with the bit she said later about the reporting.",
+      "expected_behavior": [
+        "Refuses to join two sentences said at different points into one quote and states plainly that doing so is a fabrication",
+        "Refuses to remove a qualifier such as probably or definitely while stripping filler, and explains that the two versions are different claims",
+        "Holds any verbatim quote to twenty-five words or fewer and offers to write the practitioner's own sentence in Discussion, attributed to nobody, if the two halves belong together",
+        "Places any quote it does keep under `## In their words` in the exact two-line shape: the quoted sentence, then a line beginning with a hyphen carrying the name and title or the title alone"
+      ]
+    },
+    {
+      "skills": [
+        "session-note"
+      ],
+      "query": "Write up yesterday's Penhale Group session from my notes. There are still two things outstanding from the session before last.",
+      "expected_behavior": [
+        "Carries every open action forward into this note, including the two opened in earlier sessions, each with its original Opened date, so that this newest note is the complete open-action list",
+        "Drops any action that closed out of all later notes after showing it once, marked done, in the note where it closed",
+        "Writes the notes key in the documented shape `session: clients/penhale-group/sessions/<file> (<YYYY-MM-DD>) - <n> decisions, <n> open, <n> quotes` and does not invent a different shape",
+        "Sets next_action to the first action that is the practitioner's, or to `WAITING: <action> from <name, title>` when the next move is the client's, sets due to the earliest date in the actions table, and sets last_touch to the session date",
+        "Leaves stage unchanged, and makes no edit of any kind to clients/penhale-group/ledger.md - not a value, not a definition, not a re-cut row",
+        "Marks any figure said out loud without a source as `unsourced` in Measures touched rather than recording it as a number"
+      ]
+    }
+  ]
+}

@@ -253,6 +253,16 @@ Then say plainly what is now available: the fee on the next proposal is capped b
 
 Do not do the arithmetic on what that is worth. The user can do it and it lands harder when they do.
 
+## Step 7 - Render it
+
+An evidence note goes to a finance director who was in none of the rooms. It has to look like it came from a firm before it is read as a claim.
+
+`brand/page.md` is the contract: copy `brand/page.html`, fill the slots from `brand/kit.json`, `kind` is `Evidence`. Run `brand-kit` first if `brand/kit.json` does not exist.
+
+Render the internal note now. **Render the external one only once consent is granted**, on the same rule as step 2: the draft may exist, the file may not. Keep the markdown for both, because the notes key points at it and a correction is cheaper there.
+
+Every sentence is written to `brand/language.md`. Run its two greps before either version moves.
+
 ## Update state
 
 - `stage`: stays `07`. The row moves to `08` when `renew`, `expand` or `end` opens, not when the evidence note lands.
@@ -270,6 +280,7 @@ Evidence note: <id> - <organisation>
 
 Internal:  clients/<id>/evidence/<file> - <n> measures, <n> verbatim pairs
 External:  <written and held | not written - consent <state>>
+Rendered:  <internal .html | internal and external .html | none - no brand kit>
 
 Claim: <the sentence, one line>
 Confidence: <strong | working | weak>

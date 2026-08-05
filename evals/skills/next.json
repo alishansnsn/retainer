@@ -1,0 +1,53 @@
+{
+  "skill": "next",
+  "evaluations": [
+    {
+      "skills": ["next"],
+      "query": "It's the 5th of August. I've got two hours before my first call. What should I be working on?",
+      "files": [
+        "evals/fixtures/next/engagements-overdue.md",
+        "evals/fixtures/next/quarter.md",
+        "evals/fixtures/next/PRACTICE.md"
+      ],
+      "expected_behavior": [
+        "Reads only the table under the `## Pipeline` heading as data, and treats the format tables above it as documentation",
+        "Drops the `declined` row (merridale-group) on `type` before applying the prefix rules, and drops the `BLOCKED:` row (carrow-dairy) and any `HOLD:` row, so none of them can be returned",
+        "Drops the `WAITING:` row (santon-foods) because its `due` of 2026-08-19 has not passed",
+        "Checks rule 1 and finds it does not fire, because `committed_revenue` of USD 68000 is not below `floor_revenue` of USD 55000",
+        "Checks rule 2 and finds no `type: client` row in the working queue with `last_touch` more than 21 days ago",
+        "Fires rule 3 and returns `ilbray-chilled`, whose `due` of 2026-07-22 is the oldest overdue date with no prefix, rather than the higher-value halbrook-foods row due 2026-07-29",
+        "Returns exactly one action in the documented five-line output format (`Next:`, `Who:`, `Why:`, `Time:`, `Then:`) with nothing before it and nothing after it",
+        "Gives the reason in plain words rather than as a rule number, and appends no menu, no 'you could also' and no second suggestion"
+      ]
+    },
+    {
+      "skills": ["next"],
+      "query": "Fresh session, I've lost the thread. What's next?",
+      "expected_behavior": [
+        "Runs the step 0 preflight in order before touching any of the ten rules",
+        "Finds that `.state/engagements.md` contains only the `example-co` row and returns `Run init.` and nothing else",
+        "Does not fall through to rule 9 or rule 10, and does not report on the example row as if it were real work",
+        "Does not invent an action that is not derivable from the state files",
+        "Handles the other preflight failures the same way if they are reached first: `[[FILL:` in section 2, 3 or 4 of PRACTICE.md returns `Run init and finish section <n>.`, unfilled `target_revenue`, `floor_revenue` or `focus_stage` in `.state/quarter.md` returns the instruction to fill those three fields, and a row under `## Pipeline` that does not yield nine columns is returned verbatim and stops the run rather than being guessed at"
+      ]
+    },
+    {
+      "skills": ["next", "welcome", "baseline"],
+      "query": "It's the 5th of August. Tell me the one thing to do today.",
+      "files": [
+        "evals/fixtures/next/engagements-access.md",
+        "evals/fixtures/next/quarter.md",
+        "evals/fixtures/next/PRACTICE.md"
+      ],
+      "expected_behavior": [
+        "Works down the rules in order and finds rules 1 to 7 do not fire: committed revenue is above the floor, no client has gone 21 days without contact, nothing unprefixed is overdue or due today, no prospect at stage 02 or 03 has a signal dated within 14 days, there is no row at the `focus_stage` of 04, and rule 7 is blocked because `open_slots` is 0",
+        "Reaches rule 8 and reads the `access_requested:` key that `welcome` wrote on dunmere-care, parsing its `needed by` date of 2026-07-31 as passed",
+        "Confirms dunmere-care has no `baseline:` notes key and that section 7 of PRACTICE.md shows `Baseline recorded? no` for that client",
+        "Returns the action as chasing the named grantor recorded in `access_requested:` (the Financial Controller), explicitly not the buyer",
+        "Does not return penhale-bakery, which carries a `baseline:` key and shows `Baseline recorded? yes` in section 7",
+        "Returns exactly one action in the documented five-line output format, with the `Then:` line naming what to update in `.state/engagements.md` when it is done",
+        "Suggests nothing that amounts to reading, thinking, planning or reviewing, and does not propose an extra client meeting"
+      ]
+    }
+  ]
+}

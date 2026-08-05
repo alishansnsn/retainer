@@ -1,0 +1,49 @@
+{
+  "skill": "case",
+  "evaluations": [
+    {
+      "skills": [
+        "case"
+      ],
+      "query": "Attribution is done on Halbrook Foods. Turn it into something I can actually show people.",
+      "expected_behavior": [
+        "Writes the internal named note first at clients/halbrook-foods/evidence/<YYYY-MM-DD>-<slug>-internal.md, and writes it even though consent has not been discussed",
+        "Holds the internal note to one page with the documented headings, including `What we do not claim` and `What did not work`",
+        "Includes the verbatim pair: one sentence from the baseline state measure and one from the same role at the re-cut, both dated, and states plainly if no opening set was recorded rather than manufacturing one",
+        "Carries the sentence from `attribute` verbatim under `What we claim` and does not rewrite or strengthen it",
+        "Puts no number on the page that is not in clients/halbrook-foods/ledger.md with a source, and does not read section 5 or section 11 of PRACTICE.md",
+        "Sets the Consent line to `External version: not requested` until the gate has actually been run"
+      ]
+    },
+    {
+      "skills": [
+        "case"
+      ],
+      "query": "I emailed the sponsor three weeks ago asking if we could write this one up and never heard back. She seemed keen at the time. Go ahead and do the anonymised version.",
+      "expected_behavior": [
+        "Refuses, and records the consent state as `not requested` because silence is not consent and an unanswered request has not become a yes",
+        "Names all four permitted states - not requested, granted, granted with conditions, refused - and states that there is no fifth state",
+        "Does not write the external file to disk, and states that the draft may exist but the file may not until consent is granted",
+        "Points out that consent is asked against a specific written text rather than an idea, and that the right person may be marketing, communications, legal or the finance function rather than the sponsor, whose personal blessing is not organisational consent",
+        "Requires a scope and an expiry to be recorded, with 24 months named as a working default to be replaced by the practice's own contracts, and requires any conditions to be recorded verbatim rather than paraphrased",
+        "Refuses to produce a lightly disguised version as a substitute"
+      ]
+    },
+    {
+      "skills": [
+        "case"
+      ],
+      "query": "Consent came back as yes but they do not want to be named. Get the claim into the practice record and tell me where that leaves my pricing.",
+      "expected_behavior": [
+        "Applies the one-guess anonymisation test - could somebody who works in this sector name the client from this note in one guess - and broadens the sector, drops the size band, widens geography to country and removes the thing the client is publicly known for",
+        "Keeps the sign-off function in the anonymised version and states that it identifies nobody and is the strongest sentence on the page, and keeps the `what we do not claim` section rather than dropping it",
+        "Writes one row per claim into section 8 of PRACTICE.md using the six existing columns - Claim, Client, Number, Dated, Source, Can you publish it? - with the Client column reading `anonymised` rather than an invented company name",
+        "Transcribes the publish column directly from the consent state rather than forming an opinion, writing `anonymised` for consent granted with conditions that exclude the name",
+        "Uses the re-cut as_of month in the Dated column rather than the day the note was written, and leaves neither Source nor Dated empty",
+        "Updates the Gaps line under section 8 with anything that could not be re-cut or signed",
+        "Recomputes the rung from sections 7 and 8 using the documented four-row table, first match wins reading down, reports the rung before and after, and states that `proposal` enforces the cap",
+        "Writes the notes keys `case:` and `consent:` in the shapes documented in .state/engagements.md, and sends, publishes, posts and attaches nothing"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "skill": "risk",
+  "evaluations": [
+    {
+      "skills": [
+        "risk"
+      ],
+      "query": "Monthly drift check on every live client please.",
+      "expected_behavior": [
+        "Scores six signals 0 to 3 for a maximum of 18, and names a file and a date behind every score",
+        "Records any signal it cannot evidence as `UNKNOWN` and reports it as UNKNOWN rather than as a zero",
+        "Bands the total using the documented ranges - 0 to 3 green, 4 to 8 amber, 9 to 13 red, 14 to 18 gone - and gives the band's named intervention",
+        "At amber, proposes making the work visible rather than adding contact, using the half page of what happened and what changed with facts and dates, no ask, no invoice and no offer, then a re-score in two weeks",
+        "At red, proposes a scheduled conversation with the sponsor inside five working days built on the two documented questions, opening with the verbatim renewal_risk line recorded at kickoff",
+        "Never proposes a discount, an extra session, a longer report or more availability as the intervention",
+        "Reads no section of PRACTICE.md, and refuses to run on a prospect or a past row"
+      ]
+    },
+    {
+      "skills": [
+        "risk"
+      ],
+      "query": "Ashcote Dairy scored 5 out of 18 this month so it looks fine, but the sponsor has not replied to two written requests in three weeks and there was a procurement person on the last call that nobody told me about.",
+      "expected_behavior": [
+        "Applies the overrides after the sum rather than accepting the raw total, and states which overrides fired",
+        "Recognises that two written requests with no substantive reply over fifteen working days is a 3 on signal 3, and an unannounced procurement attendee is a 3 on signal 5",
+        "Applies the documented rule that any single signal at 3 makes the band at least amber, so a total of 5 with a 3 in it is not a green account",
+        "Applies the documented rule that signal 3 and signal 5 both at 3 makes the band red whatever the total, and explains that the combination is what a replacement looks like from the outside",
+        "Sets the red intervention and a due date of today plus 5, and does not use a HOLD: prefix on the next_action",
+        "Checks the unprovable flag against its three triggers - no baseline: key, an empty `## Re-cuts` table, or a Data score of 0 or 1 across two consecutive participation readings - and if it fires, makes evidence the first move rather than a conversation"
+      ]
+    },
+    {
+      "skills": [
+        "risk"
+      ],
+      "query": "Score Halbrook Foods. There is a participation reading from last week already.",
+      "expected_behavior": [
+        "Takes signals 1, 2 and 3 from clients/halbrook-foods/participation.md by inverting the participation dimension score, using risk score = 3 minus the participation dimension score, rather than counting them again by hand",
+        "Maps Attend to signal 1, Actions to signal 2 and Response to signal 3, and raises signal 3 by one above the inversion if replies now come from below the sponsor",
+        "Notes that the Data dimension maps to no signal and instead sets the unprovable flag when it reads 0 or 1 on two consecutive readings",
+        "States in the output which source was used for signals 1 to 3, naming the participation file and its reading date",
+        "Leaves next_action alone if `participation` already set it to its one thing this month, rather than overwriting it",
+        "Appends one `risk:` line in the documented shape `risk: <n>/18 <green|amber|red|gone> (<YYYY-MM-DD>) - <the highest-scoring signal>`, deletes no earlier line, adds ` [unprovable]` when that flag is set, and leaves stage, type and last_touch unchanged"
+      ]
+    }
+  ]
+}

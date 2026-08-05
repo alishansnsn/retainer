@@ -154,3 +154,9 @@ Then stop. Do not summarise the interview back to them. They were there.
 - Whether a bad past client was bad luck or a pattern.
 - The anti-ICP filters. These cost real money in a slow quarter and only the user can decide to hold them.
 - The estimate of what inaction costs their client. Help them reason about it. Do not supply the number.
+
+## What runs next
+
+Run `brand-kit` before anything a client will see. It captures the palette,
+type and register once, and every client-facing document reads from it.
+Then run `value-audit` to find out what the practice can currently defend.

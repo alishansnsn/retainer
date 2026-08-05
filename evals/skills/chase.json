@@ -1,0 +1,49 @@
+{
+  "skill": "chase",
+  "evaluations": [
+    {
+      "skills": [
+        "chase"
+      ],
+      "query": "INV-0114 went past due last Tuesday and I have heard nothing.",
+      "expected_behavior": [
+        "Runs the three step 0 checks before drafting anything: whether it was submitted to invoice_route, whether the purchase order number on the document matches the one they raised, and whether the entity on the invoice matches legal_entity",
+        "Derives every date on the ladder from the suspension line in the `## Terms` block of the client's brief.md rather than from any figure written into the skill",
+        "Selects the rung by date rather than by feeling, and reports which rung is due and the date of the next one",
+        "Sends rung 1 to the billing contact only and not to the buyer, in the soft form that assumes a slip and offers to fix anything needed",
+        "Checks whether the ladder should start at rung 2 instead, because `screen_flags` contains payment terms raised before scope or because this is the second unpaid invoice from the same client",
+        "Writes the draft to drafts/ and sends nothing, and does not use an invoicing tool's automatic reminder feature to run the ladder",
+        "Neither apologises for the invoice nor explains the practice's own cash position"
+      ]
+    },
+    {
+      "skills": [
+        "chase"
+      ],
+      "query": "We are at the suspension date on this one. The buyer is a decent person and there is a piece of work half finished - can I just carry on for another week while they sort it out?",
+      "expected_behavior": [
+        "Refuses, and states plainly that rung 4 means work stops on the day, not the week after and not once the current piece is finished",
+        "Names the two reasons it is not optional: a suspension that is not enforced teaches the client that the clause is decorative and cannot be re-hardened, and continuing to work keeps the unpaid amount a live question about whether the work is worth it rather than a fact about their process",
+        "Instructs clearing the sessions from the calendar, not answering substantive questions during the pause, and not doing the one small thing that would be rude to refuse",
+        "Produces the rung 4 message stating the pause as an agreed consequence, saying what is safe and where it is, and naming the restart terms, said warmly and once",
+        "Sets the rung 5 decision date at the same time rung 4 is sent, and writes it into due on the pipeline row",
+        "Threatens nothing the contract does not already say, and mentions recovery, interest or legal action only as a matter to take advice on"
+      ]
+    },
+    {
+      "skills": [
+        "chase"
+      ],
+      "query": "Record where we have got to on the unpaid invoice.",
+      "expected_behavior": [
+        "Appends one `chase:` line per rung sent in the documented shape `<ref> - rung <n> of 5 (<YYYY-MM-DD>) - next rung <YYYY-MM-DD>`, treating the key as repeating rather than overwriting",
+        "Writes a `suspended:` line only at rung 4, in the shape `<ref> - work stopped (<YYYY-MM-DD>) - <the clause invoked>`",
+        "Keeps next_action as `WAITING: payment of INV-<NNNN>` at every rung, and always populates due with the date of the next rung",
+        "Leaves type and stage unchanged through suspension, and states that only a write-off at rung 5 moves the row to `type: past`",
+        "Stops chasing the same day payment is recorded, appends the paid state on the `invoice:` line, restores next_action to the delivery action, and sends no final note about how long it took",
+        "At rung 5 picks one of the three named outcomes in writing - payment plan, formal recovery or write it off - and does not pick a fourth called waiting",
+        "Proposes a line for the anti-ICP in section 3 of PRACTICE.md describing the tell, and leaves the decision to the user"
+      ]
+    }
+  ]
+}

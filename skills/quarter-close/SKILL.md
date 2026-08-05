@@ -223,6 +223,16 @@ Write it to `quarters/<quarter>-close.md`. Create the directory on the first clo
 
 **Do not edit `.state/quarter.md` yourself.** Print the two changes the user should make - the one-line archive entry for the quarter that just ended, and the `last_reviewed` date - and let them apply both. The quarter file is ground truth and it is edited by the user or by `init`, not by a report about it.
 
+## Step 9 - Render it
+
+Two different documents and they must not be confused.
+
+**The close note is internal.** It carries revenue against target, what was skipped and what to stop. Render it if the practitioner would rather read their own quarter as a set page than as markdown, which most people would. `brand/page.md` is the contract, `kind` is `Review`, and the file stays in `quarters/`. Nothing about it is sendable.
+
+**A client quarter review is a different document**, written from that client's ledger and their three measures, and it is the one thing here a client ever sees. Same path, same `kind`, and `brand/language.md` governs every line of it. Run `brand-kit` first if `brand/kit.json` does not exist.
+
+Never render the close note and hand it to a client. It contains the whole roster.
+
 ## Choosing what to stop
 
 At most two things, and each one needs evidence that it did not work rather than a feeling that it was tiring.
@@ -252,6 +262,7 @@ Ledger: <n> entries created, <n> replays, <n> repairs
 
 Stop doing: <n> proposed
 Proposals: <n> written, 0 applied
+Rendered: <quarters/<quarter>-close.html, internal | not rendered>
 
 You do next:
   1. Apply the archive line and last_reviewed to .state/quarter.md

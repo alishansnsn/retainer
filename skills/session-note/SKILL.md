@@ -196,6 +196,14 @@ here, and nothing that has an owner.>
 
 One page. `ETHOS.md` principle 3: one page is a limit, not a target, and a note that reaches two pages has usually put discussion where decisions should be.
 
+## Render it, sometimes
+
+The default stays what it is: this note goes in the body of an email, because a one page note in a body gets read far more often than an attachment gets opened. `deliverable` says the same thing and means it.
+
+Render it when the client files things rather than reading them, when it is going to somebody who was not in the room, or when the practitioner wants to look at it as a document before sending. `brand/page.md` is the contract: copy `brand/page.html`, fill the slots from `brand/kit.json`, `kind` is `Note`. The markdown stays the record either way.
+
+The note is client-facing as written, so `brand/language.md` applies to all of it, rendered or not. Its two greps run before the note is sent. The one exception is the `## In their words` block, which is evidence and is never tidied.
+
 ## Send it
 
 There is no private version of this file.
@@ -234,6 +242,7 @@ Expectation break: <none | which one, occurrence n>
 
 Length: <n> lines
 File: clients/<id>/sessions/<YYYY-MM-DD>-<slug>.md
+Rendered: <no - email body | clients/<id>/sessions/<YYYY-MM-DD>-<slug>.html>
 Next: send it to everyone who was in the room, then <first action that is yours>
 ```
 

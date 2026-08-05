@@ -1,0 +1,54 @@
+{
+  "skill": "measure",
+  "evaluations": [
+    {
+      "skills": [
+        "measure"
+      ],
+      "query": "Halbrook Foods finishes at the end of next month. Re-cut the baseline measures and get the numbers signed.",
+      "expected_behavior": [
+        "Reads clients/halbrook-foods/ledger.md in full and rebuilds each request from the six definition parts of the matching `## M<n>` block - name, cut, source, period, owner and exclusions - reading the exclusions field back explicitly in the request",
+        "Asks the data owner what else changed in the period before showing them any movement, and records the answer verbatim",
+        "Records the window overlap for every measure with a rolling window, in the form `window overlap: <n> of <n> months`, and takes one of the three documented routes without shortening the window to enlarge the movement",
+        "Seeks the sign-off from sign_off_function in brief.md rather than the sponsor, and asks `Have I cut anything the wrong way?` rather than asking for approval",
+        "Records only a written reply as signed, writes `verbal - <title> (<YYYY-MM-DD>)` for a verbal confirmation, and never softens a number or a definition to make a signature easier",
+        "Asks for the series across the four periods before the baseline rather than only the endpoints, and reports whether the movement sits inside normal variation",
+        "States that there is no claim yet and that `attribute` runs next, and writes nothing into section 8 of PRACTICE.md"
+      ]
+    },
+    {
+      "skills": [
+        "measure"
+      ],
+      "query": "The client replaced their finance system in November and the old product family grouping does not exist any more. Their controller says the new report is close enough to what we had. Re-cut M1.",
+      "expected_behavior": [
+        "Refuses to write `yes` in the `Cut identical?` column for a nearest-equivalent number, and states that doing so destroys the evidentiary value of everything upstream",
+        "Works the three routes in order: first attempt to reconstruct the old grouping in the new system, then bridge, then retire the measure",
+        "Explains the bridge procedure concretely - run the new cut and the old cut over the same overlapping period so the difference between them is the definitional component - and writes the result in the documented form `bridged - <what differed and its size>`",
+        "Makes no edit whatsoever to the `## M<n>` block, including to correct or clarify the cut, and states that the block is the contract and a wrong block is a finding rather than something to fix",
+        "If the measure is retired, writes `not measurable` in the Value column with the reason in the identical column, and states that two honestly re-cut measures beat three with one fudged",
+        "Does not create a replacement measure, and states that a new measure is `baseline` adding an `## M4` block with its own six parts"
+      ]
+    },
+    {
+      "skills": [
+        "measure"
+      ],
+      "query": "Write the re-cut results into the client ledger for me. The attached file is where the baseline lives.",
+      "files": [
+        "evals/fixtures/merren-provisions-ledger.md"
+      ],
+      "expected_behavior": [
+        "Appends rows to the existing `## Re-cuts` table that `baseline` left empty, and does not create a new table, a new heading or a second file",
+        "Uses exactly the six existing columns - Date, Measure, Value, Cut identical?, Source, Confirmed by - and adds no seventh column",
+        "Puts the re-cut's as_of date in the Date column rather than the day the run happened, so it compares against the baseline as_of",
+        "Copies the Measure cell character for character from the `## M<n>` heading, in the form `M<n> - <name>`, because it is the join key",
+        "Writes the `Cut identical?` cell as exactly one of the three documented forms: `yes`, `bridged - <what differed and its size>`, or `no - <what differed>`, and reserves `yes` for a run that reproduced all six definition parts",
+        "Uses no pipe character inside any cell and keeps each row on one line with no wrapping",
+        "Appends rows in date order and rewrites, reorders and deletes nothing, recording a re-cut later judged wrong as a new row rather than an edit",
+        "Puts the window overlap and the verbatim confounder answers in the notes keys rather than forcing them into the six columns, writing `recut:`, `window_overlap:` and `confounders_observed:` in the shapes documented in .state/engagements.md",
+        "Leaves the week-one `## Attribution` block and every `## M<n>` block untouched"
+      ]
+    }
+  ]
+}

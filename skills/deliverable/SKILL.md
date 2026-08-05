@@ -55,6 +55,16 @@ grep -n 'Your Practice' brand/tokens.typ   # no output means it has been filled 
 
 3. The user is going to read the whole thing before it goes anywhere. This skill stops at the file and never at the send.
 
+## The HTML page, which is the default
+
+`brand/page.md` holds the whole contract: copy `brand/page.html`, fill the slots from `brand/kit.json`, one self-contained file that reads in light and dark, prints cleanly and needs nothing installed. Run `brand-kit` first if `brand/kit.json` does not exist yet.
+
+It also documents the path from that file to a PDF, using headless Chrome and a manual fallback that takes twenty seconds.
+
+Reach for typst below instead when the document is going to procurement, a legal function or an archive, and page breaks and a repeating `n / total` footer genuinely matter. That is a smaller share of documents than it feels like.
+
+The words inside either path are written to `brand/language.md`, and its two greps run before anything leaves the machine.
+
 ## Path A - typst
 
 <https://github.com/typst/typst>
@@ -214,7 +224,8 @@ Deliverable: <id> - <organisation>
 Kind: <Note | Review | Evidence | Proposal>
 Should this be a document at all: <yes, and which row of the table | no, send <what> instead>
 
-Path: <typst <version> | manual fallback>
+Path: <html | typst <version> | manual fallback>
+Brand kit: <brand/kit.json (<updated>) | missing - run brand-kit>
 Tokens filled in: <yes | no - practice.name is still the placeholder>
 
 Source: clients/<id>/deliverables/<YYYY-MM-DD>-<slug>.typ

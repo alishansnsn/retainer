@@ -111,9 +111,7 @@ Apply in this order until it fits 40 lines.
 2. Show a maximum of 8 named prospects, highest `value` first.
 3. Cap `NEEDS YOU` at 5 lines, and add `+ n more` if there are more.
 4. Cap `WAITING ON THEM` at 4 lines.
-5. Drop the `Pipeline` line before dropping anything from `NEEDS YOU`.
-
-6. Drop the declined line before dropping the `Pipeline` line.
+5. When the page is still too long, drop lines in this order and stop as soon as it fits: the declined line first, then the `Pipeline` line, then lines from `NEEDS YOU`.
 
 Never truncate `QUARTER OUTCOMES`. There are only ever three.
 

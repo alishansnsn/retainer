@@ -1,0 +1,46 @@
+{
+  "skill": "antenna-digest",
+  "evaluations": [
+    {
+      "skills": [
+        "antenna-digest"
+      ],
+      "query": "Pull the last month of antenna records into something I can act on.",
+      "expected_behavior": [
+        "Takes only records in antenna/feed.md whose `digested:` is `-` and whose date falls inside the period, and never re-digests a record already stamped",
+        "Groups records by the `decision:` key rather than by beat, so two records changing the same decision become one finding with two pieces of evidence",
+        "Discards any group containing only a single anecdote at the grouping stage rather than carrying it forward to be ranked low",
+        "Scores each group on the four tests - reach, durability, actionability and basis - each 1 to 3, sums them to a rank out of 12, and takes the highest basis in the group rather than the average",
+        "Applies the cut: 10 to 12 goes in first, 8 or 9 goes in if there is room in the three, 7 or below is discarded outright with no footnote, appendix or worth watching line",
+        "Writes at most three findings on at most one page, each with evidence, the decision it changes from and to, one action naming the skill that runs it, and a `What would make this wrong` line",
+        "Handles contradictions as documented: two primary sources that disagree are reported as disagreeing, a primary source beats an earlier anecdote which is then not mentioned, and two disagreeing anecdotes are both discarded"
+      ]
+    },
+    {
+      "skills": [
+        "antenna-digest"
+      ],
+      "query": "Do the quarterly digest. There were eleven records but honestly none of them felt big.",
+      "expected_behavior": [
+        "Writes no digest file at all when nothing ranked 8 or above",
+        "Returns exactly the documented empty output: the period and the number of records read, a line stating nothing is worth acting on with the highest ranked item's score out of 12 and a one-line description, that it stays in the feed, and the next action from `next`",
+        "Attaches no near misses, writes no file with a thin section in it, and adds no encouraging sentence about the market being quiet",
+        "Explains that the value of a digest which says nothing is that the user believes the one that says something",
+        "Still stamps every record read"
+      ]
+    },
+    {
+      "skills": [
+        "antenna-digest"
+      ],
+      "query": "Finish the digest off and tell me what happens next.",
+      "expected_behavior": [
+        "Sets `digested: <YYYY-MM-DD>` on every record read, including the ones it discarded, so the next digest does not reconsider them",
+        "Writes the file to antenna/digest-<YYYY-MM-DD>.md dated on the end of the period",
+        "Hands off by naming the skill and stopping: it does not edit PRACTICE.md, does not add prospects, does not change the ICP and does not touch a rate",
+        "Ends with a single `Next:` line naming one skill and what to run it on, rather than a list of options, a consider or a monitor",
+        "Writes no number into the digest that is not in a record with a source in the feed, and restates no finding from a previous digest without checking the last two"
+      ]
+    }
+  ]
+}

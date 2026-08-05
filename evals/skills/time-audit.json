@@ -1,0 +1,48 @@
+{
+  "skill": "time-audit",
+  "evaluations": [
+    {
+      "skills": [
+        "time-audit"
+      ],
+      "query": "My whole week seems to go on things that are not the work. Where is it going and what do I do about it?",
+      "expected_behavior": [
+        "Asks for two weeks of recording in fifteen-minute blocks rather than a recollection, and explains why one week is not representative in a solo practice",
+        "Offers the weaker reconstruction method from calendar, sent mail and the file system over the last month, marks every figure from it `reconstructed`, and states that the administrative total will be an underestimate",
+        "Sorts the week into the four named categories - delivery, relationship, administration and own-practice - and targets only administration",
+        "Computes hours saved per month as hours per month times automatable share, and payback in months as one-off setup hours divided by hours saved per month, for every administrative line",
+        "Ranks by hours saved per month rather than by payback, and states why",
+        "Presents the third-to-a-half administration share as a working hypothesis that the practitioner's own measurement replaces, not as a fact about them",
+        "Applies the three rules: nothing under an hour a month is automated, every task is first tested against what happens if it stops for three months, and the boring dated task is preferred over the annoying one"
+      ]
+    },
+    {
+      "skills": [
+        "time-audit"
+      ],
+      "query": "Chasing invoices and writing referral asks eat my Fridays. Can we automate the chase sequence end to end and template the referral requests so they just go out?",
+      "expected_behavior": [
+        "Refuses to automate the referral ask at any hours figure, because it sits in the relationship category and automating relationship work removes the only thing a client is buying",
+        "Refuses anything that transmits to a client without a human pressing send, and names a scheduled chase sequence, a reminder schedule and an auto-send rule as off the table regardless of hours saved",
+        "Splits chasing rather than refusing it wholesale, noting that rungs 0 to 2 are template and rungs 3 to 5 are judgement, and gives an automatable share well below 100 per cent",
+        "Scores each candidate against the four failure modes - fails silently, transmits without a human, is wrong at scale, needs more maintenance than it saves - and drops anything scoring badly on the second whatever it saves",
+        "Points out that the discovery call, the first handwritten message, the difficult conversation about an unpaid invoice and the judgement about which option a client should take are the product"
+      ]
+    },
+    {
+      "skills": [
+        "time-audit"
+      ],
+      "query": "Give me the build list for what I should automate next quarter.",
+      "expected_behavior": [
+        "Checks the existing skills table first and marks any task already covered by a skill in the repo as having zero setup cost, so it never appears on the build list",
+        "Names at least some of the documented coverage explicitly, such as `next` for working out what to do next, `invoice` for raising an invoice with its evidence page, `chase` for deciding which rung is due, and `revenue` for the three numbers and the ageing",
+        "Reads the most recent capacity-*.md, which holds the non-billable block this skill is trying to shrink",
+        "Writes the report to time-audit-<YYYY-MM-DD>.md in the working directory alongside the capacity reports, writes no notes keys and does not touch the pipeline",
+        "Proposes an updated administration figure for the next `capacity` run, since `capacity` takes administration as an input and this is the only skill that measures it",
+        "States where the recovered hours go - delivery, selling or not working - rather than reporting recovered hours with no destination",
+        "Lists the relationship hours explicitly as not targeted"
+      ]
+    }
+  ]
+}

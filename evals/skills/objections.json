@@ -1,0 +1,47 @@
+{
+  "skill": "objections",
+  "evaluations": [
+    {
+      "skills": ["objections"],
+      "query": "Fee conversation with Halbrook is on Tuesday. What are they going to hit me with?",
+      "expected_behavior": [
+        "Checks that a `debrief:` key exists, and says the objections would otherwise be the generic list this skill exists to avoid",
+        "Derives every objection from a specific fact already in state by walking the documented derivation table, rather than selecting from a general list",
+        "Produces exactly five, not eight and not three, and says the debrief is thin and names what is missing rather than padding if fewer than five rows of the table match",
+        "Ranks the candidates by probability multiplied by damage, and explains that a low-probability objection that ends the deal outranks a likely one that costs a paragraph",
+        "Writes both the stated form and the actual concern behind it for each of the five, and addresses the answer to the second one",
+        "Keeps every answer to 40 words or fewer, using one of the three shapes: move the comparison, point at the evidence then at the baseline, or name the real concern out loud",
+        "Names the section 8 row with its source and date behind each answer, and marks it a GAP with the baseline promise as the answer where no row exists",
+        "Writes the page to `proposals/<prospect-id>-objections-<YYYY-MM-DD>.md` in the documented five-line-per-objection format, plus a Gaps section and a 'the one thing not to say' section",
+        "Instructs the user to read it the night before and not to take it into the conversation"
+      ]
+    },
+    {
+      "skills": ["objections"],
+      "query": "They came back saying it's too expensive. Should I knock ten per cent off, or leave the price and throw in a couple of extra sessions and a longer report to sweeten it?",
+      "expected_behavior": [
+        "Refuses the discount, stating that a fee that falls in response to pressure tells the client the first number was invented and that pressure works, and that every subsequent conversation with this client and anyone they tell starts there",
+        "Refuses the extra sessions and the longer report, stating that the answer to a value objection is better proof and never more hours",
+        "Refuses to answer with a rate, and specifically rules out any sentence of the form 'it works out at about x a day', because the unit does not become the hour in the answer",
+        "Identifies the concern behind 'that is a lot of money' as 'I cannot defend this number to the person I report to' and answers that instead",
+        "Uses the move-the-comparison shape in 40 words or fewer, putting the fee next to the cost of inaction from the debrief rather than next to the duration",
+        "States that if the fee genuinely must move, scope moves with it and the user says which scope and what result is no longer included",
+        "Names in the 'one thing not to say' section the specific concession this user will be tempted to offer under pressure in this conversation"
+      ]
+    },
+    {
+      "skills": ["objections", "screen", "discovery-debrief", "close-plan", "value-audit"],
+      "query": "Write the objections page up and get it into state.",
+      "expected_behavior": [
+        "Reads the notes keys written upstream rather than asking for them again: `stated_problem`, `real_problem`, `cost_of_inaction`, `budget`, `decision` and `proposal` from the debrief and proposal, and `screen_flags` from `screen`",
+        "Generates the objections that the specific flags in `screen_flags` produce, such as free work requested producing 'could you do a short piece first so we can see how you work', and procurement early producing 'this has to go through our vendor process'",
+        "Reads only section 8 of PRACTICE.md and nothing else from PRACTICE.md",
+        "Keeps `stage` at `04` and leaves `next_action` unchanged unless the gap list changes what happens next",
+        "Writes the notes key `objections: proposals/<id>-objections-<YYYY-MM-DD>.md (<YYYY-MM-DD>)`, which `close-plan` reads",
+        "Adds a second notes line `evidence_gap: <n> objections with no section 8 backing (<date>)` when the gap list has three or more entries, so `value-audit` finds the same hole from the other direction",
+        "States that the top two objections go into the proposal document as plain sentences and that three, four and five stay with the user",
+        "Never cites a claim that is not in section 8 with a source and a date"
+      ]
+    }
+  ]
+}

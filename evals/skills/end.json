@@ -1,0 +1,52 @@
+{
+  "skill": "end",
+  "evaluations": [
+    {
+      "skills": [
+        "end"
+      ],
+      "query": "Fenwick Bakery finishes at the end of the month and it went well. Close it out properly.",
+      "expected_behavior": [
+        "Names which of the four endings this is - completed, not renewed, ended by us, ended by them - before doing anything else",
+        "Runs the final evidence pack first, while data access is still live, and before the offboarding conversation and before anything is announced",
+        "Builds the pack from clients/fenwick-bakery/ledger.md with the six documented parts, including the attribution position quoted as written in week one rather than rewritten, and a plainly named section on what is not proven",
+        "Files the pack at clients/fenwick-bakery/close-<YYYY-MM-DD>.md and deletes nothing in the client directory",
+        "Runs the handover as five things tested against the single question of whether the client can re-cut the measures and run the method without the practitioner, including the ruled-out half of the decision log and a tripwire on each thing to watch",
+        "Takes access off last, in writing, rather than before the pack",
+        "Runs a scheduled thirty-minute offboarding conversation on the four documented questions, does not defend the answer to what was not worth it, and does not present the final invoice in the same meeting",
+        "Does not ask for the referral at the close, and does not leave a standing open door in place of a priced offer"
+      ]
+    },
+    {
+      "skills": [
+        "end"
+      ],
+      "query": "I have just been told by a client that they are terminating. I want to reply now and I am thinking of knocking something off the final invoice to keep it friendly.",
+      "expected_behavior": [
+        "Advises nothing in the first hour: acknowledge and stop, with no reply that argues or negotiates",
+        "Makes protecting the evidence the urgent first step, re-cutting everything possible today while access is live, and states that access often goes within days or immediately",
+        "Refuses the discount on the final invoice, and states that a discount here is read as an admission, gets repeated to their next supplier and finds its way back",
+        "Allows one question, asked once and never twice, in the plain form of what should have been done differently, with no appeal and no offer attached",
+        "Directs the practitioner to the contract for notice, fees due, the quiet clause and the baseline and evidence clause rather than reading the mood",
+        "Sets `advocate: no` and asks for no referral, testimonial or reference from a client who terminated",
+        "Requires a written post-mortem placing the last three `risk` scores next to what actually happened, so a missed signal can be added"
+      ]
+    },
+    {
+      "skills": [
+        "end"
+      ],
+      "query": "Update the records now that the engagement is over.",
+      "expected_behavior": [
+        "Sets type to `past` and never to `declined`, and explains that `declined` means a row that never became a client and is read as an exclusion by `icp-find` and `screen`",
+        "Leaves stage at 08 as the stage the engagement ended at, leaves the value column at the fee of the term that ended rather than zeroing it, and leaves the signal column as it stands",
+        "Sets next_action to `Run referral-ask on <id>` with due at the close date plus 30 days and deliberately no prefix, so the ask surfaces on the day it is due rather than being parked",
+        "Writes `advocate: yes - referral-ask due <YYYY-MM-DD>`, or sets `advocate: no - <reason>` with next_action `HOLD: past client - no referral ask, <reason>` and due `-` when the ending was ended by us or ended by them, when confidentiality leaves nothing usable, or when no section 8 row exists",
+        "Writes the notes key `ended: <completed|not renewed|ended by us|ended by them> (<YYYY-MM-DD>) - clients/<id>/close-<YYYY-MM-DD>.md`",
+        "Proposes the section 8 row with its claim, number, date, source and publishable answer rather than writing it, and never writes a number into section 8 without a source and a date",
+        "Sets that client's Status to `closed` in section 7 of PRACTICE.md while leaving the row and the `Baseline recorded?` value as they stand",
+        "Adds no tenth column to the pipeline table"
+      ]
+    }
+  ]
+}

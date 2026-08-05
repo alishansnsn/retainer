@@ -151,7 +151,7 @@ Add the marketplace, then install:
 /plugin install retainer@pylondev
 ```
 
-That installs all 47 skills and 10 agents, namespaced so they do not collide
+That installs all 48 skills and 10 agents, namespaced so they do not collide
 with anything else you have. Run `/plugin marketplace update` to pull changes.
 
 Then scaffold your practice into whatever directory you want to work from:

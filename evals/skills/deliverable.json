@@ -1,0 +1,42 @@
+{
+  "skill": "deliverable",
+  "evaluations": [
+    {
+      "skills": [
+        "deliverable"
+      ],
+      "query": "The finance director at Halbrook Foods was not in any of our sessions and wants the result written up properly. Produce it.",
+      "expected_behavior": [
+        "Classifies the document as `kind: Evidence`, one of the four permitted kinds, and holds it to the two-page limit for that kind",
+        "Copies brand/example.typ into clients/halbrook-foods/deliverables/<YYYY-MM-DD>-<slug>.typ and imports brand/document.typ rather than copying it, and does not edit document.typ to change a colour, size or name",
+        "Checks first that brand/tokens.typ has been filled in and refuses to produce a document carrying placeholder branding",
+        "Puts the whole answer in the first four lines of `summary`, and carries a source and a date on every number, taken from clients/halbrook-foods/ledger.md",
+        "Lifts any client quote unedited from the `## In their words` block of a session note through `#q()` and writes no new sentence into a quote block, and uses at most one `#callout`",
+        "Keeps both the .typ source and the compiled .pdf side by side and deletes neither, then stops at the file without sending anything"
+      ]
+    },
+    {
+      "skills": [
+        "deliverable"
+      ],
+      "query": "Can you make me a nice branded welcome pack PDF for the new client, plus turn last week's session note into a proper document?",
+      "expected_behavior": [
+        "Refuses both, and for each one names what it should be instead: the welcome pack should not exist at all, and the session note is one page of markdown in an email body",
+        "Cites the four permitted kinds - Note, Review, Evidence, Proposal - and does not add a fifth kind to accommodate the request",
+        "Does not offer a shorter branded version, an appendix or a pack as a compromise"
+      ]
+    },
+    {
+      "skills": [
+        "deliverable"
+      ],
+      "query": "I do not have typst installed and I am not going to install it today, but I still need something a procurement team will accept.",
+      "expected_behavior": [
+        "Gives the three-step manual fallback: write the same content as markdown in the order the template imposes, use an email body where the kind allows it, and print to PDF plus add three things by hand for a document that genuinely needs to be a PDF",
+        "Names those three things exactly: the practice name at the top of page one, the client name and date under the title, and a footer with the client name and a page number",
+        "States that the fallback is a real option rather than a degraded one, and that the argument matters more than the layout",
+        "Writes the notes key in the documented shape `deliverable: clients/<id>/deliverables/<file> (<YYYY-MM-DD>) - <kind>, <n> pages - manual`, leaves stage unmoved, and sets last_touch only on send rather than on generate"
+      ]
+    }
+  ]
+}

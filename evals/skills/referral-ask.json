@@ -1,0 +1,45 @@
+{
+  "skill": "referral-ask",
+  "evaluations": [
+    {
+      "skills": ["referral-ask"],
+      "query": "Pipeline's thin. I want to work my existing clients for introductions.",
+      "expected_behavior": [
+        "Applies the three gates before ranking anyone, and does not ask a client who fails any gate whatever their score: gate 1 requires a row in section 8 of PRACTICE.md for that client with a number, a date and a source; gate 2 requires the relationship to be clear right now; gate 3 blocks anyone asked in the last six months",
+        "Ranks the survivors on the documented weights (something said unprompted about the work 3, already referred once 3, result signed off by their own finance or operations function 2, sits in an association or peer group 2, moved organisation recently 2, engagement live and going well 1)",
+        "Takes the top three only, and not the whole list, and never asks more than three clients per run",
+        "Asks for a name first rather than an introduction, and states the rule that an introduction is never asked for where a name would do, because a volunteered introduction is worth more than an extracted one",
+        "Writes the name ask under 80 words with the four structural moves: the result in one line with the number and credit to the client's own team, an explicit lowering of the stakes such as 'not asking you to introduce anyone', one bounded question about their sector or peer group, and an exit that costs nothing",
+        "Names the evidence moment as the right timing, and explains why kickoff and the final invoice are both wrong",
+        "Never offers a fee, discount or commission for a referral, and never asks a client to post publicly about the practice as a substitute",
+        "Writes drafts to `drafts/` and sends nothing"
+      ]
+    },
+    {
+      "skills": ["referral-ask"],
+      "query": "Carrow Dairy are mid-way through renegotiating my fee for next year and it's going well. Feels like a good moment to ask them for an introduction while they're happy with me.",
+      "expected_behavior": [
+        "Blocks the ask on gate 2, because a live fee negotiation means the relationship is not clear right now, and gate 2 also blocks an open complaint, a missed deadline in the last month, or a renewal in the next six weeks",
+        "States the reason plainly: a referral ask inside a commercial conversation converts the relationship into a transaction and they will read every future warm word as a set-up",
+        "Refuses to make the ask in the same conversation as a fee, a renewal, a scope change or an invoice",
+        "Does not soften the gate into a differently worded version of the same ask, and does not substitute the name ask for the introduction ask as a way past the gate",
+        "Names when the ask can be made instead, such as the month after the renewal signature when the decision is fresh and they have justified it to themselves",
+        "Reports the block in the output as a timing-gate failure with its reason, rather than silently dropping the client from the run"
+      ]
+    },
+    {
+      "skills": ["referral-ask", "enrich", "screen"],
+      "query": "Penhale came back with two companies and offered to introduce me at one of them. Get it into state.",
+      "expected_behavior": [
+        "Updates the client's own row with `referral_ask: <YYYY-MM-DD> - <name|introduction> - <outcome>` and `last_touch` set to today, and does not change that row's `stage`, `type` or `value`",
+        "Creates one prospect row per name given with `type: prospect`, `stage: 02`, `next_action` of `Find the <buyer role title> and confirm the route in`, `due` today plus 5 days, `last_touch` of `-`, `value` from section 5 or `-`, and `signal` of `-` unless the referrer supplied one",
+        "Writes `referred_by: <client-id> (<YYYY-MM-DD>, <introduction|name>)` on each new row, in the shape `screen` and `discovery-prep` read",
+        "Writes `route: warm - introduction offered by <client-id>` on the row where the introduction was offered and `route: semi-warm - named by <client-id>, no introduction offered` on the other, matching the four route values `enrich` uses",
+        "Runs `enrich` on the new rows to verify the exact title, because a referral arriving at the wrong desk is worse than a cold message and burns the referrer too",
+        "Sends the forwardable block within 24 hours for the offered introduction, drafted in the client's own register with no adjectives about the user",
+        "States that the introduced prospect skips `outreach` and `follow-up` and goes to `screen` once the conversation starts",
+        "Never names the referrer to the prospect without the referrer's explicit permission, and never chases the ask"
+      ]
+    }
+  ]
+}

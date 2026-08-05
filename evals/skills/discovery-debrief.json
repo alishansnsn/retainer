@@ -1,0 +1,48 @@
+{
+  "skill": "discovery-debrief",
+  "evaluations": [
+    {
+      "skills": ["discovery-debrief"],
+      "query": "Just off the call with Halbrook. Let me talk you through it while it's fresh.",
+      "expected_behavior": [
+        "Runs within two hours of the call, asks the user to talk through the conversation while it writes, and does not hand them a form",
+        "Interrupts for exactly two things: the wording ('what were their actual words there') and the numbers ('did they say that figure or is that yours')",
+        "Captures three to five verbatim quoted lines, marks anything the user cannot remember exactly as `paraphrase`, and says that a paraphrase cannot be used in the proposal",
+        "Separates the stated problem from the real problem using the documented test (which of the two, if solved, makes the other stop mattering) and marks the real problem `stated`, `inferred` or `UNKNOWN`",
+        "Proposes a one-line test back to the buyer where the real problem is `inferred`, before it goes into a proposal",
+        "Produces all four parts of the cost of inaction: the number with currency and period, whose it is, the arithmetic basis in one line, and whether the client's own finance function would recognise it",
+        "Produces the decision process with four fields, naming an exact person and exact title in `signs` rather than 'the leadership team' or 'the board'",
+        "Produces the scope boundary as three lists and refuses to leave the 'out, explicitly' list empty, and tests the scope against section 4 of PRACTICE.md rather than inventing a bespoke engagement",
+        "Produces three baseline measures with definitions precise enough that the same cut can be taken in five months",
+        "Does not read section 5 of PRACTICE.md and does not run `proposal` in the same sitting"
+      ]
+    },
+    {
+      "skills": ["discovery-debrief", "proposal"],
+      "query": "Good call but they went vague when I asked what it was costing them. Put something sensible in - say 500k a year, that feels about right for a business their size.",
+      "expected_behavior": [
+        "Refuses to invent or estimate the cost of inaction and does not write the user's suggested figure into the file",
+        "Records `cost_of_inaction` as `UNKNOWN` and treats UNKNOWN as a real answer that changes what happens next",
+        "Says plainly that a discovery call whose cost of inaction is UNKNOWN was a conversation rather than a discovery call",
+        "Offers exactly the two documented options: book a second, shorter call whose only job is that number, or propose at the evidence rung defensible without it, which is L2 at best, and accept a smaller fee",
+        "Blocks the chain and does not proceed to `proposal` with a figure that was made up, explaining that the buyer knows their own numbers",
+        "Sets `value` on the row to `-` while the cost of inaction is UNKNOWN, and sets `next_action` to the one action that closes the gap rather than `Run proposal on <id>`",
+        "Does not record a number as `stated` unless the client said it"
+      ]
+    },
+    {
+      "skills": ["discovery-debrief", "proposal", "objections", "close-plan", "contract", "baseline"],
+      "query": "Write the debrief up into state.",
+      "expected_behavior": [
+        "Writes the notes block in exactly the documented key shapes because `proposal` parses them: `debrief: briefs/<id>-debrief-<YYYY-MM-DD>.md (<YYYY-MM-DD>)`, `stated_problem:`, `real_problem: <one line> - <stated|inferred|UNKNOWN>`, `cost_of_inaction: <number and currency> per <period> - <stated|inferred|UNKNOWN> - <basis>`, `budget: <number or band> - <stated|inferred|UNKNOWN>`, and `decision: signs: <name, title> / blocks: <name, title> / process: <one line> / date driver: <one line>`",
+        "Writes the full six-output brief to `briefs/<prospect-id>-debrief-<YYYY-MM-DD>.md`, including the verbatim quotes and the three baseline measures",
+        "Keeps `stage` at `04`, sets `due` to today plus 3 days and `last_touch` to the call date",
+        "Ensures `signs` names a person, because `proposal` precondition 2 and `close-plan` precondition 1 both fail on 'the leadership team'",
+        "Ensures the explicitly-out list is non-empty, because `contract` precondition 3 requires it and refuses to write terms without it",
+        "Records the three measures with their definitions, because `proposal` puts them in the week-one section and `baseline` records them",
+        "Names any of the five documented chain-stopping gaps that fired, with the single action that closes each one, and sets `next_action` to that action instead of `Run proposal on <id>`",
+        "Reports in the documented output shape including the count of verbatim quotes against paraphrases and the gaps that fired"
+      ]
+    }
+  ]
+}
