@@ -36,7 +36,7 @@ Financial Controller's time and it is the most useful thing done so far.
 = Where the measures stand
 
 #measures((
-  ("Gross margin by product family", "22.4%", "-", "the accounting system, monthly pack, p4"),
+  ("Gross margin by product family", "22.4%", "-", "Kestrel, monthly pack, p4"),
   ("Median changeover time", "71 min", "58 min", "Timed, 22-26 Sep 2026"),
   ("What the team says happens", "4 sentences", "-", "Re-cut due December"),
 ))

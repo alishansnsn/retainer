@@ -15,7 +15,7 @@ Nothing sends. The document is prepared, the signature request is created as a d
 
 ## Reads
 
-`clients/<id>/brief.md`, the `## Intake` block. Six fields do most of the work here: `legal_entity`, `billing_contact`, `po_required`, `invoice_route`, `payment_terms_standard`, `vat_position`.
+`clients/<id>/brief.md`, the `## Intake` block. Six fields do most of the work here: `legal_entity`, `billing_contact`, `po_required`, `invoice_route`, `payment_terms_standard`, `sales_tax_position`.
 
 The proposal at `proposals/<id>-proposal-<YYYY-MM-DD>.md`, and specifically the seven lines of the option named in `signed:`.
 

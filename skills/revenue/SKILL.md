@@ -172,7 +172,7 @@ File: revenue-<YYYY-MM-DD>.md
 - Never count a whole engagement into a single period. Allocate it by term.
 - Never measure delivered by hours worked. Term elapsed, always.
 - Never report deposits held as if they were profit. They are work you owe.
-- Never round to the pound. Round to the nearest hundred and say so.
+- Never round to the dollar. Round to the nearest hundred and say so.
 - Never silently reconcile a disagreement with `.state/quarter.md`. Report both figures and the rows that explain the gap.
 - Never write to `.state/` or `PRACTICE.md`. Propose the correction.
 - Never infer a payment that is not recorded. If the user says something cleared, it goes on an `invoice:` line first and into this report second.

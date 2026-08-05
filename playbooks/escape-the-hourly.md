@@ -156,7 +156,7 @@ One more boundary, narrower. If your practice genuinely serves one client at a t
 ## What not to do
 
 - **Do not productise the delivery.** It is the part that varies. You will spend the next year quietly rebuilding your own package for every client and calling it customisation.
-- **Do not name the offer after your method.** Name it after the result. "The Stock Cash Review" is fine. "The Six-Pillar Inventory Framework" tells the buyer the product is your cleverness.
+- **Do not name the offer after your method.** Name it after the result. "The Stock Cash Review" is fine. "The Seven-Stage Inventory Optimisation Framework" tells the buyer the product is your cleverness.
 - **Do not put hours, days or session counts in the offer.** You have just spent an audit escaping the unit. Do not hand it back on the specification page.
 - **Do not launch it publicly before you have delivered it three times.** A page on your website is a promise. Three deliveries tell you whether you can keep it.
 - **Do not run the audit on engagements you enjoyed.** Run it on all of them, including the ones that went badly. The bad ones are where the genuinely necessary activities show up most clearly, because you will have skipped one of them.

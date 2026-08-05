@@ -35,7 +35,7 @@
   ),
 
   // ---------------------------------------------------------------------
-  // Colour. Five roles. Adding a sixth is usually a sign the document is
+  // Colour. Six roles. Adding a seventh is usually a sign the document is
   // trying to be a presentation.
   // ---------------------------------------------------------------------
   colour: (

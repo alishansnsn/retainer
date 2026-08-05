@@ -86,7 +86,7 @@ Three figures, each with a stated construction. Never present the middle one on 
 | **Mid** | Low, plus renewals x renewal rate, plus pipeline x stage weight x timing filter | The central case, and it is not a promise |
 | **High** | Low, plus all renewals, plus every stage `04` row at full value | Not "everything lands". Everything currently in a real conversation lands. Raw pipeline at full value is not a scenario, it is a fantasy, and it never appears here. |
 
-Round to the nearest thousand. A forecast quoted to the pound is a claim about precision the method cannot support, and readers correctly stop trusting the rest of the document.
+Round to the nearest thousand. A forecast quoted to the dollar is a claim about precision the method cannot support, and readers correctly stop trusting the rest of the document.
 
 ## Step 3 - Forecast collected separately, because that is what pays for things
 
@@ -183,7 +183,7 @@ File: forecast-<YYYY-MM-DD>.md
 - Never use the option 3 fee. The `value` column carries option 2 and `proposal` says why.
 - Never include a `declined` row, a suspended engagement in the base case, or a prospect that cannot reach signature inside the horizon.
 - Never compute a renewal rate from fewer than five ended engagements. Write `UNKNOWN` and run three scenarios.
-- Never round to the pound. Nearest thousand.
+- Never round to the dollar. Nearest thousand.
 - Never present the high case as raw pipeline. It is stage `04` at full value and nothing more.
 - Never report a forecast without the timing figure. It is the largest error source and it is the one people leave out.
 - Never overwrite the `## Score` table. Carry it forward and append.

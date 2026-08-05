@@ -164,7 +164,7 @@ At most three proposals. Each one carries the observed gap, with counts and date
 Three shapes a proposal can take:
 
 - **A skill that does not exist.** Name it, name the stage, name the gap, and quote the evidence. "Six rows sat at stage 04 past their kill date with no close, which is a `close-plan` follow-through gap, not a missing skill" is a better proposal than a new skill, and preferring the smaller fix is the point.
-- **A specialist that does not exist.** Only when the gap is a context problem rather than a task problem: the same work kept being done badly because whoever did it was carrying the wrong slice. Five agents is the firm on purpose and coordination cost is real, so a sixth needs a stronger argument than "it would be tidier".
+- **A specialist that does not exist.** Only when the gap is a context problem rather than a task problem: the same work kept being done badly because whoever did it was carrying the wrong slice. Ten agents is the firm on purpose and coordination cost is real, so an eleventh needs a stronger argument than "it would be tidier".
 - **A change to something that exists.** A skill whose step nobody follows, a state key nobody writes, a bar set in the wrong place.
 
 Then stop. Write them in the close note under `## Proposals`, each with `Approve? yes / no` on its own line, and leave them there. The user decides in the next planning session. Nothing in this repo acts on that block automatically, and the day something does is the day this system stops being trustworthy.

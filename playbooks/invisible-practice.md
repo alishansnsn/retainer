@@ -59,7 +59,7 @@ Under two months to pay back, and USD 4,000 a year afterwards. That is the whole
 
 This is the important section.
 
-Ask any practitioner what eats their week and you will get the same shape of answer: the quarterly sales tax return, the annual insurance renewal, the horrible reconciliation in January. These are the tasks people complain about. They are also, almost always, small.
+Ask any practitioner what eats their week and you will get the same shape of answer: the quarterly tax return, the annual insurance renewal, the horrible reconciliation in January. These are the tasks people complain about. They are also, almost always, small.
 
 The tasks that actually consume the week are twelve minutes long, happen five times a week, and provoke no feeling at all. `time-audit` says this plainly: reconstruction from a calendar consistently under-counts the small repeated tasks, which are precisely the ones the audit is looking for. Your memory has the same bug as your calendar.
 
@@ -74,9 +74,9 @@ Here is a worked list from an invented coaching practice with four clients. Ever
 | Copying the same client detail between three places | 15 | 2 | 22 | 2,200 |
 | **Total** | | | **157** | **15,700** |
 
-Now the one they complain about. The quarterly sales tax return: four hours, four times a year. **Sixteen hours. USD 1,600.**
+Now the one they complain about. The quarterly tax return: four hours, four times a year. **Sixteen hours. USD 1,600.**
 
-One hundred and fifty-seven hours against sixteen. Ten to one. And the five rows in the table are individually easier to remove than the sales tax return, because each one is a single repeated motion with no external body attached to it.
+One hundred and fifty-seven hours against sixteen. Ten to one. And the five rows in the table are individually easier to remove than the tax return, because each one is a single repeated motion with no external body attached to it.
 
 The practitioner in this example has spent two years intending to hire a bookkeeper for the sixteen-hour problem and has never once noticed the 157-hour one, because no single instance of it was ever bad enough to remember.
 

@@ -1,6 +1,6 @@
 # The Evidence Ledger
 
-## The product is the distance travelled, not your thinking
+## You are selling a change, and a change leaves no trace of itself
 
 Playbook 04. Read it in week one of an engagement, and today for any engagement that never had a week one.
 
@@ -18,7 +18,7 @@ The thing is a ledger. Not a report, not a deck, not a dashboard. A ledger is a 
 
 **It outlives everyone in it.** The sponsor who hired you, the data owner who ran the report, and you. That is the design requirement, and every rule in `baseline` exists to meet it.
 
-Most practitioners have the opposite artefact: impressions in their own head, plus a folder of documents describing what they did. Both are records of your thinking. Neither is a record of their distance.
+Most practitioners have the opposite artefact: impressions in their own head, plus a folder of documents describing what they did. Both are records of your own activity. Neither one records where the client started, which is the only thing that makes the ending mean anything.
 
 ---
 

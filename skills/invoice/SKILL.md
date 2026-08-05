@@ -17,7 +17,7 @@ This skill never sets a price. The fee was agreed at stage 04 and it sits in `si
 
 ## Reads
 
-`clients/<id>/brief.md`, and specifically the `## Terms` block, which is where `contract` put the payment timing. Also `legal_entity`, `billing_contact`, `po_required`, `invoice_route` and `vat_position` from the `## Intake` block.
+`clients/<id>/brief.md`, and specifically the `## Terms` block, which is where `contract` put the payment timing. Also `legal_entity`, `billing_contact`, `po_required`, `invoice_route` and `sales_tax_position` from the `## Intake` block.
 
 ```bash
 awk '/^## Terms/{f=1} /^## Expectations/{f=0} f' clients/<id>/brief.md
@@ -74,7 +74,7 @@ Get the next number like this rather than keeping a counter file:
 grep -ho 'INV-[0-9]\{4\}' .state/engagements.md | sort -u | tail -1
 ```
 
-sales tax or sales tax position comes from `vat_position` and is copied as a fact. **What you are required to charge, register for or state is a question for your accountant and this repo is not one.** The same goes for statutory late payment interest, which exists in many jurisdictions and is not the same thing as the interest clause in your contract.
+The sales tax position comes from `sales_tax_position` and is copied as a fact. **What you are required to charge, register for or state is a question for your accountant and this repo is not one.** The same goes for statutory late payment interest, which exists in many jurisdictions and is not the same thing as the interest clause in your contract.
 
 ## Step 3 - The evidence page
 
@@ -171,7 +171,7 @@ Next: read it, then send it. Nothing has been sent.
 - Never address an invoice to the trading name when `legal_entity` says otherwise.
 - Never raise the next scheduled invoice while an earlier one is at rung 3 or beyond in `chase`. Two unpaid invoices is a different conversation from one, and it should be a deliberate one.
 - Never read, echo, copy or write down an API token. Reference the variable name.
-- Never give tax, sales tax or late-payment interest advice. Name it as a question for their accountant and stop.
+- Never give tax or late-payment interest advice. Name it as a question for their accountant and stop.
 
 ## Judgement the user has to make, not you
 

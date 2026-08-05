@@ -63,7 +63,7 @@ Here is the mistake, stated as plainly as it can be. **Warmth and load are two s
 
 | | Low load | High load |
 | --- | --- | --- |
-| **High warmth** | "I've done that one. It's off your list." | The reading list. The long voice note. The three introductions they now have to email. |
+| **High warmth** | "I've done that one. It's off your list." | The reading list. The forwarded thread with "thought of you". The three introductions they now have to email. |
 | **Low warmth** | Silence. An invoice arriving on its own. | The twenty-two page report. The portal invitation. |
 
 The top-right box is where good practitioners live. Every item in it was produced out of genuine care. Every item in it spends the client's attention to express that care, which is the emotional equivalent of buying someone a present and asking them to pay for the wrapping.
@@ -152,7 +152,7 @@ The distinction is clean enough to test in one question. Would the client pay yo
 ## What not to do
 
 - **Do not raise load when you mean to raise warmth.** Ask what the message removes from their week. If the answer is nothing, it is not warm, whatever its tone.
-- **Do not build a resource library.** It is forty pieces of homework with a search box on it. If two of those forty matter to this client, send the two.
+- **Do not build a resource library.** Forty items with a search box on it is not generosity, it is a triage job you did not do and handed over. If two of those forty matter to this client, send the two.
 - **Do not fill a gap with material.** Three weeks between sessions is not a problem to be solved with a newsletter. `between` allows one nudge, and only if something has actually earned it.
 - **Do not accept a shared channel to seem approachable.** It prices you on responsiveness, and responsiveness is an hour wearing a different hat.
 - **Do not measure this by asking the client.** They will be polite. Budget it instead.

@@ -66,7 +66,7 @@ A number written first gets a definition retrofitted to it, and a retrofitted de
 | --- | --- | --- | --- |
 | `name` | What is it called, in their words | Margin | Gross margin by product family |
 | `cut` | Exactly what filter and grouping | By product | Chilled ready meals only, grouped by product family, excluding the private-label line for the discounter |
-| `source` | Which named system, which named report | Finance | the accounting system, monthly management pack, page 4 |
+| `source` | Which named system, which named report | Finance | Kestrel, monthly management pack, page 4 |
 | `period` | Over what span, ending when | Last year | Trailing twelve months to 2026-06-30 |
 | `owner` | Who ran the report, by title | The team | Financial Controller |
 | `exclusions` | What was left out on purpose, and why | - | Two months of the pandemic shutdown, because volume was not comparable |
@@ -160,7 +160,7 @@ Three parts, all three recorded in the ledger.
 - value: 22.4%
 - kind: number
 - cut: Chilled ready meals only, grouped by product family, excluding the discounter private-label line
-- source: the accounting system, monthly management pack, page 4
+- source: Kestrel, monthly management pack, page 4
 - period: trailing twelve months to 2026-06-30
 - owner: Financial Controller
 - exclusions: none

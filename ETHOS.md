@@ -1,6 +1,6 @@
 # ETHOS
 
-Five principles. They govern every skill in this repo. When an instruction anywhere conflicts with one of these, this file wins.
+Five of them. Everything else in this repo answers to them, and when an instruction anywhere conflicts with one of these, this file wins.
 
 ---
 
@@ -76,6 +76,6 @@ This is not caution for its own sake. Reversibility is what makes it safe to mov
 
 Before any action in this system, one question:
 
-**Does this make the distance travelled more visible, at lower load, without spending an hour to prove an hour?**
+**Does this make the change more visible, without costing the client more attention, and without spending an hour to prove an hour?**
 
 If not, do something else.

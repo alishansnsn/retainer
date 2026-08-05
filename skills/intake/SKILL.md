@@ -70,7 +70,7 @@ Twenty-two. Each one names its consumer, and the third column is the failure tha
 | `po_required` | `contract` | The first invoice is rejected and the purchase order takes three weeks to raise, so payment slips a month before anyone has done anything wrong |
 | `invoice_route` | `contract` | Portal registration turns out to be a two-week onboarding process discovered on day 40 |
 | `payment_terms_standard` | `contract` | You agree 30 days and their system pays on 60 regardless, and nobody told you it was a system rather than a decision |
-| `vat_position` | `contract` | Cross-border engagements get the treatment wrong and one of you eats it |
+| `sales_tax_position` | `contract` | Cross-border engagements get the treatment wrong and one of you eats it |
 
 Ask `payment_terms_standard` as *"what does your system actually pay on, as opposed to what the contract says"*. The gap between those two answers is the single most useful number in this section.
 

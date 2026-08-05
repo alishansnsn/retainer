@@ -8,13 +8,13 @@ Playbook 01. Read this before you argue about your rate again.
 
 ## The unit is the whole game
 
-Every price has two parts. A number, and a unit. Ninety dollars an hour. Twelve hundred a day. Nine thousand a month.
+Every price has two parts. A number, and a unit. A hundred and ten dollars an hour. Twelve hundred a day. Nine thousand a month.
 
 Practitioners spend their careers fighting over the number. The number is the part that does not matter much. A client who has agreed to buy hours from you will keep buying hours, and every conversation you have with them for the rest of the relationship will be about how many.
 
 The unit decides what the conversation is about. Change the number and you get a slightly better version of the same argument. Change the unit and the argument stops.
 
-The industry has names for this. Charging for input is **time and materials**, usually shortened to **T&M**, or **the billable hour**, or **input-based pricing**. The alternative has names too. **Value pricing**, the term used by Ron Baker and the Verathe accounting system Institute. **Value-based fees**, the term Alan Weiss uses. They describe the same move: price the client's outcome, stop pricing your input.
+The industry has names for this. Charging for input is **time and materials**, usually shortened to **T&M**, or **the billable hour**, or **input-based pricing**. The alternative has names too. **Value pricing**, the term used by Ron Baker and the VeraSage Institute. **Value-based fees**, the term Alan Weiss uses. They describe the same move: price the client's outcome, stop pricing your input.
 
 Everybody in professional services has heard this. Almost nobody does it. That is worth explaining, because the reason is not laziness.
 
@@ -231,7 +231,7 @@ Then run `value-audit` and find out how much of the rest of it they still cannot
 
 The two schools worth knowing, both easy to find under their own terms:
 
-- **Ron Baker**, *Implementing Value Pricing*, and the Verathe accounting system Institute he founded, described as a think tank dedicated to burying the billable hour. The clearest thinking on why it persists and what replaces it.
+- **Ron Baker**, *Implementing Value Pricing*, and the VeraSage Institute he founded, described as a think tank dedicated to burying the billable hour. The clearest thinking on why it persists and what replaces it.
 - **Alan Weiss**, *Value-Based Fees: How to Charge and Get What You're Worth*. Stronger on the practical mechanics of proposals, options and fee conversations.
 
 Read either one after you have a baseline. Read them before and you will get the argument without the evidence to run it.
